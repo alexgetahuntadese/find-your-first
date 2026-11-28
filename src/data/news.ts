@@ -3,6 +3,24 @@ export type NewsItem = { title: string; summary: string; source: string; publish
 
 export const latestNews: NewsItem[] = [
   {
+    "title": "የኢትዮጵያ የባህር በር ባለቤትነት የቀጣናውን የኃይል ሚዛን ለማስጠበቅ ወሳኝ ነው",
+    "summary": "አዲስ አበባ፣ ሕዳር 19፣ 2019 (ኤፍ ኤም ሲ) የኢትዮጵያ የባህር በር ባለቤትነት ጥያቄ ከራሷ አልፎ የቀጣናውን የኃይል ሚዛን ለማስጠበቅ ወሳኝ ሚና አውለ አሉ በውጭ ጉዳይ ኢንስቲትዩት የመካከለኛው ምሥራቅና የእስያ ፓስፊክ ጉዳዮች ከፍተኛ ተመራማሪ አንተነህ ጌታቸው (ዶ/ር)። ጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር) ለሕዝብ ተወካዮች ምክር ቤት በሰጡት ማብራሪያ ለቀይ ባሕር አካባቢ ሀገራት በሰጥቶ መቀበል ",
+    "source": "Fana Media",
+    "publishedAt": "Sat, 28 Nov 2026 15:56:39 +0000"
+  },
+  {
+    "title": "በአክሱም ከተማ ዘላቂ የቅርስ ልማት ሥራ በቀጣዩ ሳምንት ይጀመራል",
+    "summary": "አዲስ አበባ፣ ሕዳር 19፣ 2019 (ኤፍ ኤም ሲ) በአክሱም ከተማ ዘላቂ የቅርስ ልማት ሥራ በቀጣዩ ሳምንት ይጀመራል አሉ የትግራይ ክልል ባለአደራ አስተዳደር ባህልና ቱሪዝም ቢሮ ኃላፊ ሀጎስ አብረሃ (ዶ/ር)። በልማት ሥራው ወደ 230 የሚጠጉ የአክሱም ከተማ ወጣቶች እንደሚሳተፉ የገለጹት ኃላፊው፤ ፕሮጀክቱ ከሕዳር ጽዮን ማርያም በዓል ማግስት እንደሚጀመር ጠቁመዋል። በትግራይ ክልል የቅርስ ጥበቃንና የቱሪዝም ",
+    "source": "Fana Media",
+    "publishedAt": "Sat, 28 Nov 2026 14:36:23 +0000"
+  },
+  {
+    "title": "Restoring Public Services and Reviving Trade among Tigray Caretaker Administration’s Priorities: Head of Economic Affairs",
+    "summary": "Addis Ababa, November 28, 2026 (FMC) – The Tigray Region Caretaker Administration is working to restore disrupted government institutions, revive economic activities and implement its assigned responsibilities within the stipulated timeframe, Tewodros Aregay W",
+    "source": "FBC English",
+    "publishedAt": "Sat, 28 Nov 2026 14:36:07 +0000"
+  },
+  {
     "title": "Tigray Caretaker Administration Reports Progress in Rebuilding Government Structures, Humanitarian Response and Election Preparations",
     "summary": "Addis Ababa, November 28, 2026 (FMC) – The Tigray Region Caretaker Administration has made encouraging progress in reconstituting regional government structures, delivering humanitarian assistance and preparing for elections, Asefa Abraha, Chief Executive for ",
     "source": "FBC English",
@@ -39,39 +57,21 @@ export const latestNews: NewsItem[] = [
     "publishedAt": "Sat, 28 Nov 2026 11:41:17 +0000"
   },
   {
+    "title": "Addis Ababa Preparing to Welcome More Than 100,000 Participants for COP32 After Successfully Hosting CPHIA 2026: Mayor",
+    "summary": "Addis Ababa, November 28, 2026 (FMC) – Addis Ababa is stepping up preparations to host more than 100,000 participants at the 32nd United Nations Climate Change Conference (COP32) next year, building on its experience hosting the 2026 Conference on Public Healt",
+    "source": "FBC English",
+    "publishedAt": "Sat, 28 Nov 2026 08:00:18 +0000"
+  },
+  {
+    "title": "PM Abiy Holds Follow-Up Review with Tigray Region Caretaker Administration on Progress and Priorities",
+    "summary": "Addis Ababa, November 28, 2026 (FMC) – Ethiopian Prime Minister Abiy Ahmed (PhD) has held a follow-up review meeting today with the Tigray Region Caretaker Administration to assess progress, address outstanding challenges and reaffirm shared priorities. In a s",
+    "source": "FBC English",
+    "publishedAt": "Sat, 28 Nov 2026 07:47:40 +0000"
+  },
+  {
     "title": "በትግራይ ክልል የከተሞችን የመጠጥ ውሃ ሽፋን 40 በመቶ ለማድረስ እየተሰራ ነው",
     "summary": "አዲስ አበባ፣ ሕዳር 19፣ 2019 (ኤፍ ኤም ሲ) በቀጣዮቹ ስድስት ወራት የትግራይ ክልል ከተሞችን የመጠጥ ውሃ ሽፋን 40 በመቶ ለማድረስ በትኩረት እየተሰራ ነው አለ የክልሉ ባለአደራ አስተዳደር፡፡ በባለአደራ አስተዳደሩ የመጠጥ ውሃ እና ሳኒቴሽን አቅርቦት ዳይሬክቶሬት የቀጣዮቹን ስድስት ወራት የሥራ ዕቅድ አጽድቋል። በዚህም የውሃ ተደራሽነትን በማጠናከር የከተሞችን የመጠጥ ውሃ አቅርቦት ሽፋን ወደ 40 በመቶ",
     "source": "Fana Media",
     "publishedAt": "Sat, 28 Nov 2026 05:52:07 +0000"
-  },
-  {
-    "title": "ኢትዮጵያ የጎረቤት ተጠቃሚነት የሚገዳት ሀገር",
-    "summary": "አዲስ አበባ፣ ሕዳር 19፣ 2019 (ኤፍ ኤም ሲ) የኢትዮጵያ የውጭ ጉዳይ ፖሊሲ ለጎረቤት ሀገራት ቅድሚያ የሚሰጥ ነው፡፡ ምክንያቱም የኢትዮጵያን ሰላም፣ ደኅንነት እና ብልጽግና ከምሥራቅ አፍሪካ ቀጠና መረጋጋትና የጋራ ተጠቃሚነት ጋር በቀጥታ የተገናኘ በመሆኑ ነው። የሀገራቱን የልማት እና ሰላም ጉዳዮችን ኢትዮጵያ እንደ ራሷ ጉዳይ አድርጋ በልዩ ትኩረት የምትሰራበት ነው፡፡ ይህ እውን እንዲሆን ኢትዮጵያ በተግባ",
-    "source": "Fana Media",
-    "publishedAt": "Sat, 28 Nov 2026 05:19:23 +0000"
-  },
-  {
-    "title": "የአፍሪካን የጤና ሉዓላዊነት በራስ አቅም፣ በተቀናጀ ሥርዓትና በዘላቂ ፋይናንስ ማረጋገጥ ይገባል – ዶ/ር መቅደስ ዳባ",
-    "summary": "አዲስ አበባ፣ ሕዳር 18፣ 2019 (ኤፍ ኤም ሲ) አፍሪካ የጤና ሉዓላዊነቷን በራሷ አቅም፣ በተቀናጀ ሥርዓትና በዘላቂ የጤና ፋይናንስ ማረጋገጥ ይገባታል አሉ የጤና ሚኒስትር ዶ/ር መቅደስ ዳባ። “የአፍሪካ የጤና ደኅንነትና ሉዓላዊነት፤ ከጤና ጥገኝነትና ተጋላጭነት ወደ ባለቤትነትና ጽናት የሚደረግ ሽግግር” በሚል መሪ ሀሳብ ከሕዳር 14 ጀምሮ በአዲስ አበባ ሲካሄድ የቆየው 5ኛው ዓለም አቀፍ የአፍሪካ የሕዝብ ጤ",
-    "source": "Fana Media",
-    "publishedAt": "Fri, 27 Nov 2026 17:31:06 +0000"
-  },
-  {
-    "title": "በመቐለ መሶብ የአንድ ማዕከል አገልግሎትን ለማስጀመር የሚደረገው ዝግጅት ተጠናክሮ ይቀጥላል – አገልግሎቱ",
-    "summary": "አዲስ አበባ፣ ሕዳር 18፣ 2019 (ኤፍ ኤም ሲ) በመቐለ መሶብ የአንድ ማዕከል አገልግሎትን ለማስጀመር የሚደረገው ዝግጅት ተጠናክሮ ይቀጥላል አለ የፌደራል የመሶብ አገልግሎት፡፡ በትግራይ ክልል ባለአደራ አስተዳደር የመቐለ ከተማ አስተዳደር ከፌደራል የመሶብ አገልግሎት ጋር በተደረሰው ስምምነት መሰረት በከተማዋ የመሶብ አገልግሎትን ለማስጀመር በአዲስ አበባ ሲሰጥ የቆየው ስልጠና ተጠናቅቋል፡፡ የፌደራል የመሶብ ",
-    "source": "Fana Media",
-    "publishedAt": "Fri, 27 Nov 2026 15:59:41 +0000"
-  },
-  {
-    "title": "ጌዲዮን ጢሞቲዎስ (ዶ/ር) ከደቡብ ሱዳን ተጠባባቂ የውጭ ጉዳይ ሚኒስትር ጋር ተወያዩ",
-    "summary": "አዲስ አበባ፣ ሕዳር 18፣ 2019 (ኤፍ ኤም ሲ) የውጭ ጉዳይ ሚኒስትር ጌዲዮን ጢሞቲዎስ (ዶ/ር) ከደቡብ ሱዳን የውጭ ጉዳይ እና የዓለም አቀፍ ትብብር ተጠባባቂ ሚኒስትር አምባሳደር ሴሲሊያ አዴንግ ጋር ተወያይተዋል፡፡ ጌዲዮን ጢሞቲዎስ (ዶ/ር) በዚሁ ወቅት፤ የሁለቱን ሀገራት ጠንካራ ወዳጅነት በማውሳት ግንኙነታቸውን ይበልጥ ማጠናከር ይገባል ብለዋል፡፡ ኢትዮጵያ መጪውን የደቡብ ሱዳን ምርጫ ሂደት በቅርበት እ",
-    "source": "Fana Media",
-    "publishedAt": "Fri, 27 Nov 2026 15:39:58 +0000"
-  },
-  {
-    "title": "PM Abiy Reaffirms Ethiopia’s Water Rights, River Conservation and Commitment to Downstream Nations",
-    "summary": "Addis Ababa, November 27, 2026 (FMC) – Prime Minister Abiy Ahmed has stressed that Ethiopia’s use of its natural water resources within its sovereign territory is a legitimate national right, while affirming the country’s resolve to protect its rivers and ensu",
-    "source": "FBC English",
-    "publishedAt": "Fri, 27 Nov 2026 12:54:45 +0000"
   }
 ];
