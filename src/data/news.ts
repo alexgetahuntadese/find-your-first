@@ -3,75 +3,75 @@ export type NewsItem = { title: string; summary: string; source: string; publish
 
 export const latestNews: NewsItem[] = [
   {
+    "title": "Tigray Caretaker Administration Reports Progress in Rebuilding Government Structures, Humanitarian Response and Election Preparations",
+    "summary": "Addis Ababa, November 28, 2026 (FMC) – The Tigray Region Caretaker Administration has made encouraging progress in reconstituting regional government structures, delivering humanitarian assistance and preparing for elections, Asefa Abraha, Chief Executive for ",
+    "source": "FBC English",
+    "publishedAt": "Sat, 28 Nov 2026 14:30:47 +0000"
+  },
+  {
+    "title": "በሕገወጡ ህወሓት ፈርሶ የነበረውን የክልሉን ካቢኔ አቋቁመን ሥራ አስጀምረናል – አቶ አሰፋ አብርሃ",
+    "summary": "አዲስ አበባ፣ ሕዳር 19፣ 2019 (ኤፍ ኤም ሲ) የትግራይ ክልል ባለአደራ አስተዳደር የአስተዳደርና የሕዝብ አገልግሎት ዋና አስፈጻሚ አቶ አሰፋ አብርሃ በሕገወጡ ህወሓት አማካኝነት ፈርሶ ተበትኖ የነበረውን የክልሉን ካቢኔ አቋቁመን ሥራ አስጀምረናል አሉ። ጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር) ከትግራይ ባለአደራ አስተዳደር ጋር የክትትል ግምገማ ውይይት አካሂደዋል። አቶ አሰፋ አብርሃ ውይይቱን አስመልክቶ በ",
+    "source": "Fana Media",
+    "publishedAt": "Sat, 28 Nov 2026 14:03:46 +0000"
+  },
+  {
+    "title": "ባለአደራ አስተዳደሩ ታቅደዉ የተሰጡትን ሥራዎች በታቀደላቸው ጊዜ ለመስራት እየተንቀሳቀሰ ነው – ቴዎድሮስ አረጋይ (ዶ/ር)",
+    "summary": "አዲስ አበባ፣ ሕዳር 19፣ 2019 (ኤፍ ኤም ሲ) ባለአደራ ምክር ቤቱ ታቅደዉ የተሰጡትን ሥራዎች በታቀደላቸው ጊዜ ለመስራት እየተንቀሳቀሰ ነው አሉ የትግራይ ክልል ባለአደራ አስተዳደር የኢኮኖሚና መልሶ ግንባታ ዋና አስፈጻሚ ቴዎድሮስ አረጋይ (ዶ/ር)። ጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር) ከትግራይ ክልል ባለአደራ አስተዳደር ጋር የግምገማ ውይይት አካሂደዋል። ውይይቱን አስመልክቶ የክልሉ ባለአደራ አስተፋፈ",
+    "source": "Fana Media",
+    "publishedAt": "Sat, 28 Nov 2026 13:50:21 +0000"
+  },
+  {
+    "title": "የፌዴሬሽን ምክር ቤት ሁለተኛ መደበኛ ጉባኤውን ማካሄድ ጀመረ",
+    "summary": "አዲስ አበባ፣ ሕዳር 19፣ 2019 (ኤፍ ኤም ሲ) የኢፌዲሪ የፌዴሬሽን ምክር ቤት 7ኛው የፓርላማ ዘመን ሁለተኛ መደበኛ ጉባኤውን የተለያዩ አጀንዳዎችን በማጸደቅ ጉባኤውን ጀምሯል። ምክር ቤቱ በተለያዩ አጀንዳዎች ላይ ተወያይቶ ውሳኔዎችን ያስተላለፈል ተብሎ ይጠበቃል። The post የፌዴሬሽን ምክር ቤት ሁለተኛ መደበኛ ጉባኤውን ማካሄድ ጀመረ appeared first on Welcome to Fana Media Cor",
+    "source": "Fana Media",
+    "publishedAt": "Sat, 28 Nov 2026 13:31:47 +0000"
+  },
+  {
+    "title": "3.86 በማምጣት የሜዳሊያ ተሸላሚዋ ተመራቂ ዶ/ር እጹብ ስንታየሁ",
+    "summary": "አዲስ አበባ፣ ሕዳር 19፣ 2019 (ኤፍ ኤም ሲ) የባሕር ዳር ዩኒቨርሲቲ ጤና ሳይንስ ኮሌጅ በዛሬው ዕለት 92 የሕክምና ዶክተሮችን አስመርቋል። ከተመራቂዎቹ መካከልም 36ቱ ሴቶች ናቸው፡፡ ዶክተር እጹብ ስንታየሁ ደግሞ በዩኒቨርሲቲው የጤና ሳይንስ ኮሌጅ 3 ነጥብ 86 በማምጣት የሜዳሊያ ተሸላሚ ሆናለች፡፡ ከፍተኛውን ውጤት ያስመዘገበችው ዶ/ር እጹብ ስንታየሁ ውጤቱ በሕይወቴ ትልቅ ትርጉም ፈጥሮ ሕይወት ለማዳን",
+    "source": "Fana Media",
+    "publishedAt": "Sat, 28 Nov 2026 12:19:31 +0000"
+  },
+  {
+    "title": "የሳይበር ደህንነትንና ዲጂታል ሥነ ምግባርን ከትምህርት ሥርዓቱ ጋር ማቀናጀት ወሳኝ ነው – ብርሃኑ ነጋ (ፕ/ር)",
+    "summary": "አዲስ አበባ፣ ሕዳር 19፣ 2019 (ኤፍ ኤም ሲ) የሚፈጠሩ ተግዳሮቶችን በብቃት መወጣት የሚችል ትውልድ ለማፍራት የሳይበር ደህንነትንና የቴክኖሎጂ አጠቃቀምን ከትምህርት ሥርዓቱ ጋር ማቀናጀት ይገባል አሉ የትምህርት ሚኒስትር ብርሃኑ ነጋ (ፕ/ር)። የኢንፎርሜሽን መረብ ደህንነት አስተዳደር በ5ኛ ዙር ሀገር አቀፍ የሳይበር ታለንት ሰመር ካምፕ ቻሌንጅ ያሰለጠናቸውን ሰልጣኞች አስመርቋል። ብርሃኑ ነጋ (ፕ/ር) በ",
+    "source": "Fana Media",
+    "publishedAt": "Sat, 28 Nov 2026 11:41:17 +0000"
+  },
+  {
+    "title": "በትግራይ ክልል የከተሞችን የመጠጥ ውሃ ሽፋን 40 በመቶ ለማድረስ እየተሰራ ነው",
+    "summary": "አዲስ አበባ፣ ሕዳር 19፣ 2019 (ኤፍ ኤም ሲ) በቀጣዮቹ ስድስት ወራት የትግራይ ክልል ከተሞችን የመጠጥ ውሃ ሽፋን 40 በመቶ ለማድረስ በትኩረት እየተሰራ ነው አለ የክልሉ ባለአደራ አስተዳደር፡፡ በባለአደራ አስተዳደሩ የመጠጥ ውሃ እና ሳኒቴሽን አቅርቦት ዳይሬክቶሬት የቀጣዮቹን ስድስት ወራት የሥራ ዕቅድ አጽድቋል። በዚህም የውሃ ተደራሽነትን በማጠናከር የከተሞችን የመጠጥ ውሃ አቅርቦት ሽፋን ወደ 40 በመቶ",
+    "source": "Fana Media",
+    "publishedAt": "Sat, 28 Nov 2026 05:52:07 +0000"
+  },
+  {
+    "title": "ኢትዮጵያ የጎረቤት ተጠቃሚነት የሚገዳት ሀገር",
+    "summary": "አዲስ አበባ፣ ሕዳር 19፣ 2019 (ኤፍ ኤም ሲ) የኢትዮጵያ የውጭ ጉዳይ ፖሊሲ ለጎረቤት ሀገራት ቅድሚያ የሚሰጥ ነው፡፡ ምክንያቱም የኢትዮጵያን ሰላም፣ ደኅንነት እና ብልጽግና ከምሥራቅ አፍሪካ ቀጠና መረጋጋትና የጋራ ተጠቃሚነት ጋር በቀጥታ የተገናኘ በመሆኑ ነው። የሀገራቱን የልማት እና ሰላም ጉዳዮችን ኢትዮጵያ እንደ ራሷ ጉዳይ አድርጋ በልዩ ትኩረት የምትሰራበት ነው፡፡ ይህ እውን እንዲሆን ኢትዮጵያ በተግባ",
+    "source": "Fana Media",
+    "publishedAt": "Sat, 28 Nov 2026 05:19:23 +0000"
+  },
+  {
+    "title": "የአፍሪካን የጤና ሉዓላዊነት በራስ አቅም፣ በተቀናጀ ሥርዓትና በዘላቂ ፋይናንስ ማረጋገጥ ይገባል – ዶ/ር መቅደስ ዳባ",
+    "summary": "አዲስ አበባ፣ ሕዳር 18፣ 2019 (ኤፍ ኤም ሲ) አፍሪካ የጤና ሉዓላዊነቷን በራሷ አቅም፣ በተቀናጀ ሥርዓትና በዘላቂ የጤና ፋይናንስ ማረጋገጥ ይገባታል አሉ የጤና ሚኒስትር ዶ/ር መቅደስ ዳባ። “የአፍሪካ የጤና ደኅንነትና ሉዓላዊነት፤ ከጤና ጥገኝነትና ተጋላጭነት ወደ ባለቤትነትና ጽናት የሚደረግ ሽግግር” በሚል መሪ ሀሳብ ከሕዳር 14 ጀምሮ በአዲስ አበባ ሲካሄድ የቆየው 5ኛው ዓለም አቀፍ የአፍሪካ የሕዝብ ጤ",
+    "source": "Fana Media",
+    "publishedAt": "Fri, 27 Nov 2026 17:31:06 +0000"
+  },
+  {
+    "title": "በመቐለ መሶብ የአንድ ማዕከል አገልግሎትን ለማስጀመር የሚደረገው ዝግጅት ተጠናክሮ ይቀጥላል – አገልግሎቱ",
+    "summary": "አዲስ አበባ፣ ሕዳር 18፣ 2019 (ኤፍ ኤም ሲ) በመቐለ መሶብ የአንድ ማዕከል አገልግሎትን ለማስጀመር የሚደረገው ዝግጅት ተጠናክሮ ይቀጥላል አለ የፌደራል የመሶብ አገልግሎት፡፡ በትግራይ ክልል ባለአደራ አስተዳደር የመቐለ ከተማ አስተዳደር ከፌደራል የመሶብ አገልግሎት ጋር በተደረሰው ስምምነት መሰረት በከተማዋ የመሶብ አገልግሎትን ለማስጀመር በአዲስ አበባ ሲሰጥ የቆየው ስልጠና ተጠናቅቋል፡፡ የፌደራል የመሶብ ",
+    "source": "Fana Media",
+    "publishedAt": "Fri, 27 Nov 2026 15:59:41 +0000"
+  },
+  {
+    "title": "ጌዲዮን ጢሞቲዎስ (ዶ/ር) ከደቡብ ሱዳን ተጠባባቂ የውጭ ጉዳይ ሚኒስትር ጋር ተወያዩ",
+    "summary": "አዲስ አበባ፣ ሕዳር 18፣ 2019 (ኤፍ ኤም ሲ) የውጭ ጉዳይ ሚኒስትር ጌዲዮን ጢሞቲዎስ (ዶ/ር) ከደቡብ ሱዳን የውጭ ጉዳይ እና የዓለም አቀፍ ትብብር ተጠባባቂ ሚኒስትር አምባሳደር ሴሲሊያ አዴንግ ጋር ተወያይተዋል፡፡ ጌዲዮን ጢሞቲዎስ (ዶ/ር) በዚሁ ወቅት፤ የሁለቱን ሀገራት ጠንካራ ወዳጅነት በማውሳት ግንኙነታቸውን ይበልጥ ማጠናከር ይገባል ብለዋል፡፡ ኢትዮጵያ መጪውን የደቡብ ሱዳን ምርጫ ሂደት በቅርበት እ",
+    "source": "Fana Media",
+    "publishedAt": "Fri, 27 Nov 2026 15:39:58 +0000"
+  },
+  {
     "title": "PM Abiy Reaffirms Ethiopia’s Water Rights, River Conservation and Commitment to Downstream Nations",
     "summary": "Addis Ababa, November 27, 2026 (FMC) – Prime Minister Abiy Ahmed has stressed that Ethiopia’s use of its natural water resources within its sovereign territory is a legitimate national right, while affirming the country’s resolve to protect its rivers and ensu",
     "source": "FBC English",
     "publishedAt": "Fri, 27 Nov 2026 12:54:45 +0000"
-  },
-  {
-    "title": "A Country That Shares Its Freshwater with All Neighbours Cannot Be Denied Access to the Red Sea’s Salty Water",
-    "summary": "Addis Ababa, November 27, 2026 (FMC) – Prime Minister Abiy Ahmed (PhD) has reaffirmed Ethiopia’s commitment to peaceful and mutually beneficial relations with neighbouring countries, arguing that a nation which shares its freshwater resources with all its neig",
-    "source": "FBC English",
-    "publishedAt": "Fri, 27 Nov 2026 11:32:50 +0000"
-  },
-  {
-    "title": "Ethiopia Reaffirms Commitment to Unlocking Intra-African Trade Through Stronger Cross-Border Payments",
-    "summary": "Addis Ababa, November 27, 2026 (FMC) – Ethiopia has reaffirmed its commitment to strengthening cross-border payment systems and unlocking the potential of intra-African trade as the second edition of PAPSS COWRY 2026, Africa’s Payments Conference, officially o",
-    "source": "FBC English",
-    "publishedAt": "Fri, 27 Nov 2026 09:36:45 +0000"
-  },
-  {
-    "title": "Prosperity Party Executive Committee Commences Regular Meeting on Strategic Direction and Current Issues",
-    "summary": "Addis Ababa, November 27, 2026 (FMC) – Ethiopian Prime Minister and President of the ruling Prosperity Party (PP), Abiy Ahmed (PhD), has presided over the opening of the Party’s Executive Committee meeting, which is focusing on its strategic direction and curr",
-    "source": "FBC English",
-    "publishedAt": "Fri, 27 Nov 2026 07:29:50 +0000"
-  },
-  {
-    "title": "“Sudan’s Peace Is Our Peace”: PM Abiy Says Ethiopia Will Spare No Effort to Support Peace in Sudan, Calls on Warring Parties to Give Peace a Chance",
-    "summary": "Addis Ababa, November 27, 2026 (FMC) – Prime Minister Abiy Ahmed has reaffirmed Ethiopia’s readiness to make every possible contribution to restoring peace in Sudan, stressing that the neighbouring country’s stability is directly connected to Ethiopia’s own pe",
-    "source": "FBC English",
-    "publishedAt": "Fri, 27 Nov 2026 07:09:22 +0000"
-  },
-  {
-    "title": "በምክር ቤቱ አዳራሽ የነገሠው የክብር ጭብጨባ",
-    "summary": "አዲስ አበባ፣ ሕዳር 17፣ 2019 (ኤፍ ኤም ሲ) አንዳንድ ቅጽበቶች ከመደበኛው የጉባኤ ሥነ ሥርዓትና ከሕግ ማርቀቅ ሒደት ባለፈ የአንድን ሀገር ሕዝብ የልብ ትርታ የሚያሳዩ መስታዎቶች ናቸው። በሕዝብ ተወካዮች ምክር ቤት አዳራሽ ውስጥ የምክር ቤቱ አባላት ከመቀመጫቸው ተነስተው ለሀገር መከላከያ ሠራዊት ያሰሙት ሞቅ ያለ ጭብጨባም እንዲሁ በቀላሉ የሚታለፍ ክስተት ሳይሆን፣ የአንድ ትውልድ የውለታ ምስክርነት የታ",
-    "source": "Fana Media",
-    "publishedAt": "Thu, 26 Nov 2026 17:47:29 +0000"
-  },
-  {
-    "title": "ከኢትዮ-ጅቡቲ ባቡር ኮርፖሬሽንን የሚገኘውን ትርፍ ወደ 43 ቢሊየን ብር ማሳደግ ተችሏል – ጠቅላይ ሚኒስትር ዐቢይ (ዶ/ር)",
-    "summary": "አዲስ አበባ፣ ሕዳር 17፣ 2019 (ኤፍ ኤም ሲ) ከኢትዮ-ጅቡቲ ባቡር ኮርፖሬሽንን የሚገኘውን ትርፍ ወደ 43 ቢሊየን ብር ማሳደግ ተችሏል አሉ ጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር)። 7ኛው የኢፌዴሪ ሕዝብ ተወካዮች ምክር ቤት የመጀመሪያ ዓመት የሥራ ዘመን 4ኛ መደበኛ ጉባኤ ጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር) በተገኙበት እየተካሄደ ነው። ጠቅላይ ሚኒስትሩ ከምክር ቤቱ አባላት ለተነሱ ጥያቄዎች በሰጡት ",
-    "source": "Fana Media",
-    "publishedAt": "Thu, 26 Nov 2026 17:02:08 +0000"
-  },
-  {
-    "title": "በሀገራዊ ምክክሩ የቀረቡ ምክረ ሐሳቦች እንዲተገበሩ መንግሥት ጽኑ አቋም አለው – ጠቅላይ ሚኒስትር ዐቢይ (ዶ/ር)",
-    "summary": "አዲስ አበባ፣ ሕዳር 17፣ 2019 (ኤፍ ኤም ሲ) በሀገራዊ ምክክር ሂደቱ ለአራት ዓመታት የተለፋባቸው ምክረ ሐሳቦች በሕግ፣ በፖሊሲና በአስተዳደር ተግባር ላይ እንዲውሉ መንግሥት ጽኑ አቋም አለው አሉ ጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር) ። ጠቅላይ ሚኒስትሩ ይህን ያሉት በ7ኛው የኢፌዴሪ ሕዝብ ተወካዮች ምክር ቤት የመጀመሪያ ዓመት የሥራ ዘመን 4ኛ መደበኛ ጉባኤ ላይ የምክር ቤቱ አባላት ላነሷቸው […] T",
-    "source": "Fana Media",
-    "publishedAt": "Thu, 26 Nov 2026 15:30:16 +0000"
-  },
-  {
-    "title": "በመቐለ ከተማ ለሁሉም አይነት ተሽከርካሪዎች ነዳጅ ቀረበ",
-    "summary": "አዲስ አበባ፣ ሕዳር 17፣ 2019 (ኤፍ ኤም ሲ) በመቐለ ከተማ ለሁሉም የኮድ 2 እና የኮድ 3 ተሽከርካሪዎች እንዲሁም ለባለሶስት እግር እና ባለሁለት እግር ተሽከርካሪዎች ነዳጅ መቅረብ ጀምሯል። በከተማዋ ባለፉት ቀናት ለታክሲ የሕዝብ አገልግት ሰጪ ተሽከርካሪዎች ሙሉ በሙሉ እንዲቀርብላቸው ተደርጓል። አሁን ላይ ደግሞ በከተማዋ በሚገኙ ሁሉም የኮድ 2 እና የኮድ 3 ተሽከርካሪዎች በማንኛውም ሰዓት ነዳጅ ማግኘት",
-    "source": "Fana Media",
-    "publishedAt": "Thu, 26 Nov 2026 14:45:49 +0000"
-  },
-  {
-    "title": "PM Abiy Outlines Four-Pillar Strategy to Strengthen Ethiopia’s Defence Capabilities",
-    "summary": "Addis Ababa, November 26, 2026 (FMC) — Ethiopia is pursuing a comprehensive military capability-building strategy centred on self-reliance, technological advancement, personnel training and domestic manufacturing, Prime Minister Abiy Ahmed told the House of Pe",
-    "source": "FBC English",
-    "publishedAt": "Thu, 26 Nov 2026 14:42:07 +0000"
-  },
-  {
-    "title": "PM Abiy Accuses Eritrea of Turning Its Territory into a Supply Route for Weapons to Ethiopia’s Adversaries",
-    "summary": "Addis Ababa, November 26, 2026 (FMC) — Prime Minister Abiy Ahmed has accused the Eritrean government of supporting forces hostile to Ethiopia by providing weapons supplies and serving as a logistical route for arms, demanding an end to what he described as col",
-    "source": "FBC English",
-    "publishedAt": "Thu, 26 Nov 2026 13:40:50 +0000"
-  },
-  {
-    "title": "Ethiopia Asserts Strategic Autonomy and Results-Driven Diplomacy in Briefing for Newly Appointed Ambassadors",
-    "summary": "Addis Ababa, November 26, 2026 (FMC) – Ethiopia has underscored the strategic direction of its diplomacy, placing national interests, protected sovereignty and strategic autonomy at the centre of its international engagement, as the Ministry of Foreign Affairs",
-    "source": "FBC English",
-    "publishedAt": "Thu, 26 Nov 2026 13:06:57 +0000"
   }
 ];
