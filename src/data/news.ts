@@ -3,6 +3,30 @@ export type NewsItem = { title: string; summary: string; source: string; publish
 
 export const latestNews: NewsItem[] = [
   {
+    "title": "የኢትዮጵያ አየር መንገድ፡ የአፍሪካ አቪዬሽን መልህቅ",
+    "summary": "አዲስ አበባ፣ ሕዳር 19፣ 2019 (ኤፍ ኤም ሲ) የኢትዮጵያ አየር መንገድ መሪ ቃሉ “አዲሱ የአፍሪካ መንፈስ” የሚል መሆኑ የተቋሙን አህጉራዊ አስተዋጽኦ በትክክል ይገልጻል። የስታር አልያንስ አባል የሆነው የኢትዮጵያ አየር መንገድ በበርካታ ተግዳሮት ውስጥ አልፎ እያካሄደ የሚገኘው መጠነ ሰፊ የማስፋፊያና የማዘመን ጉዞ የአንድ ብሔራዊ አየር መንገድ እድገት ብቻ ሳይሆን፣ የመላው አፍሪካን የአቪዬሽን ምህዳር ወ",
+    "source": "Fana Media",
+    "publishedAt": "Sat, 28 Nov 2026 18:35:43 +0000"
+  },
+  {
+    "title": "ቀይ ባህርና ዓባይ፤ የኢትዮጵያ የህልውና እና የዲፕሎማሲ ምህዳር",
+    "summary": "አዲስ አበባ፣ ሕዳር 19፣ 2019 (ኤፍ ኤም ሲ) ዓባይ ከኢትዮጵያ ተራሮች ተነስቶ ለታችኛው ተፋሰስ ሀገራት የልማትና የትብብር ምንጭ እንደሚሆን ሁሉ፣ ቀይ ባህርም የኢትዮጵያን ኢኮኖሚያዊ እንቅስቃሴ ከዓለም ገበያ ጋር የሚያስተሳስር ታሪካዊ መስመር ነው። የቀይ ባህርና የባህር በር ጉዳይ በኢትዮጵያ የህልውና፣ የደህንነት፣ የልማትና የዲፕሎማሲ ስሌት ውስጥ የሚቀመጥ ዘመን ተሻጋሪ አጀንዳ ነው። ከአፍሪካ ቀንድ በ",
+    "source": "Fana Media",
+    "publishedAt": "Sat, 28 Nov 2026 17:47:13 +0000"
+  },
+  {
+    "title": "ዘላቂ የግብርና ሽግግርንና የምግብ ሉዓላዊነትን ለማረጋገጥ የሚሰራው ሳሳካዋ አፍሪካ አሶሴሽን",
+    "summary": "አዲስ አበባ፣ ሕዳር 19፣ 2019 (ኤፍ ኤም ሲ) የሳሳካዋ አፍሪካ አሶሴሽን 40ኛ ዓመት የምሥረታ በዓል ሲምፖዚየም ከሕዳር 22 እስከ 23 ቀን 2019 ዓ.ም በአዲስ አበባ ይካሄዳል። “የአፍሪካን የምግብና የሥርዓተ ምግብ ዋስትና እንደገና ማሰብ” በሚል መሪ ሐሳብ የሚካሄደው የሁለት ቀናት ሲምፖዚየም ከፍተኛ የግብርና ልማት መሪዎችን፣ የውሳኔ ሰጪ አካላትን፣ አርሶ አደሮችን፣ ተመራማሪዎችን፣ የልማት አጋሮችንና",
+    "source": "Fana Media",
+    "publishedAt": "Sat, 28 Nov 2026 16:16:11 +0000"
+  },
+  {
+    "title": "የደም አቅርቦት እጥረት ለመቅረፍ ያለመው ዘመቻ “ዘ ሂውማን ቼይን”",
+    "summary": "አዲሱን ትውልድ በበጎ ፈቃደኝነት ደም እንዲለግስ ለማነሳሳትና በሀገሪቱ የሚታየውን የደም አቅርቦት እጥረት ለመቅረፍ ያለመ “ዘ ሂውማን ቼይን” የተሰኘ ሀገር አቀፍ ዘመቻ ዛሬ ይፋ አደረገ። ዘመቻውን የኢትዮጵያ ደምና ቲሹ ባንክ አገልግሎት ከዓለም አቀፉ የጤና ተቋም አቦት ጋር በመተባበር ነው ያዘጋጁት። ዘመቻው በዋናነት ወጣቶችን በማንቀሳቀስ፣ ስለ ደም ልገሳ ያሉ የተሳሳቱ አመለካከቶችን በማስወገድና ቋሚ የበጎ ",
+    "source": "Fana Media",
+    "publishedAt": "Sat, 28 Nov 2026 16:15:31 +0000"
+  },
+  {
     "title": "የኢትዮጵያ የባህር በር ባለቤትነት የቀጣናውን የኃይል ሚዛን ለማስጠበቅ ወሳኝ ነው",
     "summary": "አዲስ አበባ፣ ሕዳር 19፣ 2019 (ኤፍ ኤም ሲ) የኢትዮጵያ የባህር በር ባለቤትነት ጥያቄ ከራሷ አልፎ የቀጣናውን የኃይል ሚዛን ለማስጠበቅ ወሳኝ ሚና አውለ አሉ በውጭ ጉዳይ ኢንስቲትዩት የመካከለኛው ምሥራቅና የእስያ ፓስፊክ ጉዳዮች ከፍተኛ ተመራማሪ አንተነህ ጌታቸው (ዶ/ር)። ጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር) ለሕዝብ ተወካዮች ምክር ቤት በሰጡት ማብራሪያ ለቀይ ባሕር አካባቢ ሀገራት በሰጥቶ መቀበል ",
     "source": "Fana Media",
@@ -49,29 +73,5 @@ export const latestNews: NewsItem[] = [
     "summary": "አዲስ አበባ፣ ሕዳር 19፣ 2019 (ኤፍ ኤም ሲ) የባሕር ዳር ዩኒቨርሲቲ ጤና ሳይንስ ኮሌጅ በዛሬው ዕለት 92 የሕክምና ዶክተሮችን አስመርቋል። ከተመራቂዎቹ መካከልም 36ቱ ሴቶች ናቸው፡፡ ዶክተር እጹብ ስንታየሁ ደግሞ በዩኒቨርሲቲው የጤና ሳይንስ ኮሌጅ 3 ነጥብ 86 በማምጣት የሜዳሊያ ተሸላሚ ሆናለች፡፡ ከፍተኛውን ውጤት ያስመዘገበችው ዶ/ር እጹብ ስንታየሁ ውጤቱ በሕይወቴ ትልቅ ትርጉም ፈጥሮ ሕይወት ለማዳን",
     "source": "Fana Media",
     "publishedAt": "Sat, 28 Nov 2026 12:19:31 +0000"
-  },
-  {
-    "title": "የሳይበር ደህንነትንና ዲጂታል ሥነ ምግባርን ከትምህርት ሥርዓቱ ጋር ማቀናጀት ወሳኝ ነው – ብርሃኑ ነጋ (ፕ/ር)",
-    "summary": "አዲስ አበባ፣ ሕዳር 19፣ 2019 (ኤፍ ኤም ሲ) የሚፈጠሩ ተግዳሮቶችን በብቃት መወጣት የሚችል ትውልድ ለማፍራት የሳይበር ደህንነትንና የቴክኖሎጂ አጠቃቀምን ከትምህርት ሥርዓቱ ጋር ማቀናጀት ይገባል አሉ የትምህርት ሚኒስትር ብርሃኑ ነጋ (ፕ/ር)። የኢንፎርሜሽን መረብ ደህንነት አስተዳደር በ5ኛ ዙር ሀገር አቀፍ የሳይበር ታለንት ሰመር ካምፕ ቻሌንጅ ያሰለጠናቸውን ሰልጣኞች አስመርቋል። ብርሃኑ ነጋ (ፕ/ር) በ",
-    "source": "Fana Media",
-    "publishedAt": "Sat, 28 Nov 2026 11:41:17 +0000"
-  },
-  {
-    "title": "Addis Ababa Preparing to Welcome More Than 100,000 Participants for COP32 After Successfully Hosting CPHIA 2026: Mayor",
-    "summary": "Addis Ababa, November 28, 2026 (FMC) – Addis Ababa is stepping up preparations to host more than 100,000 participants at the 32nd United Nations Climate Change Conference (COP32) next year, building on its experience hosting the 2026 Conference on Public Healt",
-    "source": "FBC English",
-    "publishedAt": "Sat, 28 Nov 2026 08:00:18 +0000"
-  },
-  {
-    "title": "PM Abiy Holds Follow-Up Review with Tigray Region Caretaker Administration on Progress and Priorities",
-    "summary": "Addis Ababa, November 28, 2026 (FMC) – Ethiopian Prime Minister Abiy Ahmed (PhD) has held a follow-up review meeting today with the Tigray Region Caretaker Administration to assess progress, address outstanding challenges and reaffirm shared priorities. In a s",
-    "source": "FBC English",
-    "publishedAt": "Sat, 28 Nov 2026 07:47:40 +0000"
-  },
-  {
-    "title": "በትግራይ ክልል የከተሞችን የመጠጥ ውሃ ሽፋን 40 በመቶ ለማድረስ እየተሰራ ነው",
-    "summary": "አዲስ አበባ፣ ሕዳር 19፣ 2019 (ኤፍ ኤም ሲ) በቀጣዮቹ ስድስት ወራት የትግራይ ክልል ከተሞችን የመጠጥ ውሃ ሽፋን 40 በመቶ ለማድረስ በትኩረት እየተሰራ ነው አለ የክልሉ ባለአደራ አስተዳደር፡፡ በባለአደራ አስተዳደሩ የመጠጥ ውሃ እና ሳኒቴሽን አቅርቦት ዳይሬክቶሬት የቀጣዮቹን ስድስት ወራት የሥራ ዕቅድ አጽድቋል። በዚህም የውሃ ተደራሽነትን በማጠናከር የከተሞችን የመጠጥ ውሃ አቅርቦት ሽፋን ወደ 40 በመቶ",
-    "source": "Fana Media",
-    "publishedAt": "Sat, 28 Nov 2026 05:52:07 +0000"
   }
 ];
