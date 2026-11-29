@@ -3,6 +3,18 @@ export type NewsItem = { title: string; summary: string; source: string; publish
 
 export const latestNews: NewsItem[] = [
   {
+    "title": "🇪🇹 Berlin Marathon Champion Tigst Assefa Returns Home After Completing Injury Treatment in Germany",
+    "summary": "Addis Ababa, November 29, 2026 (FMC) – Ethiopian marathon star Tigst Assefa has returned home in good health after completing medical treatment in Germany for an Achilles tendon injury sustained while winning the 2026 Berlin Marathon in September, pledging to ",
+    "source": "FBC English",
+    "publishedAt": "Sun, 29 Nov 2026 16:59:37 +0000"
+  },
+  {
+    "title": "Former Nigerian President Obasanjo to Chair Sasakawa Africa Association’s 40th Anniversary Symposium in Addis Ababa",
+    "summary": "Addis Ababa, November 29, 2026 (FMC) – Former Nigerian President Olusegun Obasanjo will chair a symposium marking the 40th anniversary of the Sasakawa Africa Association (SAA), scheduled for December 1–2 in Addis Ababa under the theme “Reimagining Africa’s Foo",
+    "source": "FBC English",
+    "publishedAt": "Sun, 29 Nov 2026 16:23:43 +0000"
+  },
+  {
     "title": "የኢትዮጵያ አየር መንገድ፡ የአፍሪካ አቪዬሽን መልህቅ",
     "summary": "አዲስ አበባ፣ ሕዳር 19፣ 2019 (ኤፍ ኤም ሲ) የኢትዮጵያ አየር መንገድ መሪ ቃሉ “አዲሱ የአፍሪካ መንፈስ” የሚል መሆኑ የተቋሙን አህጉራዊ አስተዋጽኦ በትክክል ይገልጻል። የስታር አልያንስ አባል የሆነው የኢትዮጵያ አየር መንገድ በበርካታ ተግዳሮት ውስጥ አልፎ እያካሄደ የሚገኘው መጠነ ሰፊ የማስፋፊያና የማዘመን ጉዞ የአንድ ብሔራዊ አየር መንገድ እድገት ብቻ ሳይሆን፣ የመላው አፍሪካን የአቪዬሽን ምህዳር ወ",
     "source": "Fana Media",
@@ -61,17 +73,5 @@ export const latestNews: NewsItem[] = [
     "summary": "አዲስ አበባ፣ ሕዳር 19፣ 2019 (ኤፍ ኤም ሲ) ባለአደራ ምክር ቤቱ ታቅደዉ የተሰጡትን ሥራዎች በታቀደላቸው ጊዜ ለመስራት እየተንቀሳቀሰ ነው አሉ የትግራይ ክልል ባለአደራ አስተዳደር የኢኮኖሚና መልሶ ግንባታ ዋና አስፈጻሚ ቴዎድሮስ አረጋይ (ዶ/ር)። ጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር) ከትግራይ ክልል ባለአደራ አስተዳደር ጋር የግምገማ ውይይት አካሂደዋል። ውይይቱን አስመልክቶ የክልሉ ባለአደራ አስተፋፈ",
     "source": "Fana Media",
     "publishedAt": "Sat, 28 Nov 2026 13:50:21 +0000"
-  },
-  {
-    "title": "የፌዴሬሽን ምክር ቤት ሁለተኛ መደበኛ ጉባኤውን ማካሄድ ጀመረ",
-    "summary": "አዲስ አበባ፣ ሕዳር 19፣ 2019 (ኤፍ ኤም ሲ) የኢፌዲሪ የፌዴሬሽን ምክር ቤት 7ኛው የፓርላማ ዘመን ሁለተኛ መደበኛ ጉባኤውን የተለያዩ አጀንዳዎችን በማጸደቅ ጉባኤውን ጀምሯል። ምክር ቤቱ በተለያዩ አጀንዳዎች ላይ ተወያይቶ ውሳኔዎችን ያስተላለፈል ተብሎ ይጠበቃል። The post የፌዴሬሽን ምክር ቤት ሁለተኛ መደበኛ ጉባኤውን ማካሄድ ጀመረ appeared first on Welcome to Fana Media Cor",
-    "source": "Fana Media",
-    "publishedAt": "Sat, 28 Nov 2026 13:31:47 +0000"
-  },
-  {
-    "title": "3.86 በማምጣት የሜዳሊያ ተሸላሚዋ ተመራቂ ዶ/ር እጹብ ስንታየሁ",
-    "summary": "አዲስ አበባ፣ ሕዳር 19፣ 2019 (ኤፍ ኤም ሲ) የባሕር ዳር ዩኒቨርሲቲ ጤና ሳይንስ ኮሌጅ በዛሬው ዕለት 92 የሕክምና ዶክተሮችን አስመርቋል። ከተመራቂዎቹ መካከልም 36ቱ ሴቶች ናቸው፡፡ ዶክተር እጹብ ስንታየሁ ደግሞ በዩኒቨርሲቲው የጤና ሳይንስ ኮሌጅ 3 ነጥብ 86 በማምጣት የሜዳሊያ ተሸላሚ ሆናለች፡፡ ከፍተኛውን ውጤት ያስመዘገበችው ዶ/ር እጹብ ስንታየሁ ውጤቱ በሕይወቴ ትልቅ ትርጉም ፈጥሮ ሕይወት ለማዳን",
-    "source": "Fana Media",
-    "publishedAt": "Sat, 28 Nov 2026 12:19:31 +0000"
   }
 ];
