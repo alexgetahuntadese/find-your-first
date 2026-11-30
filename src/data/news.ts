@@ -3,6 +3,36 @@ export type NewsItem = { title: string; summary: string; source: string; publish
 
 export const latestNews: NewsItem[] = [
   {
+    "title": "Axum’s Hidar Tsion Celebration Brings Heritage Preservation, Peace and Economic Recovery into Focus in Ethiopia’s Tigray Region",
+    "summary": "Addis Ababa, November 30, 2026 (FMC) – The annual Hidar Tsion (St. Mary of Zion) festival was celebrated in the historic city of Axum in Ethiopia’s Tigray Region on Monday, bringing together worshippers, religious leaders and government officials from across t",
+    "source": "FBC English",
+    "publishedAt": "Mon, 30 Nov 2026 12:09:06 +0000"
+  },
+  {
+    "title": "Sudanese Analyst Says PM Abiy’s Dialogue Initiative Wins Broad Public and Political Support in Sudan",
+    "summary": "Addis Ababa, November 30, 2026 (FMC) – Sudanese researcher and analyst Sara Al-Saeed says Prime Minister Abiy Ahmed’s (PhD) initiative to bring Sudanese military, political and civilian forces together for an inclusive national dialogue has received considerab",
+    "source": "FBC English",
+    "publishedAt": "Mon, 30 Nov 2026 11:50:07 +0000"
+  },
+  {
+    "title": "Ethiopia’s Air Force Harnessing Digital Technology to Ensure Victory in Modern Warfare: Commander",
+    "summary": "Addis Ababa, November 30, 2026 (FMC) – Ethiopia has developed an Air Force capable of leveraging digital technology to secure victory in modern warfare, while strengthening its operational capabilities through advanced equipment, specialized training and a hig",
+    "source": "FBC English",
+    "publishedAt": "Mon, 30 Nov 2026 11:41:48 +0000"
+  },
+  {
+    "title": "African Officials Cite Ethiopia’s Health-System Progress as Model for Africa’s Health Sovereignty",
+    "summary": "Addis Ababa, November 30, 2026 (FMC) – Health officials from Mauritius, Madagascar and Libya have commended Ethiopia’s efforts to strengthen its health system, describing its progress in domestic manufacturing, healthcare delivery and public-health preparednes",
+    "source": "FBC English",
+    "publishedAt": "Mon, 30 Nov 2026 10:26:57 +0000"
+  },
+  {
+    "title": "Ethiopian Air Force Attains Fifth-Generation Capabilities Through Modernization Drive: ENDF Chief of Staff",
+    "summary": "Addis Ababa, November 30, 2026 (FMC) – Ethiopia has undertaken extensive reforms over the past seven to eight years to rebuild and modernize its Air Force, bringing it to a level capable of meeting the demands of contemporary warfare, Chief of General Staff of",
+    "source": "FBC English",
+    "publishedAt": "Mon, 30 Nov 2026 10:19:16 +0000"
+  },
+  {
     "title": "🇪🇹 Berlin Marathon Champion Tigst Assefa Returns Home After Completing Injury Treatment in Germany",
     "summary": "Addis Ababa, November 29, 2026 (FMC) – Ethiopian marathon star Tigst Assefa has returned home in good health after completing medical treatment in Germany for an Achilles tendon injury sustained while winning the 2026 Berlin Marathon in September, pledging to ",
     "source": "FBC English",
@@ -15,6 +45,24 @@ export const latestNews: NewsItem[] = [
     "publishedAt": "Sun, 29 Nov 2026 16:23:43 +0000"
   },
   {
+    "title": "‎የትግራይ የፖለቲካ ፓርቲዎች የጋራ ም/ቤት መመሥረት ልዩነቶችን በውይይት ለመፍታት የሚያስችል ነው",
+    "summary": "‎አዲስ አበባ፣ ሕዳር 20፣ 2019 (ኤፍ ኤም ሲ) የትግራይ ክልል የፖለቲካ ፓርቲዎች የጋራ ም/ቤት መመሥረት ልዩነቶቻቸውን በሰለጠነ መንገድ በውይይት ለመፍታት እገዛ ያደርጋል አለ የኢትዮጵያ የፖለቲካ ፓርቲዎች የጋራ ም/ቤት፡፡ በትግራይ ክልል የሚንቀሳቀሱ 19 የፖለቲካ ፓርቲዎችን ያቀፈ የትግራይ ክልል የፖለቲካ ፓርቲዎች የጋራ ምክር ቤት በይፋ ተመሥርቷል። የኢትዮጵያ የፖለቲካ ፓርቲዎች የጋራ ምክር ቤት ሰብ",
+    "source": "Fana Media",
+    "publishedAt": "Sun, 29 Nov 2026 11:29:20 +0000"
+  },
+  {
+    "title": "የትግራይ የፖለቲካ ፓርቲዎች የጋራ ምክር ቤት ተመሠረተ ‎",
+    "summary": "‎አዲስ አበባ፣ ሕዳር 20፣ 2019 (ኤፍ ኤም ሲ) በትግራይ ክልል የሚንቀሳቀሱ 19 የፖለቲካ ፓርቲዎችን ያቀፈ የትግራይ ክልል የፖለቲካ ፓርቲዎች የጋራ ምክር ቤት በይፋ ተመሥርቷል። ‎ ‎በምሥረታ መድረኩ ላይ የአምስት ፓርቲዎች አመራሮች የምክር ቤቱ ሥራ አስፈጻሚ ኮሚቴ ሆነው ተመርጠዋል። በዚህም መሠረት ‎አቶ ዓምዶም ገብረሥላሴ ሰብሳቢ፣ አቶ ብርሃነ ገብረጻድቅ ምክትል ሰብሳቢ፣ ‎ ‎አቶ ከበደ አሰፋ ደግሞ ",
+    "source": "Fana Media",
+    "publishedAt": "Sun, 29 Nov 2026 11:27:56 +0000"
+  },
+  {
+    "title": "የሉዓላዊነት ጥበቃን ከቴክኖሎጂ ልማት ጋር ያስተሳሰረው የኢትዮጵያ አየር ኃይል",
+    "summary": "አዲስ አበባ፣ ሕዳር 20፣ 2019 (ኤፍ ኤም ሲ) የሀገር መከላከያ ሰራዊት የቴክኖሎጂ፣ የሰው ኃይል፣ የሎጂስቲክስና የአሠራር አቅም ማደግ በዘመናዊው ዓለም ለሀገራዊ ደህንነትና ህልውና መሠረት ነው፡፡ የ91 ዓመት እድሜ ባለጸጋው የኢትዮጵያ አየር ኃይልም በታሪካዊ ተልዕኮን አፈጻጸም ብቃቱ ላይ ተቋማዊ ለውጥ አክሎበት ከጅምሩ እስከ ዛሬ በዘለቀ ብቃት ላይ ይገኛል፡፡ የሀገርን የአየር ክልል ደህንነት ለመጠበቅ የ",
+    "source": "Fana Media",
+    "publishedAt": "Sun, 29 Nov 2026 08:51:31 +0000"
+  },
+  {
     "title": "የኢትዮጵያ አየር መንገድ፡ የአፍሪካ አቪዬሽን መልህቅ",
     "summary": "አዲስ አበባ፣ ሕዳር 19፣ 2019 (ኤፍ ኤም ሲ) የኢትዮጵያ አየር መንገድ መሪ ቃሉ “አዲሱ የአፍሪካ መንፈስ” የሚል መሆኑ የተቋሙን አህጉራዊ አስተዋጽኦ በትክክል ይገልጻል። የስታር አልያንስ አባል የሆነው የኢትዮጵያ አየር መንገድ በበርካታ ተግዳሮት ውስጥ አልፎ እያካሄደ የሚገኘው መጠነ ሰፊ የማስፋፊያና የማዘመን ጉዞ የአንድ ብሔራዊ አየር መንገድ እድገት ብቻ ሳይሆን፣ የመላው አፍሪካን የአቪዬሽን ምህዳር ወ",
     "source": "Fana Media",
@@ -25,53 +73,5 @@ export const latestNews: NewsItem[] = [
     "summary": "አዲስ አበባ፣ ሕዳር 19፣ 2019 (ኤፍ ኤም ሲ) ዓባይ ከኢትዮጵያ ተራሮች ተነስቶ ለታችኛው ተፋሰስ ሀገራት የልማትና የትብብር ምንጭ እንደሚሆን ሁሉ፣ ቀይ ባህርም የኢትዮጵያን ኢኮኖሚያዊ እንቅስቃሴ ከዓለም ገበያ ጋር የሚያስተሳስር ታሪካዊ መስመር ነው። የቀይ ባህርና የባህር በር ጉዳይ በኢትዮጵያ የህልውና፣ የደህንነት፣ የልማትና የዲፕሎማሲ ስሌት ውስጥ የሚቀመጥ ዘመን ተሻጋሪ አጀንዳ ነው። ከአፍሪካ ቀንድ በ",
     "source": "Fana Media",
     "publishedAt": "Sat, 28 Nov 2026 17:47:13 +0000"
-  },
-  {
-    "title": "ዘላቂ የግብርና ሽግግርንና የምግብ ሉዓላዊነትን ለማረጋገጥ የሚሰራው ሳሳካዋ አፍሪካ አሶሴሽን",
-    "summary": "አዲስ አበባ፣ ሕዳር 19፣ 2019 (ኤፍ ኤም ሲ) የሳሳካዋ አፍሪካ አሶሴሽን 40ኛ ዓመት የምሥረታ በዓል ሲምፖዚየም ከሕዳር 22 እስከ 23 ቀን 2019 ዓ.ም በአዲስ አበባ ይካሄዳል። “የአፍሪካን የምግብና የሥርዓተ ምግብ ዋስትና እንደገና ማሰብ” በሚል መሪ ሐሳብ የሚካሄደው የሁለት ቀናት ሲምፖዚየም ከፍተኛ የግብርና ልማት መሪዎችን፣ የውሳኔ ሰጪ አካላትን፣ አርሶ አደሮችን፣ ተመራማሪዎችን፣ የልማት አጋሮችንና",
-    "source": "Fana Media",
-    "publishedAt": "Sat, 28 Nov 2026 16:16:11 +0000"
-  },
-  {
-    "title": "የደም አቅርቦት እጥረት ለመቅረፍ ያለመው ዘመቻ “ዘ ሂውማን ቼይን”",
-    "summary": "አዲሱን ትውልድ በበጎ ፈቃደኝነት ደም እንዲለግስ ለማነሳሳትና በሀገሪቱ የሚታየውን የደም አቅርቦት እጥረት ለመቅረፍ ያለመ “ዘ ሂውማን ቼይን” የተሰኘ ሀገር አቀፍ ዘመቻ ዛሬ ይፋ አደረገ። ዘመቻውን የኢትዮጵያ ደምና ቲሹ ባንክ አገልግሎት ከዓለም አቀፉ የጤና ተቋም አቦት ጋር በመተባበር ነው ያዘጋጁት። ዘመቻው በዋናነት ወጣቶችን በማንቀሳቀስ፣ ስለ ደም ልገሳ ያሉ የተሳሳቱ አመለካከቶችን በማስወገድና ቋሚ የበጎ ",
-    "source": "Fana Media",
-    "publishedAt": "Sat, 28 Nov 2026 16:15:31 +0000"
-  },
-  {
-    "title": "የኢትዮጵያ የባህር በር ባለቤትነት የቀጣናውን የኃይል ሚዛን ለማስጠበቅ ወሳኝ ነው",
-    "summary": "አዲስ አበባ፣ ሕዳር 19፣ 2019 (ኤፍ ኤም ሲ) የኢትዮጵያ የባህር በር ባለቤትነት ጥያቄ ከራሷ አልፎ የቀጣናውን የኃይል ሚዛን ለማስጠበቅ ወሳኝ ሚና አውለ አሉ በውጭ ጉዳይ ኢንስቲትዩት የመካከለኛው ምሥራቅና የእስያ ፓስፊክ ጉዳዮች ከፍተኛ ተመራማሪ አንተነህ ጌታቸው (ዶ/ር)። ጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር) ለሕዝብ ተወካዮች ምክር ቤት በሰጡት ማብራሪያ ለቀይ ባሕር አካባቢ ሀገራት በሰጥቶ መቀበል ",
-    "source": "Fana Media",
-    "publishedAt": "Sat, 28 Nov 2026 15:56:39 +0000"
-  },
-  {
-    "title": "በአክሱም ከተማ ዘላቂ የቅርስ ልማት ሥራ በቀጣዩ ሳምንት ይጀመራል",
-    "summary": "አዲስ አበባ፣ ሕዳር 19፣ 2019 (ኤፍ ኤም ሲ) በአክሱም ከተማ ዘላቂ የቅርስ ልማት ሥራ በቀጣዩ ሳምንት ይጀመራል አሉ የትግራይ ክልል ባለአደራ አስተዳደር ባህልና ቱሪዝም ቢሮ ኃላፊ ሀጎስ አብረሃ (ዶ/ር)። በልማት ሥራው ወደ 230 የሚጠጉ የአክሱም ከተማ ወጣቶች እንደሚሳተፉ የገለጹት ኃላፊው፤ ፕሮጀክቱ ከሕዳር ጽዮን ማርያም በዓል ማግስት እንደሚጀመር ጠቁመዋል። በትግራይ ክልል የቅርስ ጥበቃንና የቱሪዝም ",
-    "source": "Fana Media",
-    "publishedAt": "Sat, 28 Nov 2026 14:36:23 +0000"
-  },
-  {
-    "title": "Restoring Public Services and Reviving Trade among Tigray Caretaker Administration’s Priorities: Head of Economic Affairs",
-    "summary": "Addis Ababa, November 28, 2026 (FMC) – The Tigray Region Caretaker Administration is working to restore disrupted government institutions, revive economic activities and implement its assigned responsibilities within the stipulated timeframe, Tewodros Aregay W",
-    "source": "FBC English",
-    "publishedAt": "Sat, 28 Nov 2026 14:36:07 +0000"
-  },
-  {
-    "title": "Tigray Caretaker Administration Reports Progress in Rebuilding Government Structures, Humanitarian Response and Election Preparations",
-    "summary": "Addis Ababa, November 28, 2026 (FMC) – The Tigray Region Caretaker Administration has made encouraging progress in reconstituting regional government structures, delivering humanitarian assistance and preparing for elections, Asefa Abraha, Chief Executive for ",
-    "source": "FBC English",
-    "publishedAt": "Sat, 28 Nov 2026 14:30:47 +0000"
-  },
-  {
-    "title": "በሕገወጡ ህወሓት ፈርሶ የነበረውን የክልሉን ካቢኔ አቋቁመን ሥራ አስጀምረናል – አቶ አሰፋ አብርሃ",
-    "summary": "አዲስ አበባ፣ ሕዳር 19፣ 2019 (ኤፍ ኤም ሲ) የትግራይ ክልል ባለአደራ አስተዳደር የአስተዳደርና የሕዝብ አገልግሎት ዋና አስፈጻሚ አቶ አሰፋ አብርሃ በሕገወጡ ህወሓት አማካኝነት ፈርሶ ተበትኖ የነበረውን የክልሉን ካቢኔ አቋቁመን ሥራ አስጀምረናል አሉ። ጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር) ከትግራይ ባለአደራ አስተዳደር ጋር የክትትል ግምገማ ውይይት አካሂደዋል። አቶ አሰፋ አብርሃ ውይይቱን አስመልክቶ በ",
-    "source": "Fana Media",
-    "publishedAt": "Sat, 28 Nov 2026 14:03:46 +0000"
-  },
-  {
-    "title": "ባለአደራ አስተዳደሩ ታቅደዉ የተሰጡትን ሥራዎች በታቀደላቸው ጊዜ ለመስራት እየተንቀሳቀሰ ነው – ቴዎድሮስ አረጋይ (ዶ/ር)",
-    "summary": "አዲስ አበባ፣ ሕዳር 19፣ 2019 (ኤፍ ኤም ሲ) ባለአደራ ምክር ቤቱ ታቅደዉ የተሰጡትን ሥራዎች በታቀደላቸው ጊዜ ለመስራት እየተንቀሳቀሰ ነው አሉ የትግራይ ክልል ባለአደራ አስተዳደር የኢኮኖሚና መልሶ ግንባታ ዋና አስፈጻሚ ቴዎድሮስ አረጋይ (ዶ/ር)። ጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር) ከትግራይ ክልል ባለአደራ አስተዳደር ጋር የግምገማ ውይይት አካሂደዋል። ውይይቱን አስመልክቶ የክልሉ ባለአደራ አስተፋፈ",
-    "source": "Fana Media",
-    "publishedAt": "Sat, 28 Nov 2026 13:50:21 +0000"
   }
 ];
