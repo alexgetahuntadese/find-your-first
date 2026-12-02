@@ -3,75 +3,63 @@ export type NewsItem = { title: string; summary: string; source: string; publish
 
 export const latestNews: NewsItem[] = [
   {
-    "title": "Axum’s Hidar Tsion Celebration Brings Heritage Preservation, Peace and Economic Recovery into Focus in Ethiopia’s Tigray Region",
-    "summary": "Addis Ababa, November 30, 2026 (FMC) – The annual Hidar Tsion (St. Mary of Zion) festival was celebrated in the historic city of Axum in Ethiopia’s Tigray Region on Monday, bringing together worshippers, religious leaders and government officials from across t",
-    "source": "FBC English",
-    "publishedAt": "Mon, 30 Nov 2026 12:09:06 +0000"
-  },
-  {
-    "title": "Sudanese Analyst Says PM Abiy’s Dialogue Initiative Wins Broad Public and Political Support in Sudan",
-    "summary": "Addis Ababa, November 30, 2026 (FMC) – Sudanese researcher and analyst Sara Al-Saeed says Prime Minister Abiy Ahmed’s (PhD) initiative to bring Sudanese military, political and civilian forces together for an inclusive national dialogue has received considerab",
-    "source": "FBC English",
-    "publishedAt": "Mon, 30 Nov 2026 11:50:07 +0000"
-  },
-  {
-    "title": "Ethiopia’s Air Force Harnessing Digital Technology to Ensure Victory in Modern Warfare: Commander",
-    "summary": "Addis Ababa, November 30, 2026 (FMC) – Ethiopia has developed an Air Force capable of leveraging digital technology to secure victory in modern warfare, while strengthening its operational capabilities through advanced equipment, specialized training and a hig",
-    "source": "FBC English",
-    "publishedAt": "Mon, 30 Nov 2026 11:41:48 +0000"
-  },
-  {
-    "title": "African Officials Cite Ethiopia’s Health-System Progress as Model for Africa’s Health Sovereignty",
-    "summary": "Addis Ababa, November 30, 2026 (FMC) – Health officials from Mauritius, Madagascar and Libya have commended Ethiopia’s efforts to strengthen its health system, describing its progress in domestic manufacturing, healthcare delivery and public-health preparednes",
-    "source": "FBC English",
-    "publishedAt": "Mon, 30 Nov 2026 10:26:57 +0000"
-  },
-  {
-    "title": "Ethiopian Air Force Attains Fifth-Generation Capabilities Through Modernization Drive: ENDF Chief of Staff",
-    "summary": "Addis Ababa, November 30, 2026 (FMC) – Ethiopia has undertaken extensive reforms over the past seven to eight years to rebuild and modernize its Air Force, bringing it to a level capable of meeting the demands of contemporary warfare, Chief of General Staff of",
-    "source": "FBC English",
-    "publishedAt": "Mon, 30 Nov 2026 10:19:16 +0000"
-  },
-  {
-    "title": "🇪🇹 Berlin Marathon Champion Tigst Assefa Returns Home After Completing Injury Treatment in Germany",
-    "summary": "Addis Ababa, November 29, 2026 (FMC) – Ethiopian marathon star Tigst Assefa has returned home in good health after completing medical treatment in Germany for an Achilles tendon injury sustained while winning the 2026 Berlin Marathon in September, pledging to ",
-    "source": "FBC English",
-    "publishedAt": "Sun, 29 Nov 2026 16:59:37 +0000"
-  },
-  {
-    "title": "Former Nigerian President Obasanjo to Chair Sasakawa Africa Association’s 40th Anniversary Symposium in Addis Ababa",
-    "summary": "Addis Ababa, November 29, 2026 (FMC) – Former Nigerian President Olusegun Obasanjo will chair a symposium marking the 40th anniversary of the Sasakawa Africa Association (SAA), scheduled for December 1–2 in Addis Ababa under the theme “Reimagining Africa’s Foo",
-    "source": "FBC English",
-    "publishedAt": "Sun, 29 Nov 2026 16:23:43 +0000"
-  },
-  {
-    "title": "‎የትግራይ የፖለቲካ ፓርቲዎች የጋራ ም/ቤት መመሥረት ልዩነቶችን በውይይት ለመፍታት የሚያስችል ነው",
-    "summary": "‎አዲስ አበባ፣ ሕዳር 20፣ 2019 (ኤፍ ኤም ሲ) የትግራይ ክልል የፖለቲካ ፓርቲዎች የጋራ ም/ቤት መመሥረት ልዩነቶቻቸውን በሰለጠነ መንገድ በውይይት ለመፍታት እገዛ ያደርጋል አለ የኢትዮጵያ የፖለቲካ ፓርቲዎች የጋራ ም/ቤት፡፡ በትግራይ ክልል የሚንቀሳቀሱ 19 የፖለቲካ ፓርቲዎችን ያቀፈ የትግራይ ክልል የፖለቲካ ፓርቲዎች የጋራ ምክር ቤት በይፋ ተመሥርቷል። የኢትዮጵያ የፖለቲካ ፓርቲዎች የጋራ ምክር ቤት ሰብ",
+    "title": "ከዲፕሎማሲያዊ ታሪክ እስከ ዓለም አቀፍ የጉባዔ ማዕከልነት፡ አዲስ አበባ",
+    "summary": "አዲስ አበባ፣ ሕዳር 21፣ 2019 ኤፍ ኤም ሲ) ዓለም አቀፍ ዲፕሎማሲ በዘመናችን ከመደበኛ የሀገራት ግንኙነት ባሻገር የጋራ ጉዳዮችን በመወያየት፣ የጋራ አቋም በመፍጠርና የትብብር አቅጣጫዎችን በመተለም የሚገለጽ ሆኗል። በዚህ ረገድ ዓለም አቀፍ ጉባዔዎችንና ኮንፈረንሶችን ማስተናገድ የሀገራትን ዲፕሎማሲያዊ ተሳትፎ ከማሳደግ ባሻገር የኢኮኖሚ ግንኙነትንና ዓለም አቀፍ ተሳትፎን ለማጠናከር ወሳኝ ሚና አለው። ኢትዮ",
     "source": "Fana Media",
-    "publishedAt": "Sun, 29 Nov 2026 11:29:20 +0000"
+    "publishedAt": "Mon, 30 Nov 2026 18:22:14 +0000"
   },
   {
-    "title": "የትግራይ የፖለቲካ ፓርቲዎች የጋራ ምክር ቤት ተመሠረተ ‎",
-    "summary": "‎አዲስ አበባ፣ ሕዳር 20፣ 2019 (ኤፍ ኤም ሲ) በትግራይ ክልል የሚንቀሳቀሱ 19 የፖለቲካ ፓርቲዎችን ያቀፈ የትግራይ ክልል የፖለቲካ ፓርቲዎች የጋራ ምክር ቤት በይፋ ተመሥርቷል። ‎ ‎በምሥረታ መድረኩ ላይ የአምስት ፓርቲዎች አመራሮች የምክር ቤቱ ሥራ አስፈጻሚ ኮሚቴ ሆነው ተመርጠዋል። በዚህም መሠረት ‎አቶ ዓምዶም ገብረሥላሴ ሰብሳቢ፣ አቶ ብርሃነ ገብረጻድቅ ምክትል ሰብሳቢ፣ ‎ ‎አቶ ከበደ አሰፋ ደግሞ ",
+    "title": "የሳይበር ደህንነት መረጋገጥ ለመረጃ ደህንነትና ለሀገር ሉዓላዊነት",
+    "summary": "አዲስ አበባ፣ ሕዳር 21፣ 2019 (ኤፍ ኤም ሲ) የሳይበር ደህንነት መጠናከር የሀገርን ምስጢር ለመጠበቅና የመረጃ ሉዓላዊነትን ለማረጋገጥ ወሳኝ ነው። ኢትዮጵያ የጀመረችው የዲጂታል ጉዞ ከሳይበር ደህንነት ጋር በእጅጉ የተያያዘ እና በዋናነት ምስጢራዊ መረጃዎችን ጠብቆ ማቆየት ላይ የሚያጠነጥን ነው። ኢትዮጵያ ደህንነቱ የተጠበቀ የሳይበር ሥርዓት እንዲኖራት የተለያዩ ተግባራትን እያከናወነች ሲሆን÷ ከእነዚህ መካ",
     "source": "Fana Media",
-    "publishedAt": "Sun, 29 Nov 2026 11:27:56 +0000"
+    "publishedAt": "Mon, 30 Nov 2026 17:46:27 +0000"
   },
   {
-    "title": "የሉዓላዊነት ጥበቃን ከቴክኖሎጂ ልማት ጋር ያስተሳሰረው የኢትዮጵያ አየር ኃይል",
-    "summary": "አዲስ አበባ፣ ሕዳር 20፣ 2019 (ኤፍ ኤም ሲ) የሀገር መከላከያ ሰራዊት የቴክኖሎጂ፣ የሰው ኃይል፣ የሎጂስቲክስና የአሠራር አቅም ማደግ በዘመናዊው ዓለም ለሀገራዊ ደህንነትና ህልውና መሠረት ነው፡፡ የ91 ዓመት እድሜ ባለጸጋው የኢትዮጵያ አየር ኃይልም በታሪካዊ ተልዕኮን አፈጻጸም ብቃቱ ላይ ተቋማዊ ለውጥ አክሎበት ከጅምሩ እስከ ዛሬ በዘለቀ ብቃት ላይ ይገኛል፡፡ የሀገርን የአየር ክልል ደህንነት ለመጠበቅ የ",
+    "title": "ዘላቂ መሠረተ ልማት – ለነገዋ ኢትዮጵያ",
+    "summary": "አዲስ አበባ፣ ሕዳር 21፣ 2019 (ኤፍ ኤም ሲ) የአንድ ሀገር ኢኮኖሚያዊ ዕድገት፣ ማኅበራዊ መረጋጋትና የዜጎች የኑሮ መሻሻል በዋናነት የሚለካው በመሠረተ ልማት አውታሮቹ ጥንካሬና ተደራሽነት ነው። መሠረተ ልማት ስንል የመንገድ፣ የባቡር፣ የኃይል አቅርቦት፣ የንጹህ መጠጥ ውሃ፣ የቴሌኮሙኒኬሽን እንዲሁም የጤናና የትምህርት ተቋማትን ያካትታል። እነዚህ አውታሮች የአንድን ሀገር ኢኮኖሚ እንደ ደም ስር ሆነው የሚ",
     "source": "Fana Media",
-    "publishedAt": "Sun, 29 Nov 2026 08:51:31 +0000"
+    "publishedAt": "Mon, 30 Nov 2026 17:37:59 +0000"
   },
   {
-    "title": "የኢትዮጵያ አየር መንገድ፡ የአፍሪካ አቪዬሽን መልህቅ",
-    "summary": "አዲስ አበባ፣ ሕዳር 19፣ 2019 (ኤፍ ኤም ሲ) የኢትዮጵያ አየር መንገድ መሪ ቃሉ “አዲሱ የአፍሪካ መንፈስ” የሚል መሆኑ የተቋሙን አህጉራዊ አስተዋጽኦ በትክክል ይገልጻል። የስታር አልያንስ አባል የሆነው የኢትዮጵያ አየር መንገድ በበርካታ ተግዳሮት ውስጥ አልፎ እያካሄደ የሚገኘው መጠነ ሰፊ የማስፋፊያና የማዘመን ጉዞ የአንድ ብሔራዊ አየር መንገድ እድገት ብቻ ሳይሆን፣ የመላው አፍሪካን የአቪዬሽን ምህዳር ወ",
+    "title": "የመደመር እሳቤን የአፍሪካ የልማትና ሥልጣኔ ቋንቋ ለማድረግ የሚዲያ ባለሙያዎችን አቅም ማጎልበት ይገባል",
+    "summary": "አዲስ አበባ፣ ሕዳር 21፣ 2019 (ኤፍ ኤም ሲ) የመንግሥት ኮሙኒኬሽን አገልግሎት ሚኒስትር እናትዓለም መለሰ ከኢትዮጵያ የተባበሩት መንግሥታት የልማት ፕሮግራም (ዩኤንዲፒ) ቋሚ ተወካይ ሳሙኤል ግባይዲ ዶን ጋር ተወያይተዋል። በውይይታቸውም ሀገራዊ የልማት አጀንዳን ለማሳለጥ የሚያግዙ የአቅም ግንባታ ሥራዎችን ማጠናከር በሚቻልባቸው ጉዳዮች ዙሪያ መክረዋል። በተለይም የመደመር እሳቤ የአፍሪካ የልማትና የሥልጣኔ ",
     "source": "Fana Media",
-    "publishedAt": "Sat, 28 Nov 2026 18:35:43 +0000"
+    "publishedAt": "Mon, 30 Nov 2026 16:25:05 +0000"
   },
   {
-    "title": "ቀይ ባህርና ዓባይ፤ የኢትዮጵያ የህልውና እና የዲፕሎማሲ ምህዳር",
-    "summary": "አዲስ አበባ፣ ሕዳር 19፣ 2019 (ኤፍ ኤም ሲ) ዓባይ ከኢትዮጵያ ተራሮች ተነስቶ ለታችኛው ተፋሰስ ሀገራት የልማትና የትብብር ምንጭ እንደሚሆን ሁሉ፣ ቀይ ባህርም የኢትዮጵያን ኢኮኖሚያዊ እንቅስቃሴ ከዓለም ገበያ ጋር የሚያስተሳስር ታሪካዊ መስመር ነው። የቀይ ባህርና የባህር በር ጉዳይ በኢትዮጵያ የህልውና፣ የደህንነት፣ የልማትና የዲፕሎማሲ ስሌት ውስጥ የሚቀመጥ ዘመን ተሻጋሪ አጀንዳ ነው። ከአፍሪካ ቀንድ በ",
+    "title": "የ5ኛ ትውልድ የቴክኖሎጂ ብቃትን የታጠቀው የኢትዮጵያ አየር ኃይል",
+    "summary": "አዲስ አበባ፣ ሕዳር 21፣ 2019 ኤፍ ኤም ሲ) የኢትዮጵያ አየር ኃይል ዘጠና አንድ ዓመታትን ያስቆጠረ ረጅምና የድል ታሪክ ያለው አንጋፋ ተቋም ነው፡፡ በአሁኑ ወቅት ዘመኑን የዋጀ የ5ኛ ትውልድ የውጊያና የመከላከል አቅም እየገነባ ይገኛል። የጦር ኃይሎች ጠቅላይ ኢታማዦር ሹም ፊልድ ማርሻል ብርሃኑ ጁላ እንዳስታወቁት፣ ተቋሙ ባለፉት ሰላሳ ዓመታት ተቀዛቅዞ የነበረውን ቁመናውን ሙሉ በሙሉ ከመመለስ ባለፈ፣ በአ",
     "source": "Fana Media",
-    "publishedAt": "Sat, 28 Nov 2026 17:47:13 +0000"
+    "publishedAt": "Mon, 30 Nov 2026 14:41:35 +0000"
+  },
+  {
+    "title": "የመረጃ ጠላፊዎች የአሜሪካ አየር ኃይል ዋነኛ የክላውድ መረጃ ቋትን ሰብረው ገቡ",
+    "summary": "አዲስ አበባ፣ ሕዳር 21፣ 2019 (ኤፍ ኤም ሲ) የመረጃ ጠላፊዎች (ሃከከሮች) የአሜሪካ አየር ኃይል ዋነኛ የክላውድ ኮምፒውቲንግ መድረክ የሆነውን “ክላውድ ዋን” (Cloud One) ሰብረው መግባታቸው ተሰማ። ይህ ጥቃት እጅግ ከፍተኛ ሚስጥራዊነት ያላቸው ወታደራዊ ስልቶችን፣ የሠራተኞችን እና የሎጂስቲክስ መረጃዎችን አደጋ ላይ ሊጥል ይችላል ተብሎ ተሰግቷል። ባለፈው አንድ ወር ገደማ በመረጃ ቋቱ ስርዓት ላይ ",
+    "source": "Fana Media",
+    "publishedAt": "Mon, 30 Nov 2026 14:15:41 +0000"
+  },
+  {
+    "title": "ጠቅላይ ሚኒስትር ዐቢይ (ዶ/ር) ለሱዳን ሰላም ያቀረቡት ጥሪ በሱዳናዊያን ዘንድ ከፍተኛ ድጋፍ አግኝቷል – ሱዳናዊቷ ተመራማሪ ሳራ አል-ሰኢድ",
+    "summary": "አዲስ አበባ፣ ሕዳር 21፣ 2019 (ኤፍ ኤም ሲ) ጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር) በሱዳን ሁሉን አቀፍ ብሔራዊ ውይይት እንዲካሄድ ያቀረቡትን የሰላም ጥሪ የሱዳን ሕዝብ ዘንድ ተቀባይነት አግኝቷል አሉ በእንግሊዝ ኒውካስትል ዩኒቨርሲቲ የዓለም አቀፍ ግንኙነትና የአፍሪካ ቀንድ ጉዳዮች ተመራማሪና ተንታኝ የሆኑት ሱዳናዊቷ ሳራ አል-ሰኢድ። ጠቅላይ ሚኒስትሩ ኢትዮጵያ ሁሉም የሱዳን ወገኖች ያለምንም ቅድመ ሁ",
+    "source": "Fana Media",
+    "publishedAt": "Mon, 30 Nov 2026 11:16:08 +0000"
+  },
+  {
+    "title": "ቴክኖሎጂን በመጠቀም ድል የሚያረጋግጥ አየር ኃይል ተገንብቷል – ሌ/ጄኔራል ይልማ መርዳሳ",
+    "summary": "አዲስ አበባ፣ ሕዳር 21፣ 2019 (ኤፍ ኤም ሲ) የዲጂታል ቴክኖሎጂ በመጠቀም ድል የሚያረጋግጥ አየር ኃይል ተገንብቷል አሉ የኢትዮጵያ አየር ኃይል ዋና አዛዥ ሌተናል ጄኔራል ይልማ መርዳሳ። የኢትዮጵያ አየር ኃይል 91ኛ ዓመት የምስረታ በዓሉን በተለያዩ ሁነቶች ያከበረ ሲሆን በክብረ በዓሉ መሰረታዊ የውትድርና ስልጠና የወሰዱ 11ኛ ዙር የኢትዮጵያ አየር መንገድ ሰልጣኞችን አስመርቋል። ሌ/ጄነራል ይልማ መርዳሳ",
+    "source": "Fana Media",
+    "publishedAt": "Mon, 30 Nov 2026 10:32:07 +0000"
+  },
+  {
+    "title": "”ሚስጥር ወደ ቤት ሲመለስ”",
+    "summary": "”ሚስጥር ወደ ቤት ሲመለስ” አዲስ አበባ፣ ሕዳር 21፣ 2019 (ኤፍ ኤም ሲ) በዘመናዊው ዓለም አሁን ላይ የአንድ ሀገር ሉዓላዊነት የሚለካው በመሬት ድንበሩና በሰንደቅ ዓላማው ክብር ብቻ አይደለም። ይልቁንም የዜጎቹ ባዮሜትሪክስ፣ የጣት አሻራ፣ የዓይን ብሌንና የግል ማንነት መረጃዎች በማን እጅና በየትኛው ሀገር ሰርቨር ላይ ይገኛሉ በሚለው ቁልፍ ጥያቄ ጭምር ነው። የመረጃ ሉዓላዊነት (Data Sovereignt",
+    "source": "Fana Media",
+    "publishedAt": "Mon, 30 Nov 2026 09:57:08 +0000"
+  },
+  {
+    "title": "ዘመኑን የሚመጥን አየር ኃይል ገንብተናል – ፊልድ ማርሻል ብርሀኑ ጁላ",
+    "summary": "አዲስ አበባ፣ ሕዳር 21፣ 2019 (ኤፍ ኤም ሲ) ዘመኑን የሚመጥን አየር ኃይል ገንብተናል አሉ የጦር ኃይሎች ጠቅላይ ኤታማዦር ሹም ፊልድ ማርሻል ብርሀኑ ጁላ፡፡ የኢፌዲሪ አየር ኃይል 91ኛ ዓመት የምስረታ በዓል “በድል እና በመስዋዕትነት የደመቀ የኢትዮጵያ ሰማይ አለኝታ” በሚል መሪ ሀሳብ እየተከበረ ነው። ፊልድ ማርሻል ብርሀኑ ጁላ በዚህ ወቅት እንዳሉት፤ አየር ኃይሉ የጀግንነት፣ የሀገር ተከላካይነትና የአ",
+    "source": "Fana Media",
+    "publishedAt": "Mon, 30 Nov 2026 08:26:18 +0000"
   }
 ];
