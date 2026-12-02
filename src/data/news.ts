@@ -3,63 +3,75 @@ export type NewsItem = { title: string; summary: string; source: string; publish
 
 export const latestNews: NewsItem[] = [
   {
-    "title": "ከዲፕሎማሲያዊ ታሪክ እስከ ዓለም አቀፍ የጉባዔ ማዕከልነት፡ አዲስ አበባ",
-    "summary": "አዲስ አበባ፣ ሕዳር 21፣ 2019 ኤፍ ኤም ሲ) ዓለም አቀፍ ዲፕሎማሲ በዘመናችን ከመደበኛ የሀገራት ግንኙነት ባሻገር የጋራ ጉዳዮችን በመወያየት፣ የጋራ አቋም በመፍጠርና የትብብር አቅጣጫዎችን በመተለም የሚገለጽ ሆኗል። በዚህ ረገድ ዓለም አቀፍ ጉባዔዎችንና ኮንፈረንሶችን ማስተናገድ የሀገራትን ዲፕሎማሲያዊ ተሳትፎ ከማሳደግ ባሻገር የኢኮኖሚ ግንኙነትንና ዓለም አቀፍ ተሳትፎን ለማጠናከር ወሳኝ ሚና አለው። ኢትዮ",
-    "source": "Fana Media",
-    "publishedAt": "Mon, 30 Nov 2026 18:22:14 +0000"
+    "title": "ENDF Uncovers Anti-Vehicle Bombs Hidden by Illegal TPLF Group in Mekelle",
+    "summary": "Addis Ababa, December 2, 2026 (FMC) – The Ethiopian National Defence Force (ENDF) has uncovered an anti-vehicle bombs concealed in Mekelle by the illegal TPLF group, as security operations continue to expose and seize weapons allegedly stockpiled for destructi",
+    "source": "FBC English",
+    "publishedAt": "Wed, 02 Dec 2026 14:27:04 +0000"
   },
   {
-    "title": "የሳይበር ደህንነት መረጋገጥ ለመረጃ ደህንነትና ለሀገር ሉዓላዊነት",
-    "summary": "አዲስ አበባ፣ ሕዳር 21፣ 2019 (ኤፍ ኤም ሲ) የሳይበር ደህንነት መጠናከር የሀገርን ምስጢር ለመጠበቅና የመረጃ ሉዓላዊነትን ለማረጋገጥ ወሳኝ ነው። ኢትዮጵያ የጀመረችው የዲጂታል ጉዞ ከሳይበር ደህንነት ጋር በእጅጉ የተያያዘ እና በዋናነት ምስጢራዊ መረጃዎችን ጠብቆ ማቆየት ላይ የሚያጠነጥን ነው። ኢትዮጵያ ደህንነቱ የተጠበቀ የሳይበር ሥርዓት እንዲኖራት የተለያዩ ተግባራትን እያከናወነች ሲሆን÷ ከእነዚህ መካ",
-    "source": "Fana Media",
-    "publishedAt": "Mon, 30 Nov 2026 17:46:27 +0000"
+    "title": "Ethiopia and IAEA Step Up Nuclear Technology Cooperation for Industrial and Healthcare Development",
+    "summary": "Addis Ababa, December 2, 2026 (FMC) – Ethiopia and the International Atomic Energy Agency (IAEA) are stepping up cooperation to expand the application of nuclear science and technology in industrial development, advanced cancer care and the country’s future nu",
+    "source": "FBC English",
+    "publishedAt": "Wed, 02 Dec 2026 14:18:36 +0000"
   },
   {
-    "title": "ዘላቂ መሠረተ ልማት – ለነገዋ ኢትዮጵያ",
-    "summary": "አዲስ አበባ፣ ሕዳር 21፣ 2019 (ኤፍ ኤም ሲ) የአንድ ሀገር ኢኮኖሚያዊ ዕድገት፣ ማኅበራዊ መረጋጋትና የዜጎች የኑሮ መሻሻል በዋናነት የሚለካው በመሠረተ ልማት አውታሮቹ ጥንካሬና ተደራሽነት ነው። መሠረተ ልማት ስንል የመንገድ፣ የባቡር፣ የኃይል አቅርቦት፣ የንጹህ መጠጥ ውሃ፣ የቴሌኮሙኒኬሽን እንዲሁም የጤናና የትምህርት ተቋማትን ያካትታል። እነዚህ አውታሮች የአንድን ሀገር ኢኮኖሚ እንደ ደም ስር ሆነው የሚ",
-    "source": "Fana Media",
-    "publishedAt": "Mon, 30 Nov 2026 17:37:59 +0000"
+    "title": "Moody’s Puts Ethiopia on Upgrade Watch over Bond Exchange after PM Abiy Ahmed Recently Reported Improved Debt Sustainability",
+    "summary": "Addis Ababa, December 2, 2026 (FMC) – International credit rating agency Moody’s has placed Ethiopia’s sovereign credit ratings under review for a possible upgrade following the Government’s launch of an exchange offer for its US$1 billion international bond, ",
+    "source": "FBC English",
+    "publishedAt": "Wed, 02 Dec 2026 13:45:48 +0000"
   },
   {
-    "title": "የመደመር እሳቤን የአፍሪካ የልማትና ሥልጣኔ ቋንቋ ለማድረግ የሚዲያ ባለሙያዎችን አቅም ማጎልበት ይገባል",
-    "summary": "አዲስ አበባ፣ ሕዳር 21፣ 2019 (ኤፍ ኤም ሲ) የመንግሥት ኮሙኒኬሽን አገልግሎት ሚኒስትር እናትዓለም መለሰ ከኢትዮጵያ የተባበሩት መንግሥታት የልማት ፕሮግራም (ዩኤንዲፒ) ቋሚ ተወካይ ሳሙኤል ግባይዲ ዶን ጋር ተወያይተዋል። በውይይታቸውም ሀገራዊ የልማት አጀንዳን ለማሳለጥ የሚያግዙ የአቅም ግንባታ ሥራዎችን ማጠናከር በሚቻልባቸው ጉዳዮች ዙሪያ መክረዋል። በተለይም የመደመር እሳቤ የአፍሪካ የልማትና የሥልጣኔ ",
-    "source": "Fana Media",
-    "publishedAt": "Mon, 30 Nov 2026 16:25:05 +0000"
+    "title": "A Nation’s Strength Is Measured by How It Handles Disagreement",
+    "summary": "Addis Ababa, December 2, 2026 (FMC) — Political differences are inevitable in a country as historically deep, culturally diverse and politically complex as Ethiopia. What determines a nation’s stability, however, is not whether its people disagree, but whether",
+    "source": "FBC English",
+    "publishedAt": "Wed, 02 Dec 2026 11:57:33 +0000"
   },
   {
-    "title": "የ5ኛ ትውልድ የቴክኖሎጂ ብቃትን የታጠቀው የኢትዮጵያ አየር ኃይል",
-    "summary": "አዲስ አበባ፣ ሕዳር 21፣ 2019 ኤፍ ኤም ሲ) የኢትዮጵያ አየር ኃይል ዘጠና አንድ ዓመታትን ያስቆጠረ ረጅምና የድል ታሪክ ያለው አንጋፋ ተቋም ነው፡፡ በአሁኑ ወቅት ዘመኑን የዋጀ የ5ኛ ትውልድ የውጊያና የመከላከል አቅም እየገነባ ይገኛል። የጦር ኃይሎች ጠቅላይ ኢታማዦር ሹም ፊልድ ማርሻል ብርሃኑ ጁላ እንዳስታወቁት፣ ተቋሙ ባለፉት ሰላሳ ዓመታት ተቀዛቅዞ የነበረውን ቁመናውን ሙሉ በሙሉ ከመመለስ ባለፈ፣ በአ",
-    "source": "Fana Media",
-    "publishedAt": "Mon, 30 Nov 2026 14:41:35 +0000"
+    "title": "A Nation Cannot Keep Inheriting Its Unfinished History",
+    "summary": "Addis Ababa, December 2, 2026 (FMC) — Every generation inherits more than a country’s borders, institutions and history. It also inherits the questions its predecessors could not settle, the divisions they could not bridge and the responsibilities they left un",
+    "source": "FBC English",
+    "publishedAt": "Wed, 02 Dec 2026 11:38:18 +0000"
   },
   {
-    "title": "የመረጃ ጠላፊዎች የአሜሪካ አየር ኃይል ዋነኛ የክላውድ መረጃ ቋትን ሰብረው ገቡ",
-    "summary": "አዲስ አበባ፣ ሕዳር 21፣ 2019 (ኤፍ ኤም ሲ) የመረጃ ጠላፊዎች (ሃከከሮች) የአሜሪካ አየር ኃይል ዋነኛ የክላውድ ኮምፒውቲንግ መድረክ የሆነውን “ክላውድ ዋን” (Cloud One) ሰብረው መግባታቸው ተሰማ። ይህ ጥቃት እጅግ ከፍተኛ ሚስጥራዊነት ያላቸው ወታደራዊ ስልቶችን፣ የሠራተኞችን እና የሎጂስቲክስ መረጃዎችን አደጋ ላይ ሊጥል ይችላል ተብሎ ተሰግቷል። ባለፈው አንድ ወር ገደማ በመረጃ ቋቱ ስርዓት ላይ ",
-    "source": "Fana Media",
-    "publishedAt": "Mon, 30 Nov 2026 14:15:41 +0000"
+    "title": "The Dialogue Hall Falls Silent; Ethiopia’s Institutions Take Up the Pen",
+    "summary": "Addis Ababa, December 2, 2026 (FMC) — The conclusion of Ethiopia’s historic National Dialogue conference in August did not bring the country’s search for answers to its longstanding national questions to an end. Rather, it brought those questions to a differen",
+    "source": "FBC English",
+    "publishedAt": "Wed, 02 Dec 2026 11:20:09 +0000"
   },
   {
-    "title": "ጠቅላይ ሚኒስትር ዐቢይ (ዶ/ር) ለሱዳን ሰላም ያቀረቡት ጥሪ በሱዳናዊያን ዘንድ ከፍተኛ ድጋፍ አግኝቷል – ሱዳናዊቷ ተመራማሪ ሳራ አል-ሰኢድ",
-    "summary": "አዲስ አበባ፣ ሕዳር 21፣ 2019 (ኤፍ ኤም ሲ) ጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር) በሱዳን ሁሉን አቀፍ ብሔራዊ ውይይት እንዲካሄድ ያቀረቡትን የሰላም ጥሪ የሱዳን ሕዝብ ዘንድ ተቀባይነት አግኝቷል አሉ በእንግሊዝ ኒውካስትል ዩኒቨርሲቲ የዓለም አቀፍ ግንኙነትና የአፍሪካ ቀንድ ጉዳዮች ተመራማሪና ተንታኝ የሆኑት ሱዳናዊቷ ሳራ አል-ሰኢድ። ጠቅላይ ሚኒስትሩ ኢትዮጵያ ሁሉም የሱዳን ወገኖች ያለምንም ቅድመ ሁ",
-    "source": "Fana Media",
-    "publishedAt": "Mon, 30 Nov 2026 11:16:08 +0000"
+    "title": "Ethiopian PM Abiy Ahmed Extends Condolences on the Passing of US Billionaire Philanthropist Warren Buffett, Cites His Legacy in Ethiopia and Africa",
+    "summary": "Addis Ababa, December 2, 2026 (FMC) – Ethiopian Prime Minister Abiy Ahmed has extended condolences following the passing of US billionaire investor and philanthropist Warren Buffett, recognizing his contributions to health and development in Ethiopia and acros",
+    "source": "FBC English",
+    "publishedAt": "Wed, 02 Dec 2026 05:02:33 +0000"
   },
   {
-    "title": "ቴክኖሎጂን በመጠቀም ድል የሚያረጋግጥ አየር ኃይል ተገንብቷል – ሌ/ጄኔራል ይልማ መርዳሳ",
-    "summary": "አዲስ አበባ፣ ሕዳር 21፣ 2019 (ኤፍ ኤም ሲ) የዲጂታል ቴክኖሎጂ በመጠቀም ድል የሚያረጋግጥ አየር ኃይል ተገንብቷል አሉ የኢትዮጵያ አየር ኃይል ዋና አዛዥ ሌተናል ጄኔራል ይልማ መርዳሳ። የኢትዮጵያ አየር ኃይል 91ኛ ዓመት የምስረታ በዓሉን በተለያዩ ሁነቶች ያከበረ ሲሆን በክብረ በዓሉ መሰረታዊ የውትድርና ስልጠና የወሰዱ 11ኛ ዙር የኢትዮጵያ አየር መንገድ ሰልጣኞችን አስመርቋል። ሌ/ጄነራል ይልማ መርዳሳ",
-    "source": "Fana Media",
-    "publishedAt": "Mon, 30 Nov 2026 10:32:07 +0000"
+    "title": "How Did Ethiopia’s Railway Pull the Plug on Decades of Dysfunction?",
+    "summary": "Addis Ababa, December 2, 2026 (FMC) – For generations, getting fertilizer from the port of Djibouti to Ethiopian farmers was a race against time that the country’s logistics system repeatedly struggled to win. Lengthy procedures, disjointed transportation arra",
+    "source": "FBC English",
+    "publishedAt": "Tue, 01 Dec 2026 23:53:38 +0000"
   },
   {
-    "title": "”ሚስጥር ወደ ቤት ሲመለስ”",
-    "summary": "”ሚስጥር ወደ ቤት ሲመለስ” አዲስ አበባ፣ ሕዳር 21፣ 2019 (ኤፍ ኤም ሲ) በዘመናዊው ዓለም አሁን ላይ የአንድ ሀገር ሉዓላዊነት የሚለካው በመሬት ድንበሩና በሰንደቅ ዓላማው ክብር ብቻ አይደለም። ይልቁንም የዜጎቹ ባዮሜትሪክስ፣ የጣት አሻራ፣ የዓይን ብሌንና የግል ማንነት መረጃዎች በማን እጅና በየትኛው ሀገር ሰርቨር ላይ ይገኛሉ በሚለው ቁልፍ ጥያቄ ጭምር ነው። የመረጃ ሉዓላዊነት (Data Sovereignt",
-    "source": "Fana Media",
-    "publishedAt": "Mon, 30 Nov 2026 09:57:08 +0000"
+    "title": "US Billionaire Investor and Berkshire Hathaway Founder Warren Buffett Dies at 96",
+    "summary": "Addis Ababa, December 1, 2026 (FMC) – American billionaire investor Warren Buffett, one of the world’s most influential business figures and the longtime leader of Berkshire Hathaway, has died at the age of 96, the company announced on Tuesday. Widely known as",
+    "source": "FBC English",
+    "publishedAt": "Tue, 01 Dec 2026 23:36:14 +0000"
   },
   {
-    "title": "ዘመኑን የሚመጥን አየር ኃይል ገንብተናል – ፊልድ ማርሻል ብርሀኑ ጁላ",
-    "summary": "አዲስ አበባ፣ ሕዳር 21፣ 2019 (ኤፍ ኤም ሲ) ዘመኑን የሚመጥን አየር ኃይል ገንብተናል አሉ የጦር ኃይሎች ጠቅላይ ኤታማዦር ሹም ፊልድ ማርሻል ብርሀኑ ጁላ፡፡ የኢፌዲሪ አየር ኃይል 91ኛ ዓመት የምስረታ በዓል “በድል እና በመስዋዕትነት የደመቀ የኢትዮጵያ ሰማይ አለኝታ” በሚል መሪ ሀሳብ እየተከበረ ነው። ፊልድ ማርሻል ብርሀኑ ጁላ በዚህ ወቅት እንዳሉት፤ አየር ኃይሉ የጀግንነት፣ የሀገር ተከላካይነትና የአ",
+    "title": "The Unfinished Journey Toward Ethiopia’s Shared Future",
+    "summary": "Addis Ababa, December 2, 2026 (FMC) — After more than four years of preparation, nationwide consultations and intensive deliberations, Ethiopia’s National Dialogue has reached a consequential new stage. Its recommendations have been submitted to the country’s ",
+    "source": "FBC English",
+    "publishedAt": "Tue, 01 Dec 2026 23:13:07 +0000"
+  },
+  {
+    "title": "ኢትዮጵያን ወደ አዲስ የታሪክ ምዕራፍ ያሻገረው ሀገራዊ ምክክር",
+    "summary": "አዲስ አበባ፣ ሕዳር 22፣ 2019 (ኤፍ ኤም ሲ) የብዝሃ ማንነት ባለቤቷ ኢትዮጵያ ለዘመናት የዘለቁ ፖለቲካዊ፣ ታሪካዊና ማህበራዊ አለመግባባቶችን በሰላማዊ መንገድ ለመፍታት ሀገራዊ ምክክር አካሂዳለች። በፖለቲካ፣ በታሪክና በሌሎች ጉዳዮች የተፈጠሩ ለዘመናት የዘለቁ ልዩነቶችና ቁርሾዎችን በመነጋገርና በመደማመጥ ለመሻገር የተካሄደው ይህ ታሪካዊ ምክክር በሀገሪቱ የፖለቲካ ታሪክ ውስጥ አዲስ ምዕራፍ ከፍቷል። ሀገ",
     "source": "Fana Media",
-    "publishedAt": "Mon, 30 Nov 2026 08:26:18 +0000"
+    "publishedAt": "Tue, 01 Dec 2026 16:59:14 +0000"
+  },
+  {
+    "title": "አቶ መሐመድ እድሪስ ከሕንድ አምባሳደር ጋር በመከላከያና ወታደራዊ ትብብር ዙሪያ ተወያዩ",
+    "summary": "አዲስ አበባ፣ ሕዳር 22፣ 2019 (ኤፍ ኤም ሲ) የመከላከያ ሚኒስትር አቶ መሐመድ እድሪስ በኢትዮጵያ የሕንድ አምባሳደር ሽሪ ደቬሽ ኡታም ጋር በሁለቱ ሀገራት የመከላከያና ወታደራዊ ትብብር ዙሪያ ተወያይተዋል። የመከላከያ ሚኒስትሩ በውይይቱ ወቅት፤ ኢትዮጵያና ሕንድ ያላቸውን ታሪካዊ ወዳጅነትና ስትራቴጂያዊ አጋርነት በአቅም ግንባታ፣ በቴክኖሎጂ፣ በወታደራዊ ኢንዱስትሪና በዕውቀት ሽግግር መስኮች በጋራ በመሥራት ",
+    "source": "Fana Media",
+    "publishedAt": "Tue, 01 Dec 2026 14:01:44 +0000"
   }
 ];
