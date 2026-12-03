@@ -3,75 +3,75 @@ export type NewsItem = { title: string; summary: string; source: string; publish
 
 export const latestNews: NewsItem[] = [
   {
-    "title": "ENDF Uncovers Anti-Vehicle Bombs Hidden by Illegal TPLF Group in Mekelle",
-    "summary": "Addis Ababa, December 2, 2026 (FMC) – The Ethiopian National Defence Force (ENDF) has uncovered an anti-vehicle bombs concealed in Mekelle by the illegal TPLF group, as security operations continue to expose and seize weapons allegedly stockpiled for destructi",
+    "title": "Four Years Against the Predictions: The National Dialogue’s Record and the Road Ahead",
+    "summary": "Addis Ababa, December 3, 2026 (FMC) — Four years of nationwide consultations and deliberations have brought Ethiopia’s National Dialogue to a decisive institutional juncture: its recommendations are no longer confined to a record of public deliberation but are",
     "source": "FBC English",
-    "publishedAt": "Wed, 02 Dec 2026 14:27:04 +0000"
+    "publishedAt": "Thu, 03 Dec 2026 19:00:54 +0000"
   },
   {
-    "title": "Ethiopia and IAEA Step Up Nuclear Technology Cooperation for Industrial and Healthcare Development",
-    "summary": "Addis Ababa, December 2, 2026 (FMC) – Ethiopia and the International Atomic Energy Agency (IAEA) are stepping up cooperation to expand the application of nuclear science and technology in industrial development, advanced cancer care and the country’s future nu",
+    "title": "What Ethiopia Owes Its Next Generation",
+    "summary": "Addis Ababa, December 3, 2026 (FMC) — Every generation inherits a country shaped by the choices, achievements and unresolved questions of those who came before it. It also leaves something behind: institutions that can endure, opportunities that can be expande",
     "source": "FBC English",
-    "publishedAt": "Wed, 02 Dec 2026 14:18:36 +0000"
+    "publishedAt": "Thu, 03 Dec 2026 15:00:37 +0000"
   },
   {
-    "title": "Moody’s Puts Ethiopia on Upgrade Watch over Bond Exchange after PM Abiy Ahmed Recently Reported Improved Debt Sustainability",
-    "summary": "Addis Ababa, December 2, 2026 (FMC) – International credit rating agency Moody’s has placed Ethiopia’s sovereign credit ratings under review for a possible upgrade following the Government’s launch of an exchange offer for its US$1 billion international bond, ",
+    "title": "Ethiopia’s Constitutional Amendment Fulfils Article 105 Requirements after Broad Public Deliberation: PM Abiy",
+    "summary": "Addis Ababa, December 3, 2026 (FMC) — Prime Minister Abiy Ahmed (PhD) has outlined the extensive public consultations and constitutional procedures behind Ethiopia’s constitutional amendment, following its approval by the House of Peoples’ Representatives and ",
     "source": "FBC English",
-    "publishedAt": "Wed, 02 Dec 2026 13:45:48 +0000"
+    "publishedAt": "Thu, 03 Dec 2026 12:50:20 +0000"
   },
   {
-    "title": "A Nation’s Strength Is Measured by How It Handles Disagreement",
-    "summary": "Addis Ababa, December 2, 2026 (FMC) — Political differences are inevitable in a country as historically deep, culturally diverse and politically complex as Ethiopia. What determines a nation’s stability, however, is not whether its people disagree, but whether",
+    "title": "PM Abiy: Constitutionalism Must Keep Ethiopia’s Supreme Law Responsive to a Changing Society",
+    "summary": "Addis Ababa, December 3, 2026 (FMC) — Ethiopia’s Constitution must provide enduring legal foundations for the state while remaining open to carefully considered changes as society evolves, Prime Minister Abiy Ahmed (PhD) has said, outlining his government’s ap",
     "source": "FBC English",
-    "publishedAt": "Wed, 02 Dec 2026 11:57:33 +0000"
+    "publishedAt": "Thu, 03 Dec 2026 12:31:08 +0000"
   },
   {
-    "title": "A Nation Cannot Keep Inheriting Its Unfinished History",
-    "summary": "Addis Ababa, December 2, 2026 (FMC) — Every generation inherits more than a country’s borders, institutions and history. It also inherits the questions its predecessors could not settle, the divisions they could not bridge and the responsibilities they left un",
+    "title": "PM Abiy: Constitutional Reform Marks Ethiopia’s Shift from Repeated Resets to Lasting Institutional Foundations",
+    "summary": "Addis Ababa, December 3, 2026 (FMC) — Ethiopian Prime Minister Abiy Ahmed (PhD) says the constitutional amendment approved by the country’s two federal Houses marks a significant step in Ethiopia’s effort to move beyond recurring cycles of dismantling existing",
     "source": "FBC English",
-    "publishedAt": "Wed, 02 Dec 2026 11:38:18 +0000"
+    "publishedAt": "Thu, 03 Dec 2026 12:16:57 +0000"
   },
   {
-    "title": "The Dialogue Hall Falls Silent; Ethiopia’s Institutions Take Up the Pen",
-    "summary": "Addis Ababa, December 2, 2026 (FMC) — The conclusion of Ethiopia’s historic National Dialogue conference in August did not bring the country’s search for answers to its longstanding national questions to an end. Rather, it brought those questions to a differen",
+    "title": "LATEST | Ethiopia’s Two Federal Houses Approve Constitutional Amendment Draft Following Regional Endorsements",
+    "summary": "Addis Ababa, December 3, 2026 (FMC) — Ethiopia’s two federal legislative Houses have approved a draft constitutional amendment emerging from the National Dialogue process, marking a major development in the country’s efforts to translate recommendations from i",
     "source": "FBC English",
-    "publishedAt": "Wed, 02 Dec 2026 11:20:09 +0000"
+    "publishedAt": "Thu, 03 Dec 2026 11:44:33 +0000"
   },
   {
-    "title": "Ethiopian PM Abiy Ahmed Extends Condolences on the Passing of US Billionaire Philanthropist Warren Buffett, Cites His Legacy in Ethiopia and Africa",
-    "summary": "Addis Ababa, December 2, 2026 (FMC) – Ethiopian Prime Minister Abiy Ahmed has extended condolences following the passing of US billionaire investor and philanthropist Warren Buffett, recognizing his contributions to health and development in Ethiopia and acros",
+    "title": "Chinese Enterprises Positioned as Strategic Partners in Ethiopia’s 2025–2050 Development Agenda: HPR Speaker",
+    "summary": "Addis Ababa, December 3, 2026 (FMC) – Chinese enterprises operating in Ethiopia have an important role to play in translating the country’s long-term development ambitions into tangible economic and social gains, particularly under the Medemer Grand Strategy 2",
     "source": "FBC English",
-    "publishedAt": "Wed, 02 Dec 2026 05:02:33 +0000"
+    "publishedAt": "Thu, 03 Dec 2026 11:32:47 +0000"
   },
   {
-    "title": "How Did Ethiopia’s Railway Pull the Plug on Decades of Dysfunction?",
-    "summary": "Addis Ababa, December 2, 2026 (FMC) – For generations, getting fertilizer from the port of Djibouti to Ethiopian farmers was a race against time that the country’s logistics system repeatedly struggled to win. Lengthy procedures, disjointed transportation arra",
+    "title": "Chinese Enterprises’ CSR Contributions Deepen Ethiopia–China Economic Partnership: EIC",
+    "summary": "Addis Ababa, December 3, 2026 (FMC) – Corporate social responsibility initiatives undertaken by Chinese enterprises operating in Ethiopia are extending the benefits of bilateral economic cooperation beyond commercial investment, strengthening community develop",
     "source": "FBC English",
-    "publishedAt": "Tue, 01 Dec 2026 23:53:38 +0000"
+    "publishedAt": "Thu, 03 Dec 2026 11:24:47 +0000"
   },
   {
-    "title": "US Billionaire Investor and Berkshire Hathaway Founder Warren Buffett Dies at 96",
-    "summary": "Addis Ababa, December 1, 2026 (FMC) – American billionaire investor Warren Buffett, one of the world’s most influential business figures and the longtime leader of Berkshire Hathaway, has died at the age of 96, the company announced on Tuesday. Widely known as",
+    "title": "Ethiopia Calls for Africa to Become a Creator, Not Just Consumer, of AI Technologies",
+    "summary": "Addis Ababa, December 3, 2026 (FMC)– Ethiopia has called for stronger African collaboration in artificial intelligence (AI) research, innovation and technological development, urging the continent to move beyond consuming AI technologies and become an active c",
     "source": "FBC English",
-    "publishedAt": "Tue, 01 Dec 2026 23:36:14 +0000"
+    "publishedAt": "Thu, 03 Dec 2026 10:46:08 +0000"
   },
   {
-    "title": "The Unfinished Journey Toward Ethiopia’s Shared Future",
-    "summary": "Addis Ababa, December 2, 2026 (FMC) — After more than four years of preparation, nationwide consultations and intensive deliberations, Ethiopia’s National Dialogue has reached a consequential new stage. Its recommendations have been submitted to the country’s ",
+    "title": "PM Abiy Ahmed Receives Message from South Sudanese President Salva Kiir",
+    "summary": "Addis Ababa, December 3, 2026 (FMC) – Ethiopian Prime Minister Abiy Ahmed (PhD) has received a high-level delegation from South Sudan, led by Minister of Presidential Affairs Africano Mande Gedima, who delivered a message from President Salva Kiir Mayardit at ",
     "source": "FBC English",
-    "publishedAt": "Tue, 01 Dec 2026 23:13:07 +0000"
+    "publishedAt": "Thu, 03 Dec 2026 10:29:54 +0000"
   },
   {
-    "title": "ኢትዮጵያን ወደ አዲስ የታሪክ ምዕራፍ ያሻገረው ሀገራዊ ምክክር",
-    "summary": "አዲስ አበባ፣ ሕዳር 22፣ 2019 (ኤፍ ኤም ሲ) የብዝሃ ማንነት ባለቤቷ ኢትዮጵያ ለዘመናት የዘለቁ ፖለቲካዊ፣ ታሪካዊና ማህበራዊ አለመግባባቶችን በሰላማዊ መንገድ ለመፍታት ሀገራዊ ምክክር አካሂዳለች። በፖለቲካ፣ በታሪክና በሌሎች ጉዳዮች የተፈጠሩ ለዘመናት የዘለቁ ልዩነቶችና ቁርሾዎችን በመነጋገርና በመደማመጥ ለመሻገር የተካሄደው ይህ ታሪካዊ ምክክር በሀገሪቱ የፖለቲካ ታሪክ ውስጥ አዲስ ምዕራፍ ከፍቷል። ሀገ",
+    "title": "የኢትዮጵያ አዲሱ የዕድገት ምዕራፍ",
+    "summary": "አዲስ አበባ፣ ሕዳር 24፣ 2019 ዓ.ም (ኤፍ ኤም ሲ) የኢትዮጵያ ኢኮኖሚ ባለፉት ሁለት አስርት ዓመታት ውስጥ ከሰሃራ በታች ካሉ የአፍሪካ ሃገራት ፈጣን ከሚባሉት ተርታ ተሰልፎ ቆይቷል። በመደመር መንግሥት በቅርብ ዓመታት ውስጥ የተወሰዱት የማክሮ ኢኮኖሚ ማሻሻያዎች እና የዘርፍ ልማቶችም ኢኮኖሚው የማገገምና የማደግ አቅሙን እንዲያስቀጥል አድርገውታል። በመንግሥት፣ በብሔራዊ ስትራቴጂ ሚኒስቴር እና በኢትዮጵያ ",
     "source": "Fana Media",
-    "publishedAt": "Tue, 01 Dec 2026 16:59:14 +0000"
+    "publishedAt": "Thu, 03 Dec 2026 06:04:56 +0000"
   },
   {
-    "title": "አቶ መሐመድ እድሪስ ከሕንድ አምባሳደር ጋር በመከላከያና ወታደራዊ ትብብር ዙሪያ ተወያዩ",
-    "summary": "አዲስ አበባ፣ ሕዳር 22፣ 2019 (ኤፍ ኤም ሲ) የመከላከያ ሚኒስትር አቶ መሐመድ እድሪስ በኢትዮጵያ የሕንድ አምባሳደር ሽሪ ደቬሽ ኡታም ጋር በሁለቱ ሀገራት የመከላከያና ወታደራዊ ትብብር ዙሪያ ተወያይተዋል። የመከላከያ ሚኒስትሩ በውይይቱ ወቅት፤ ኢትዮጵያና ሕንድ ያላቸውን ታሪካዊ ወዳጅነትና ስትራቴጂያዊ አጋርነት በአቅም ግንባታ፣ በቴክኖሎጂ፣ በወታደራዊ ኢንዱስትሪና በዕውቀት ሽግግር መስኮች በጋራ በመሥራት ",
+    "title": "ኢትዮጵያ ቀይ ባህርን ወይስ ቀይ ባህር ኢትዮጵያን?",
+    "summary": "አዲስ አበባ፣ ሕዳር 23፣ 2019 (ኤፍ ኤም ሲ) በዓለም ካርታ ላይ ቀይ ባህር በአፍሪካና በእስያ መካከል የተዘረጋ የውሃ አካል ቢመስልም እውነታው ግን ከጂኦግራፊያዊ አቀማመጡ እጅግ የራቀ ትርጉም አለው። ቀይ ባህር የዓለም ሥልጣኔዎች መገናኛ፣ የንግድ መስመሮች ማዕከል፣ የኃያላን ሀገራት የፉክክር መድረክና የዓለም ኢኮኖሚ የደም ሥር ነው። ለሃገራችን ኢትዮጵያ ደግሞ ቀይ ባህር የታሪኳ አካል፣ የሥልጣኔዋ መስፋ",
     "source": "Fana Media",
-    "publishedAt": "Tue, 01 Dec 2026 14:01:44 +0000"
+    "publishedAt": "Wed, 02 Dec 2026 18:02:00 +0000"
   }
 ];
