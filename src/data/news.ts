@@ -3,10 +3,58 @@ export type NewsItem = { title: string; summary: string; source: string; publish
 
 export const latestNews: NewsItem[] = [
   {
+    "title": "Ethiopia’s Constitution Is a Social Contract Reflecting the Collective Consensus of the People: Government Chief Whip",
+    "summary": "Addis Ababa, December 4, 2026 (FMC) — Ethiopia’s Constitution should be understood not as an untouchable dogma but as a social contract reflecting the collective consensus of the people, Minister of Government Chief Whip Fikadu Tesema said. Speaking on the con",
+    "source": "FBC English",
+    "publishedAt": "Fri, 04 Dec 2026 09:41:25 +0000"
+  },
+  {
+    "title": "Ethiopian Parliament Approves Proclamation to Bring Amended Constitution into Force",
+    "summary": "Addis Ababa, December 4, 2026 (FMC) — Ethiopia’s House of Peoples’ Representatives today unanimously approved a proclamation formally announcing the entry into force of the country’s amended Constitution and providing the legal basis for its publication in the",
+    "source": "FBC English",
+    "publishedAt": "Fri, 04 Dec 2026 09:32:38 +0000"
+  },
+  {
+    "title": "Ethiopia’s Constitutional Evolution: From Imperial Charters to a Renewed National Framework",
+    "summary": "Addis Ababa, December 4, 2026 (FMC) — Ethiopia’s newly ratified constitutional amendment marks another significant stage in a century-long process of constitutional development, bringing renewed attention to the country’s evolving political institutions, the r",
+    "source": "FBC English",
+    "publishedAt": "Fri, 04 Dec 2026 09:20:41 +0000"
+  },
+  {
+    "title": "PM Abiy Inaugurates 28th Domestic Airport, Strengthening Ethiopia’s National Connectivity",
+    "summary": "Addis Ababa, December 4, 2026 (FMC) – Ethiopian Prime Minister Abiy Ahmed (PhD) has inaugurated Gore-Metu Aba Gemechis Airport in Oromia Region, bringing Ethiopia’s domestic airport destinations to 28 and marking another step in expanding national connectivity",
+    "source": "FBC English",
+    "publishedAt": "Fri, 04 Dec 2026 09:14:39 +0000"
+  },
+  {
     "title": "Four Years Against the Predictions: The National Dialogue’s Record and the Road Ahead",
     "summary": "Addis Ababa, December 3, 2026 (FMC) — Four years of nationwide consultations and deliberations have brought Ethiopia’s National Dialogue to a decisive institutional juncture: its recommendations are no longer confined to a record of public deliberation but are",
     "source": "FBC English",
     "publishedAt": "Thu, 03 Dec 2026 19:00:54 +0000"
+  },
+  {
+    "title": "ከዜሮ የመጀመር ዑደት የተሰበረበት ታሪካዊ ምዕራፍ",
+    "summary": "አዲስ አበባ፣ ሕዳር 24፣ 2019 (ኤፍ ኤም ሲ) ለረጅም ዘመናት የሀገራችን ፈተና የተጀመረውን ማሳደግ ሳይሆን እንደገና ከዜሮ መጀመር፣ የተገነባውን ማጽናት ሳይሆን በአዲስ መተካት ሆኖ ቆይቷል። በአሁኑ ወቅት የሀገር ግንባታን በቀጣይነት፣ በተቋማዊ ጥንካሬና በትውልዶች ቅብብሎሽ የማስቀጠል አስፈላጊነት በተግባር እየተገለጠ ነው። የቀደመውን ሁሉ መካድ ሳይሆን ጠቃሚውን መውረስ፣ ድክመቱን ማረምና አዲሱን ከነባሩ",
+    "source": "Fana Media",
+    "publishedAt": "Thu, 03 Dec 2026 16:50:38 +0000"
+  },
+  {
+    "title": "ምክክር የጠንካራ አንድነትና የብልጽግና ጉዞ",
+    "summary": "አዲስ አበባ፣ ሕዳር 24፣ 2019 (ኤፍ ኤም ሲ) የፖለቲካ ባህል ሲዳብር ሀሳብን በነጻነት መግለጽ፣ የተለየ አመለካከትን ማክበር እና በጋራ ጉዳዮች ላይ ሁሉን አሳትፎ መፍትሔ ማፈላለግ ከባድ ጉዳይ አይሆንም። ይህ ዓይነቱ አካታች አካሄድ ዜጎች የሀገራቸው ችግሮች ተመልካች ሳይሆኑ የመፍትሔው አካል እንዲሆኑ ያስችላል። የተለያዩ ድምጾች የሚደመጡበት ክፍት የውይይት መድረክ ሲኖር፣ አለመግባባቶች ወደ ግጭት ከመሸጋ",
+    "source": "Fana Media",
+    "publishedAt": "Thu, 03 Dec 2026 16:27:06 +0000"
+  },
+  {
+    "title": "የመደመር ሀሳብን ያጸናው የሕገ መንግሥት ማሻሻያ",
+    "summary": "አዲስ አበባ፣ ሕዳር 24፣ 2019 (ኤፍ ኤም ሲ) አንዳንድ ሀገራት ታሪካቸውን በሰሩት ነገር ይጽፋሉ። ኢትዮጵያ ግን ታሪኳን በሁለት ቀለም ጽፋለች፦ በመሥዋዕትነት ቀለምና በማፍረስ ቀለም። ነጻነቷን በደምና በአጥንት ጠብቃ የኖረች ሀገር ናት። ጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር) እንዳስታወሱት፣ ኢትዮጵያ የራሷን ነጻነት በመሥዋዕትነት ጠብቃ የኖረች ሀገር ናት። ነገር ግን በሌላ በኩል፣ በየጊዜው እያፈረሱ የ",
+    "source": "Fana Media",
+    "publishedAt": "Thu, 03 Dec 2026 16:02:03 +0000"
+  },
+  {
+    "title": "የሕገ መንግሥት ማሻሻያ ሂደቱ ከመነሻው የህዝብ ሉዓለዊነትና ሕገ መንግሥታዊ ሥርዓት የተረጋገጠበት ታሪካዊ ድል ነው – የመንግሥት ኮሙኒኬሽን አገልግሎት",
+    "summary": "አዲስ አበባ፣ ሕዳር 24፣ 2019 (ኤፍ ኤም ሲ) የሕገ መንግሥት ማሻሻያ ሂደቱ ከመነሻው የህዝብ ሉዓለዊነት የተረጋገጠበትና በሕገ መንግሥታዊ ሥርዓት ውስጥ የተከናወነ ታሪካዊ ድል ነው አለ የኢፌዴሪ የመንግሥት ኮሙኒኬሽን አገልግሎት። የኢፌዴሪ የመንግሥት ኮሙኒኬሽን አገልግሎት በዛሬው ዕለት የኢፌዴሪ የፌዴሬሽን ምክር ቤት እና የኢፌዴሪ የሕዝብ ተወካዮች ምክር ቤት የሕገ መንግሥት ማሻሻያውን በይፋ ማጽደቃቸውን ",
+    "source": "Fana Media",
+    "publishedAt": "Thu, 03 Dec 2026 15:32:31 +0000"
   },
   {
     "title": "What Ethiopia Owes Its Next Generation",
@@ -15,63 +63,15 @@ export const latestNews: NewsItem[] = [
     "publishedAt": "Thu, 03 Dec 2026 15:00:37 +0000"
   },
   {
-    "title": "Ethiopia’s Constitutional Amendment Fulfils Article 105 Requirements after Broad Public Deliberation: PM Abiy",
-    "summary": "Addis Ababa, December 3, 2026 (FMC) — Prime Minister Abiy Ahmed (PhD) has outlined the extensive public consultations and constitutional procedures behind Ethiopia’s constitutional amendment, following its approval by the House of Peoples’ Representatives and ",
-    "source": "FBC English",
-    "publishedAt": "Thu, 03 Dec 2026 12:50:20 +0000"
-  },
-  {
-    "title": "PM Abiy: Constitutionalism Must Keep Ethiopia’s Supreme Law Responsive to a Changing Society",
-    "summary": "Addis Ababa, December 3, 2026 (FMC) — Ethiopia’s Constitution must provide enduring legal foundations for the state while remaining open to carefully considered changes as society evolves, Prime Minister Abiy Ahmed (PhD) has said, outlining his government’s ap",
-    "source": "FBC English",
-    "publishedAt": "Thu, 03 Dec 2026 12:31:08 +0000"
-  },
-  {
-    "title": "PM Abiy: Constitutional Reform Marks Ethiopia’s Shift from Repeated Resets to Lasting Institutional Foundations",
-    "summary": "Addis Ababa, December 3, 2026 (FMC) — Ethiopian Prime Minister Abiy Ahmed (PhD) says the constitutional amendment approved by the country’s two federal Houses marks a significant step in Ethiopia’s effort to move beyond recurring cycles of dismantling existing",
-    "source": "FBC English",
-    "publishedAt": "Thu, 03 Dec 2026 12:16:57 +0000"
-  },
-  {
-    "title": "LATEST | Ethiopia’s Two Federal Houses Approve Constitutional Amendment Draft Following Regional Endorsements",
-    "summary": "Addis Ababa, December 3, 2026 (FMC) — Ethiopia’s two federal legislative Houses have approved a draft constitutional amendment emerging from the National Dialogue process, marking a major development in the country’s efforts to translate recommendations from i",
-    "source": "FBC English",
-    "publishedAt": "Thu, 03 Dec 2026 11:44:33 +0000"
-  },
-  {
-    "title": "Chinese Enterprises Positioned as Strategic Partners in Ethiopia’s 2025–2050 Development Agenda: HPR Speaker",
-    "summary": "Addis Ababa, December 3, 2026 (FMC) – Chinese enterprises operating in Ethiopia have an important role to play in translating the country’s long-term development ambitions into tangible economic and social gains, particularly under the Medemer Grand Strategy 2",
-    "source": "FBC English",
-    "publishedAt": "Thu, 03 Dec 2026 11:32:47 +0000"
-  },
-  {
-    "title": "Chinese Enterprises’ CSR Contributions Deepen Ethiopia–China Economic Partnership: EIC",
-    "summary": "Addis Ababa, December 3, 2026 (FMC) – Corporate social responsibility initiatives undertaken by Chinese enterprises operating in Ethiopia are extending the benefits of bilateral economic cooperation beyond commercial investment, strengthening community develop",
-    "source": "FBC English",
-    "publishedAt": "Thu, 03 Dec 2026 11:24:47 +0000"
-  },
-  {
-    "title": "Ethiopia Calls for Africa to Become a Creator, Not Just Consumer, of AI Technologies",
-    "summary": "Addis Ababa, December 3, 2026 (FMC)– Ethiopia has called for stronger African collaboration in artificial intelligence (AI) research, innovation and technological development, urging the continent to move beyond consuming AI technologies and become an active c",
-    "source": "FBC English",
-    "publishedAt": "Thu, 03 Dec 2026 10:46:08 +0000"
-  },
-  {
-    "title": "PM Abiy Ahmed Receives Message from South Sudanese President Salva Kiir",
-    "summary": "Addis Ababa, December 3, 2026 (FMC) – Ethiopian Prime Minister Abiy Ahmed (PhD) has received a high-level delegation from South Sudan, led by Minister of Presidential Affairs Africano Mande Gedima, who delivered a message from President Salva Kiir Mayardit at ",
-    "source": "FBC English",
-    "publishedAt": "Thu, 03 Dec 2026 10:29:54 +0000"
-  },
-  {
-    "title": "የኢትዮጵያ አዲሱ የዕድገት ምዕራፍ",
-    "summary": "አዲስ አበባ፣ ሕዳር 24፣ 2019 ዓ.ም (ኤፍ ኤም ሲ) የኢትዮጵያ ኢኮኖሚ ባለፉት ሁለት አስርት ዓመታት ውስጥ ከሰሃራ በታች ካሉ የአፍሪካ ሃገራት ፈጣን ከሚባሉት ተርታ ተሰልፎ ቆይቷል። በመደመር መንግሥት በቅርብ ዓመታት ውስጥ የተወሰዱት የማክሮ ኢኮኖሚ ማሻሻያዎች እና የዘርፍ ልማቶችም ኢኮኖሚው የማገገምና የማደግ አቅሙን እንዲያስቀጥል አድርገውታል። በመንግሥት፣ በብሔራዊ ስትራቴጂ ሚኒስቴር እና በኢትዮጵያ ",
+    "title": "ከማፍረስ ወደ ማጽናት የተደረገ የፖለቲካ ባህል ሽግግር",
+    "summary": "አዲስ አበባ፣ ሕዳር 24፣ 2019 (ኤፍ ኤም ሲ) ኢትዮጵያ ውጫዊ ነጻነቷን በመሥዋዕትነት ጠብቃ ብትኖርም፣ በውስጥ ፖለቲካዊ ታሪኳ ግን ነባሩን እያረሙና እያሻሻሉ ከማጽናት ይልቅ የነበረው እያፈረሱ ከዜሮ የመነሣት አባዜ ዕድገቷን፣ ሥልጣኔዋንና ታላቅነቷን ሲጎዳው ቆይቷል። ይህ አካሄድ ግጭትን፣ የሕይወት መጥፋትን፣ መፈናቀልንና የንብረት ውድመትን በማስከተል ሀገሪቱን ከቀውስ አዙሪት እንዳትወጣ እንቅፋት ሆኗል። ",
     "source": "Fana Media",
-    "publishedAt": "Thu, 03 Dec 2026 06:04:56 +0000"
+    "publishedAt": "Thu, 03 Dec 2026 14:44:29 +0000"
   },
   {
-    "title": "ኢትዮጵያ ቀይ ባህርን ወይስ ቀይ ባህር ኢትዮጵያን?",
-    "summary": "አዲስ አበባ፣ ሕዳር 23፣ 2019 (ኤፍ ኤም ሲ) በዓለም ካርታ ላይ ቀይ ባህር በአፍሪካና በእስያ መካከል የተዘረጋ የውሃ አካል ቢመስልም እውነታው ግን ከጂኦግራፊያዊ አቀማመጡ እጅግ የራቀ ትርጉም አለው። ቀይ ባህር የዓለም ሥልጣኔዎች መገናኛ፣ የንግድ መስመሮች ማዕከል፣ የኃያላን ሀገራት የፉክክር መድረክና የዓለም ኢኮኖሚ የደም ሥር ነው። ለሃገራችን ኢትዮጵያ ደግሞ ቀይ ባህር የታሪኳ አካል፣ የሥልጣኔዋ መስፋ",
+    "title": "የኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ የሕዝብ ተወካዮች ምክር ቤት እና የፌዴሬሽን ምክር ቤት የጋራ መግለጫ",
+    "summary": "አዲስ አበባ፣ ሕዳር 24፣ 2019 (ኤፍ ኤም ሲ) የኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ የሕዝብ ተወካዮች ምክር ቤት እና የፌዴሬሽን ምክር ቤት ሕዝባዊ መሠረት ያለውና ሕገ መንግሥታዊ ሂደቱን የጠበቀ የሕገ መንግሥት ማሻሻያ መጽደቁን አስመልክቶ የጋራ መግለጫ ሰጥተዋል። የመግለጫው ሙሉ መልዕክት እንደሚከተለው ቀርቧል የኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ የሕዝብ ተወካዮች ምክር ቤት እና የፌዴሬሽን ምክ",
     "source": "Fana Media",
-    "publishedAt": "Wed, 02 Dec 2026 18:02:00 +0000"
+    "publishedAt": "Thu, 03 Dec 2026 14:14:34 +0000"
   }
 ];
