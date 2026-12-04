@@ -3,6 +3,24 @@ export type NewsItem = { title: string; summary: string; source: string; publish
 
 export const latestNews: NewsItem[] = [
   {
+    "title": "Government Says National Dialogue and Constitutional Amendment Deliver Reform-Era Pledges",
+    "summary": "Addis Ababa, December 4, 2026 (FMC) — Ethiopia’s Government Communication Service says the government has been progressively fulfilling the commitments it made following the launch of the reform process, citing the National Dialogue and the recent constitution",
+    "source": "FBC English",
+    "publishedAt": "Fri, 04 Dec 2026 14:13:15 +0000"
+  },
+  {
+    "title": "AU Commission Chairperson Challenges Member States to Match Continental Ambitions with Action and Accountability",
+    "summary": "Addis Ababa, December 4, 2026 (FMC) – African Union (AU) Commission Chairperson Mahmoud Ali Youssouf has called for stronger continental solidarity, predictable financing and greater institutional accountability, emphasizing that the Union’s priorities must tr",
+    "source": "FBC English",
+    "publishedAt": "Fri, 04 Dec 2026 13:48:51 +0000"
+  },
+  {
+    "title": "PM Abiy Chuffed by Honey, Civet Farming and Rice Development Initiatives in Southwestern Oromia",
+    "summary": "Addis Ababa, December 4, 2026 (FMC) – Ethiopian Prime Minister Abiy Ahmed (PhD) has expressed satisfaction with emerging honey production, civet farming and rice development initiatives in Southwestern Oromia, highlighting their potential to turn the region’s ",
+    "source": "FBC English",
+    "publishedAt": "Fri, 04 Dec 2026 13:37:30 +0000"
+  },
+  {
     "title": "Ethiopia’s Constitution Is a Social Contract Reflecting the Collective Consensus of the People: Government Chief Whip",
     "summary": "Addis Ababa, December 4, 2026 (FMC) — Ethiopia’s Constitution should be understood not as an untouchable dogma but as a social contract reflecting the collective consensus of the people, Minister of Government Chief Whip Fikadu Tesema said. Speaking on the con",
     "source": "FBC English",
@@ -55,23 +73,5 @@ export const latestNews: NewsItem[] = [
     "summary": "አዲስ አበባ፣ ሕዳር 24፣ 2019 (ኤፍ ኤም ሲ) የሕገ መንግሥት ማሻሻያ ሂደቱ ከመነሻው የህዝብ ሉዓለዊነት የተረጋገጠበትና በሕገ መንግሥታዊ ሥርዓት ውስጥ የተከናወነ ታሪካዊ ድል ነው አለ የኢፌዴሪ የመንግሥት ኮሙኒኬሽን አገልግሎት። የኢፌዴሪ የመንግሥት ኮሙኒኬሽን አገልግሎት በዛሬው ዕለት የኢፌዴሪ የፌዴሬሽን ምክር ቤት እና የኢፌዴሪ የሕዝብ ተወካዮች ምክር ቤት የሕገ መንግሥት ማሻሻያውን በይፋ ማጽደቃቸውን ",
     "source": "Fana Media",
     "publishedAt": "Thu, 03 Dec 2026 15:32:31 +0000"
-  },
-  {
-    "title": "What Ethiopia Owes Its Next Generation",
-    "summary": "Addis Ababa, December 3, 2026 (FMC) — Every generation inherits a country shaped by the choices, achievements and unresolved questions of those who came before it. It also leaves something behind: institutions that can endure, opportunities that can be expande",
-    "source": "FBC English",
-    "publishedAt": "Thu, 03 Dec 2026 15:00:37 +0000"
-  },
-  {
-    "title": "ከማፍረስ ወደ ማጽናት የተደረገ የፖለቲካ ባህል ሽግግር",
-    "summary": "አዲስ አበባ፣ ሕዳር 24፣ 2019 (ኤፍ ኤም ሲ) ኢትዮጵያ ውጫዊ ነጻነቷን በመሥዋዕትነት ጠብቃ ብትኖርም፣ በውስጥ ፖለቲካዊ ታሪኳ ግን ነባሩን እያረሙና እያሻሻሉ ከማጽናት ይልቅ የነበረው እያፈረሱ ከዜሮ የመነሣት አባዜ ዕድገቷን፣ ሥልጣኔዋንና ታላቅነቷን ሲጎዳው ቆይቷል። ይህ አካሄድ ግጭትን፣ የሕይወት መጥፋትን፣ መፈናቀልንና የንብረት ውድመትን በማስከተል ሀገሪቱን ከቀውስ አዙሪት እንዳትወጣ እንቅፋት ሆኗል። ",
-    "source": "Fana Media",
-    "publishedAt": "Thu, 03 Dec 2026 14:44:29 +0000"
-  },
-  {
-    "title": "የኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ የሕዝብ ተወካዮች ምክር ቤት እና የፌዴሬሽን ምክር ቤት የጋራ መግለጫ",
-    "summary": "አዲስ አበባ፣ ሕዳር 24፣ 2019 (ኤፍ ኤም ሲ) የኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ የሕዝብ ተወካዮች ምክር ቤት እና የፌዴሬሽን ምክር ቤት ሕዝባዊ መሠረት ያለውና ሕገ መንግሥታዊ ሂደቱን የጠበቀ የሕገ መንግሥት ማሻሻያ መጽደቁን አስመልክቶ የጋራ መግለጫ ሰጥተዋል። የመግለጫው ሙሉ መልዕክት እንደሚከተለው ቀርቧል የኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ የሕዝብ ተወካዮች ምክር ቤት እና የፌዴሬሽን ምክ",
-    "source": "Fana Media",
-    "publishedAt": "Thu, 03 Dec 2026 14:14:34 +0000"
   }
 ];
