@@ -3,6 +3,30 @@ export type NewsItem = { title: string; summary: string; source: string; publish
 
 export const latestNews: NewsItem[] = [
   {
+    "title": "PM Abiy Says Constitutional Term Limits Will Secure Peaceful Leadership Succession",
+    "summary": "Addis Ababa, December 5, 2026 (FMC) – Ethiopia’s constitutional amendments introduce a two-term limit on presidential tenure, a major institutional change that Prime Minister Abiy Ahmed (PhD) says is intended to prevent indefinite rule and make leadership rene",
+    "source": "FBC English",
+    "publishedAt": "Sat, 05 Dec 2026 14:58:19 +0000"
+  },
+  {
+    "title": "PM Abiy Says Ethiopia’s Ruling Party Is Giving Up Electoral Advantages for Broader Political Inclusion",
+    "summary": "Addis Ababa, December 5, 2026 (FMC) – Ethiopian Prime Minister Abiy Ahmed (PhD) has said Ethiopia’s ruling Prosperity Party is prepared to relinquish electoral advantages it could derive from the previous electoral arrangement in favor of a political system th",
+    "source": "FBC English",
+    "publishedAt": "Sat, 05 Dec 2026 14:50:28 +0000"
+  },
+  {
+    "title": "Constitutional Changes Expand Political Inclusion, Preserve Community Rights – PM",
+    "summary": "Addis Ababa, December 5, 2026 (FMC) – Ethiopian Prime Minister Abiy Ahmed (PhD) has described the recently ratified constitutional amendments as a major step toward broadening political participation, strengthening recognition of the country’s diversity and sa",
+    "source": "FBC English",
+    "publishedAt": "Sat, 05 Dec 2026 14:40:23 +0000"
+  },
+  {
+    "title": "PM Abiy Underscores Private Sector’s Role in Expanding Healthcare Access During Jimma Hospital Visit",
+    "summary": "Addis Ababa, December 5, 2026 (FMC) – Ethiopian Prime Minister Abiy Ahmed (PhD) has called for stronger private sector investment in healthcare, emphasizing the importance of public-private collaboration in expanding access to quality medical services and addr",
+    "source": "FBC English",
+    "publishedAt": "Sat, 05 Dec 2026 12:16:09 +0000"
+  },
+  {
     "title": "PM Abiy Inaugurates Major Cultural and Conference Complex in Jimma, Oromia Region",
     "summary": "Addis Ababa, December 5, 2026 (FMC) – Ethiopian Prime Minister Abiy Ahmed (PhD) has inaugurated the Galma Shanan Gibe Cultural Center in Jimma, Oromia Region, a major facility designed to preserve and showcase the area’s historical and cultural heritage while ",
     "source": "FBC English",
@@ -49,29 +73,5 @@ export const latestNews: NewsItem[] = [
     "summary": "አዲስ አበባ፣ ሕዳር 25፣ 2019 (ኤፍ ኤም ሲ) በታሪክ ውስጥ አንዳንድ ሰዎች የሚዘከሩት በኖሩበት ዘመን በነበራቸው ዝና ሳይሆን፣ ለሕዝባቸውና ለትውልድ በሠሩት ዘላቂ ተግባር ነው። አባ ገመቺስ (ኦነሲሞስ ነሲብ) ከእነዚህ ታላላቅ ሰዎች መካከል አንዱ ሲሆኑ፣ ለኦሮሞ ሕዝብ ቋንቋ፣ ትምህርትና ሥነ ጽሑፍ እድገት ከፍተኛ አስተዋጽኦ ያበረከቱ ታሪካዊ ምሁር ናቸው። በ1848 ዓ.ም በኢሉ አባቦር የተወለዱት አባ ገ",
     "source": "Fana Media",
     "publishedAt": "Fri, 04 Dec 2026 15:47:20 +0000"
-  },
-  {
-    "title": "Government Says National Dialogue and Constitutional Amendment Deliver Reform-Era Pledges",
-    "summary": "Addis Ababa, December 4, 2026 (FMC) — Ethiopia’s Government Communication Service says the government has been progressively fulfilling the commitments it made following the launch of the reform process, citing the National Dialogue and the recent constitution",
-    "source": "FBC English",
-    "publishedAt": "Fri, 04 Dec 2026 14:13:15 +0000"
-  },
-  {
-    "title": "ሕገ መንግሥታቸውን ሳይቀድዱ ያዘመኑ የዓለም ሀገራት ልምድ?",
-    "summary": "አዲስ አበባ፣ ሕዳር 25፣ 2019 (ኤፍ ኤም ሲ) አሜሪካ የነፃነት አድማስን ያሰፉ 27 የሕገ መንግሥት ማሻሻያዎች አድርጋለች። በፈረንጆቹ 1787 የጸደቀው የአሜሪካ ሕገ መንግሥት በዓለም ቀደምትና ረጅም ዕድሜ ያስቆጠረ ሰነድ ነው። ሆኖም ይህ ሰነድ ሲረቀቅ ፍጹም አልነበረም፤ ሴቶች የመምረጥ መብት አልነበራቸውም፣ ባርነትም በሕግ የተፈቀደ ነበር። አሜሪካውያን ግን የታሪክ ስህተቶቻቸውን ለማረም ሕገ መንግሥታቸው",
-    "source": "Fana Media",
-    "publishedAt": "Fri, 04 Dec 2026 13:56:12 +0000"
-  },
-  {
-    "title": "AU Commission Chairperson Challenges Member States to Match Continental Ambitions with Action and Accountability",
-    "summary": "Addis Ababa, December 4, 2026 (FMC) – African Union (AU) Commission Chairperson Mahmoud Ali Youssouf has called for stronger continental solidarity, predictable financing and greater institutional accountability, emphasizing that the Union’s priorities must tr",
-    "source": "FBC English",
-    "publishedAt": "Fri, 04 Dec 2026 13:48:51 +0000"
-  },
-  {
-    "title": "PM Abiy Chuffed by Honey, Civet Farming and Rice Development Initiatives in Southwestern Oromia",
-    "summary": "Addis Ababa, December 4, 2026 (FMC) – Ethiopian Prime Minister Abiy Ahmed (PhD) has expressed satisfaction with emerging honey production, civet farming and rice development initiatives in Southwestern Oromia, highlighting their potential to turn the region’s ",
-    "source": "FBC English",
-    "publishedAt": "Fri, 04 Dec 2026 13:37:30 +0000"
   }
 ];
