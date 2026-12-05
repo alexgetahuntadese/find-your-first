@@ -3,10 +3,64 @@ export type NewsItem = { title: string; summary: string; source: string; publish
 
 export const latestNews: NewsItem[] = [
   {
+    "title": "PM Abiy Inaugurates Major Cultural and Conference Complex in Jimma, Oromia Region",
+    "summary": "Addis Ababa, December 5, 2026 (FMC) – Ethiopian Prime Minister Abiy Ahmed (PhD) has inaugurated the Galma Shanan Gibe Cultural Center in Jimma, Oromia Region, a major facility designed to preserve and showcase the area’s historical and cultural heritage while ",
+    "source": "FBC English",
+    "publishedAt": "Sat, 05 Dec 2026 09:47:27 +0000"
+  },
+  {
+    "title": "African Union Welcomes Ethiopia’s Progress in Translating National Dialogue Outcomes into Constitutional Reform",
+    "summary": "Addis Ababa, December 5, 2026 (FMC) — The African Union Commission has welcomed Ethiopia’s progress in translating recommendations from its National Dialogue into concrete institutional measures, taking note of the constitutional amendments ratified by the cou",
+    "source": "FBC English",
+    "publishedAt": "Sat, 05 Dec 2026 09:45:39 +0000"
+  },
+  {
+    "title": "ጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር) የሕገ መንግሥት ማሻሻያውን መጽደቅ አስመልክቶ በሰጡት ማብራሪያ ያነሷቸው ዋና ዋና ነጥቦች፤",
+    "summary": "👉 በህገ መንግሥት ማሻሻያ የመለስናቸው ዋና ዋና ጉዳዮች ከሕግ ትርጉም አንጻር የሕግ ባለሙያዎች ብዙውን ጊዜ የፌዴሬሽን ምክር ቤት የህግ ሙያ በሌላቸው ሰዎች የህግ ትርጉም መሰጠቱ ችግር ነው፤ ከሌላ ሀገር ልምምድም አንጻር ተገቢ አይደለም የሚል 30 ዓመት ሙሉ ጭቅጭቅ ይነሳበት ነበር። ያንን ጉዳይ ሚዛን ጠብቆ ምላሽ የሰጠ ሕገ መንግሥት ነው። 👉 የሙያውም ጉዳይ ሊሰጠው የሚገባ ግምት […] The post ጠ",
+    "source": "Fana Media",
+    "publishedAt": "Fri, 04 Dec 2026 20:19:54 +0000"
+  },
+  {
+    "title": "ኢትዮጵያ ልገነጣጠል ብላ ሕግ የምታስቀምጥበት ምንም ምክንያት የለም – ጠቅላይ ሚኒስትር ዐቢይ (ዶ/ር)",
+    "summary": "አዲስ አበባ፣ ሕዳር 25፣ 2019 (ኤፍ ኤም ሲ) አንቀጽ 39ን በተመለከተ ኢትዮጵያ ከዓለም በተለየ ራሷን ነጥላ ልገነጣጠል ብላ ሕግ የምታስቀምጥበት ምንም ምክንያት የለም አሉ ጠቅላይ ሚኒስትር ዐቢይ (ዶ/ር)። ጠቅላይ ሚኒስትሩ የሕገ መንግሥት ማሻሻያውን መጽደቅ አስመልክቶ በሰጡት ማብራሪያ፤ በአንቀጽ 39 የተካተቱት ሕዝቦች የራሳቸውን ጉዳይ የመወሰን፣ ራሳቸውን የማስተዳደር፣ ቋንቋቸውንና ባህላቸውን የማሳደግ",
+    "source": "Fana Media",
+    "publishedAt": "Fri, 04 Dec 2026 19:27:42 +0000"
+  },
+  {
+    "title": "የሕገ መንግሥት ማሻሻያው ልማትን የሚያፋጥን ነው – አባ ገዳ ቢፎሚ ዋቆ",
+    "summary": "አዲስ አበባ፣ ሕዳር 25፣ 2019 (ኤፍ ኤም ሲ) የሕገ መንግሥት ማሻሻያው ልማትን የሚያፋጥን እና መልካም አስተዳደርን የሚያሰፍን ነው አሉ የጌዴኦ አባ ገዳ ቢፎሚ ዋቆ። የሕዝብ ተወካዮች እና የፌዴሬሽን ምክር ቤቶች ትናንት ባካሄዱት ልዩ እና ታሪካዊ የጋራ ስብሰባ ለረጅም ጊዜ ሲጠበቅ የነበረውንና በሀገራዊ ምክክር ሂደት የዳበረውን የሕገ መንግሥት ማሻሻያ ረቂቅ በትናንትናው ዕለት አጽድቀዋል። አባ ገዳ ቢፎሚ ",
+    "source": "Fana Media",
+    "publishedAt": "Fri, 04 Dec 2026 18:00:33 +0000"
+  },
+  {
+    "title": "በአዲስ መሶብ ዲጂታል የአንድ ማዕከል አገልግሎት ከ1 ነጥብ 6 ሚሊየን በላይ ተገልጋዮች ተስተናግደዋል",
+    "summary": "አዲስ አበባ፣ ሕዳር 25፣ 2019 (ኤፍ ኤም ሲ) በአዲስ አበባ የአገልግሎት አሰጣጡን ለማዘመን እና ቀልጣፋ አገልግሎት ለመስጠት በአዲስ መሶብ ዲጂታል የአንድ ማዕከል አገልግሎት ተግባራዊ መደረግ ለአገልግሎት መጓደሎችና የመልካም አስተዳደር ችግሮች መፍትሔ ሰጥቷል። መሶብ ዲጂታል የአንድ ማዕከል አገልግሎት በጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር) ሀሳብ አመንጪነት በቀደሙት በርካታ ዓመታት የነበረውን የመልካም",
+    "source": "Fana Media",
+    "publishedAt": "Fri, 04 Dec 2026 17:42:57 +0000"
+  },
+  {
+    "title": "ሕገ መንግሥቱ የሁሉንም ጥያቄ በሚመለስ መልኩ ነው የተሻሻለው – ጠቅላይ ሚኒስትር ዐቢይ (ዶ/ር)",
+    "summary": "አዲስ አበባ፣ ሕዳር 25፣ 2019 (ኤፍ ኤም ሲ) ሕገ መንግሥቱ የሁሉንም አካባቢ ጥያቄ በሚመለስ መልኩ ነው የተሻሻለው አሉ ጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር)። የሕዝብ ተወካዮች እና የፌዴሬሽን ምክር ቤቶች ትናንት ባካሄዱት ልዩ እና ታሪካዊ የጋራ ስብሰባ ለረጅም ጊዜ ሲጠበቅ የነበረውንና በሀገራዊ ምክክር ሂደት የዳበረውን የሕገ መንግሥት ማሻሻያ ረቂቅ አጽድቀዋል። ጠቅላይ ሚኒስትር ዐቢይ አሕመድ […] ",
+    "source": "Fana Media",
+    "publishedAt": "Fri, 04 Dec 2026 16:41:13 +0000"
+  },
+  {
+    "title": "ስም ከመቃብር በላይ ሲውል፤ አባ ገመቺስ (ኦነሲሞስ ነሲብ)",
+    "summary": "አዲስ አበባ፣ ሕዳር 25፣ 2019 (ኤፍ ኤም ሲ) በታሪክ ውስጥ አንዳንድ ሰዎች የሚዘከሩት በኖሩበት ዘመን በነበራቸው ዝና ሳይሆን፣ ለሕዝባቸውና ለትውልድ በሠሩት ዘላቂ ተግባር ነው። አባ ገመቺስ (ኦነሲሞስ ነሲብ) ከእነዚህ ታላላቅ ሰዎች መካከል አንዱ ሲሆኑ፣ ለኦሮሞ ሕዝብ ቋንቋ፣ ትምህርትና ሥነ ጽሑፍ እድገት ከፍተኛ አስተዋጽኦ ያበረከቱ ታሪካዊ ምሁር ናቸው። በ1848 ዓ.ም በኢሉ አባቦር የተወለዱት አባ ገ",
+    "source": "Fana Media",
+    "publishedAt": "Fri, 04 Dec 2026 15:47:20 +0000"
+  },
+  {
     "title": "Government Says National Dialogue and Constitutional Amendment Deliver Reform-Era Pledges",
     "summary": "Addis Ababa, December 4, 2026 (FMC) — Ethiopia’s Government Communication Service says the government has been progressively fulfilling the commitments it made following the launch of the reform process, citing the National Dialogue and the recent constitution",
     "source": "FBC English",
     "publishedAt": "Fri, 04 Dec 2026 14:13:15 +0000"
+  },
+  {
+    "title": "ሕገ መንግሥታቸውን ሳይቀድዱ ያዘመኑ የዓለም ሀገራት ልምድ?",
+    "summary": "አዲስ አበባ፣ ሕዳር 25፣ 2019 (ኤፍ ኤም ሲ) አሜሪካ የነፃነት አድማስን ያሰፉ 27 የሕገ መንግሥት ማሻሻያዎች አድርጋለች። በፈረንጆቹ 1787 የጸደቀው የአሜሪካ ሕገ መንግሥት በዓለም ቀደምትና ረጅም ዕድሜ ያስቆጠረ ሰነድ ነው። ሆኖም ይህ ሰነድ ሲረቀቅ ፍጹም አልነበረም፤ ሴቶች የመምረጥ መብት አልነበራቸውም፣ ባርነትም በሕግ የተፈቀደ ነበር። አሜሪካውያን ግን የታሪክ ስህተቶቻቸውን ለማረም ሕገ መንግሥታቸው",
+    "source": "Fana Media",
+    "publishedAt": "Fri, 04 Dec 2026 13:56:12 +0000"
   },
   {
     "title": "AU Commission Chairperson Challenges Member States to Match Continental Ambitions with Action and Accountability",
@@ -19,59 +73,5 @@ export const latestNews: NewsItem[] = [
     "summary": "Addis Ababa, December 4, 2026 (FMC) – Ethiopian Prime Minister Abiy Ahmed (PhD) has expressed satisfaction with emerging honey production, civet farming and rice development initiatives in Southwestern Oromia, highlighting their potential to turn the region’s ",
     "source": "FBC English",
     "publishedAt": "Fri, 04 Dec 2026 13:37:30 +0000"
-  },
-  {
-    "title": "Ethiopia’s Constitution Is a Social Contract Reflecting the Collective Consensus of the People: Government Chief Whip",
-    "summary": "Addis Ababa, December 4, 2026 (FMC) — Ethiopia’s Constitution should be understood not as an untouchable dogma but as a social contract reflecting the collective consensus of the people, Minister of Government Chief Whip Fikadu Tesema said. Speaking on the con",
-    "source": "FBC English",
-    "publishedAt": "Fri, 04 Dec 2026 09:41:25 +0000"
-  },
-  {
-    "title": "Ethiopian Parliament Approves Proclamation to Bring Amended Constitution into Force",
-    "summary": "Addis Ababa, December 4, 2026 (FMC) — Ethiopia’s House of Peoples’ Representatives today unanimously approved a proclamation formally announcing the entry into force of the country’s amended Constitution and providing the legal basis for its publication in the",
-    "source": "FBC English",
-    "publishedAt": "Fri, 04 Dec 2026 09:32:38 +0000"
-  },
-  {
-    "title": "Ethiopia’s Constitutional Evolution: From Imperial Charters to a Renewed National Framework",
-    "summary": "Addis Ababa, December 4, 2026 (FMC) — Ethiopia’s newly ratified constitutional amendment marks another significant stage in a century-long process of constitutional development, bringing renewed attention to the country’s evolving political institutions, the r",
-    "source": "FBC English",
-    "publishedAt": "Fri, 04 Dec 2026 09:20:41 +0000"
-  },
-  {
-    "title": "PM Abiy Inaugurates 28th Domestic Airport, Strengthening Ethiopia’s National Connectivity",
-    "summary": "Addis Ababa, December 4, 2026 (FMC) – Ethiopian Prime Minister Abiy Ahmed (PhD) has inaugurated Gore-Metu Aba Gemechis Airport in Oromia Region, bringing Ethiopia’s domestic airport destinations to 28 and marking another step in expanding national connectivity",
-    "source": "FBC English",
-    "publishedAt": "Fri, 04 Dec 2026 09:14:39 +0000"
-  },
-  {
-    "title": "Four Years Against the Predictions: The National Dialogue’s Record and the Road Ahead",
-    "summary": "Addis Ababa, December 3, 2026 (FMC) — Four years of nationwide consultations and deliberations have brought Ethiopia’s National Dialogue to a decisive institutional juncture: its recommendations are no longer confined to a record of public deliberation but are",
-    "source": "FBC English",
-    "publishedAt": "Thu, 03 Dec 2026 19:00:54 +0000"
-  },
-  {
-    "title": "ከዜሮ የመጀመር ዑደት የተሰበረበት ታሪካዊ ምዕራፍ",
-    "summary": "አዲስ አበባ፣ ሕዳር 24፣ 2019 (ኤፍ ኤም ሲ) ለረጅም ዘመናት የሀገራችን ፈተና የተጀመረውን ማሳደግ ሳይሆን እንደገና ከዜሮ መጀመር፣ የተገነባውን ማጽናት ሳይሆን በአዲስ መተካት ሆኖ ቆይቷል። በአሁኑ ወቅት የሀገር ግንባታን በቀጣይነት፣ በተቋማዊ ጥንካሬና በትውልዶች ቅብብሎሽ የማስቀጠል አስፈላጊነት በተግባር እየተገለጠ ነው። የቀደመውን ሁሉ መካድ ሳይሆን ጠቃሚውን መውረስ፣ ድክመቱን ማረምና አዲሱን ከነባሩ",
-    "source": "Fana Media",
-    "publishedAt": "Thu, 03 Dec 2026 16:50:38 +0000"
-  },
-  {
-    "title": "ምክክር የጠንካራ አንድነትና የብልጽግና ጉዞ",
-    "summary": "አዲስ አበባ፣ ሕዳር 24፣ 2019 (ኤፍ ኤም ሲ) የፖለቲካ ባህል ሲዳብር ሀሳብን በነጻነት መግለጽ፣ የተለየ አመለካከትን ማክበር እና በጋራ ጉዳዮች ላይ ሁሉን አሳትፎ መፍትሔ ማፈላለግ ከባድ ጉዳይ አይሆንም። ይህ ዓይነቱ አካታች አካሄድ ዜጎች የሀገራቸው ችግሮች ተመልካች ሳይሆኑ የመፍትሔው አካል እንዲሆኑ ያስችላል። የተለያዩ ድምጾች የሚደመጡበት ክፍት የውይይት መድረክ ሲኖር፣ አለመግባባቶች ወደ ግጭት ከመሸጋ",
-    "source": "Fana Media",
-    "publishedAt": "Thu, 03 Dec 2026 16:27:06 +0000"
-  },
-  {
-    "title": "የመደመር ሀሳብን ያጸናው የሕገ መንግሥት ማሻሻያ",
-    "summary": "አዲስ አበባ፣ ሕዳር 24፣ 2019 (ኤፍ ኤም ሲ) አንዳንድ ሀገራት ታሪካቸውን በሰሩት ነገር ይጽፋሉ። ኢትዮጵያ ግን ታሪኳን በሁለት ቀለም ጽፋለች፦ በመሥዋዕትነት ቀለምና በማፍረስ ቀለም። ነጻነቷን በደምና በአጥንት ጠብቃ የኖረች ሀገር ናት። ጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር) እንዳስታወሱት፣ ኢትዮጵያ የራሷን ነጻነት በመሥዋዕትነት ጠብቃ የኖረች ሀገር ናት። ነገር ግን በሌላ በኩል፣ በየጊዜው እያፈረሱ የ",
-    "source": "Fana Media",
-    "publishedAt": "Thu, 03 Dec 2026 16:02:03 +0000"
-  },
-  {
-    "title": "የሕገ መንግሥት ማሻሻያ ሂደቱ ከመነሻው የህዝብ ሉዓለዊነትና ሕገ መንግሥታዊ ሥርዓት የተረጋገጠበት ታሪካዊ ድል ነው – የመንግሥት ኮሙኒኬሽን አገልግሎት",
-    "summary": "አዲስ አበባ፣ ሕዳር 24፣ 2019 (ኤፍ ኤም ሲ) የሕገ መንግሥት ማሻሻያ ሂደቱ ከመነሻው የህዝብ ሉዓለዊነት የተረጋገጠበትና በሕገ መንግሥታዊ ሥርዓት ውስጥ የተከናወነ ታሪካዊ ድል ነው አለ የኢፌዴሪ የመንግሥት ኮሙኒኬሽን አገልግሎት። የኢፌዴሪ የመንግሥት ኮሙኒኬሽን አገልግሎት በዛሬው ዕለት የኢፌዴሪ የፌዴሬሽን ምክር ቤት እና የኢፌዴሪ የሕዝብ ተወካዮች ምክር ቤት የሕገ መንግሥት ማሻሻያውን በይፋ ማጽደቃቸውን ",
-    "source": "Fana Media",
-    "publishedAt": "Thu, 03 Dec 2026 15:32:31 +0000"
   }
 ];
