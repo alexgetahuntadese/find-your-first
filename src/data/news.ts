@@ -3,6 +3,60 @@ export type NewsItem = { title: string; summary: string; source: string; publish
 
 export const latestNews: NewsItem[] = [
   {
+    "title": "«ተመስገን» መጽሐፍ ያልተፈቱ የፖለቲካ ቁስሎችን ለመዝጋት ፍንጭ ይሰጣል – ፕሬዚዳንት ታዬ አጽቀ ሥላሴ",
+    "summary": "አዲስ አበባ፣ ሕዳር 26፣ 2019 (ኤፍ ኤም ሲ) የምክትል ጠቅላይ ሚኒስትር ተመስገን ጥሩነህ «ተመስገን» የተሰኘው መጽሐፍ በኢትዮጵያ የፖለቲካ ታሪክ ውስጥ ያልተፈቱ ቁስሎችን ለመዝጋትና ከታሪክ ትምህርት ለመውሰድ ፍንጭ የሚሰጥ ነው አሉ ፕሬዚዳንት ታዬ አጽቀ ሥላሴ። ፕሬዚዳንት ታዬ ይህን የገለጹት በምክትል ጠቅላይ ሚኒስትሩ «ተመስገን» መጽሐፍ ምረቃ ሥነ ሥርዓት ላይ ባደረጉት ንግግር ነው። ፕሬዚዳንት ታዬ ",
+    "source": "Fana Media",
+    "publishedAt": "Sat, 05 Dec 2026 20:48:50 +0000"
+  },
+  {
+    "title": "ለአካል ጉዳተኞች የሚደረገው ድጋፍ ተጠናክሮ ይቀጥላል – ኢትዮ ቴሌኮም",
+    "summary": "አዲስ አበባ፣ ሕዳር 26፣ 2019 (ኤፍ ኤም ሲ) ለአካል ጉዳተኞች የሚደረገው ድጋፍ ተጠናክሮ ይቀጥላል አለ ኢትዮ ቴሌኮም። 35ኛው የዓለም አቀፍ የአካል ጉዳተኞች ቀን “20 ዓመታት የስኬት ጉዞ፤ በአካታች የሕግ ማዕቀፎች ፍትሐዊና ተደራሽ ኢትዮጵያን እናረጋግጥ!” በሚል ሀገራዊ መሪ ቃል በደቡብ ኢትዮጵያ ክልል አርባ ምንጭ ከተማ ተከብሯል። ኢትዮ ቴሌኮም የዘንድሮውን በዓል አስመልክቶ ለ650 የሚጠጉ አካል ጉ",
+    "source": "Fana Media",
+    "publishedAt": "Sat, 05 Dec 2026 19:52:24 +0000"
+  },
+  {
+    "title": "የሕገ መንግሥት ማሻሻያው ለትውልድ የሚተላለፍ የፖለቲካ ሥርዓት ለመገንባት ያለመ ነው – ጠቅላይ ሚኒስትር ዐቢይ (ዶ/ር)",
+    "summary": "የሕገ መንግሥት ማሻሻያው ለትውልድ የሚተላለፍ የፖለቲካ ሥርዓት ለመገንባት ያለመ ነው – ጠቅላይ ሚኒስትር ዐቢይ (ዶ/ር) አዲስ አበባ፣ ሕዳር 26፣ 2019 (ኤፍ ኤም ሲ) የሕገ መንግሥት ማሻሻያው ለትውልድ የሚተላለፍ የፖለቲካ ሥርዓት ለመገንባት ያለመ ነው አሉ ጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር)። ጠቅላይ ሚኒስትሩ የሕገ መንግሥት ማሻሻያውን መጽደቅ አስመልክተው በሰጡት ማብራሪያ፤ የሕገ መንግሥት ማሻሻያ",
+    "source": "Fana Media",
+    "publishedAt": "Sat, 05 Dec 2026 19:35:28 +0000"
+  },
+  {
+    "title": "መጽሐፉን የጻፍኩት ታሪክ ሳይዛባና ትውስታ ሳይጠፋ ለትውልዱ ትክክለኛ ታሪክ ለማስቀመጥ ነው – ምክትል ጠቅላይ ሚኒስትር ተመስገን ጥሩነህ",
+    "summary": "አዲስ አበባ፣ ሕዳር 26፣ 2019 (ኤፍ ኤም ሲ) መጽሐፉን የጻፍኩት ታሪክ ሳይዛባና ትውስታ ሳይጠፋ ለትውልዱ ትክክለኛ ታሪክ ለማስቀመጥ ነው አሉ ምክትል ጠቅላይ ሚኒስትር ተመስገን ጥሩነህ። የምክትል ጠቅላይ ሚኒስትሩ «ተመስገን» የተሰኘው መጽሐፍ፣ ፕሬዚዳንት ታዬ አጽቀ ሥላሴን ጨምሮ ከፍተኛ የመንግሥት የሥራ ኃላፊዎች በተገኙበት በይፋ ተመርቋል። አቶ ተመስገን በመጽሐፉ ምረቃ ላይ ባስተላለፉት መልዕክት፣ በሕ",
+    "source": "Fana Media",
+    "publishedAt": "Sat, 05 Dec 2026 17:59:10 +0000"
+  },
+  {
+    "title": "ምክትል ጠቅላይ ሚኒስትር ተመስገን ጥሩነህ መጽሐፋቸውን አስመረቁ",
+    "summary": "አዲስ አበባ፣ ሕዳር 26፣ 2019 (ኤፍ ኤም ሲ) ምክትል ጠቅላይ ሚኒስትር ተመስገን ጥሩነህ “ተመስገን” የተሰኘውን መጽሐፋቸውን አስመረቁ፡፡ ምክትል ጠቅላይ ሚኒስትሩ ተመስገን ጥሩነህ በማህበራዊ ትስስር ገጻቸው ባሰፈሩት መልዕክት፣ በዛሬው ዕለት “ተመስገን” የተሰኘውን መጽሐፌን ለመመረቅ የተሳተፋችሁትን ሁሉ አመሰግናለሁ ብለዋል። ምክትል ጠቅላይ ሚኒስትሩ በምረቃ ሥነ ስርዓቱ ላይ የተገኙትን ፕሬዚዳንት ታየ አ",
+    "source": "Fana Media",
+    "publishedAt": "Sat, 05 Dec 2026 17:37:15 +0000"
+  },
+  {
+    "title": "ማሻሻያው የህዝብን ፍላጎት እና ሕጋዊ ሒደትን በመከተል ረገድ በሀገራችን ታሪክ የመጀመሪያው ነው – ጠቅላይ አቃቤ ሕግ አዩብ አህመድ",
+    "summary": "አዲስ አበባ፣ ሕዳር 26፣ 2019 (ኤፍ ኤም ሲ) የሕገ መንግሥት ማሻሻያው የህዝብን ፍላጎት መሰረት ያደረገና ሕገ መንግሥታዊ ሒደትን በመከተል ረገድ በሀገራችን የሕገ መንግሥት ታሪክ የመጀመሪያው ነው አሉ የሀረሪ ክልል ጠቅላይ አቃቤ ሕግ ቢሮ ኃላፊ አዩብ አህመድ። ኃላፊው በሕገ መንግሥትና የፌደራሊዝም ሳይንስ የህዝብን ፍላጎትና ሀገራዊ ጥቅምን መሰረት ያደረገ አሳታፊና ሕጉን የጠበቀ የሕገ መንግሥት ማሻሻያ መ",
+    "source": "Fana Media",
+    "publishedAt": "Sat, 05 Dec 2026 17:15:11 +0000"
+  },
+  {
+    "title": "የመገንጠል አንቀጽ ያልተካተተበት ሕገ መንግሥታዊ ምዕራፍ",
+    "summary": "አዲስ አበባ፣ ሕዳር 26፣ 2019 (ኤፍ ኤም ሲ) በኢትዮጵያ የፖለቲካና የሕግ ታሪክ ውስጥ ሕገ መንግሥት ሲለወጥ እና ማሻሻያዎች ሲደረጉ የቆዩት ብዙውን ጊዜ ለጥቂት ሰዎች ወይም ለተወሰነ ቡድን ፍላጎት ሲባል እንደነበር ይታወቃል። ሆኖም በሕዳር 24፣ 2019 ዓ.ም የጸደቀው የሕገ መንግሥት ማሻሻያ ከቀደሙት አራት ሕገ መንግሥቶች በተለየ መልኩ ሰፊ ሕዝባዊ ውይይትና ሀገራዊ ምክክር የተደረገበት መሆኑ ሂደቱ […",
+    "source": "Fana Media",
+    "publishedAt": "Sat, 05 Dec 2026 17:07:51 +0000"
+  },
+  {
+    "title": "በሕዝብ ድምፅ የተቀረጸ የሕገ መንግሥት ማሻሻያ",
+    "summary": "አዲስ አበባ፣ ሕዳር 26፣ 2019 (ኤፍ ኤም ሲ) ኢትዮጵያ በፖለቲካዊ፣ ማኅበራዊና ኢኮኖሚያዊ የሽግግር ጉዞዋ ውስጥ ከደረሰችባቸው ታላላቅ ምዕራፎች መካከል የሕገ መንግሥት ማሻሻያው አንደኛውና ዋነኛው ነው። ይህ ሂደት የሕግ ማሻሻያ ብቻ ሳይሆን የሀገሪቱን የፖለቲካ ባህል፣ የዜጎችን ተሳትፎና የሀገር ግንባታ አቅጣጫ እንደገና የሚቃኝ ታሪካዊ እርምጃ ነው። የሕገ መንግሥት ማሻሻያው ከዚህ ቀደም በሀገሪቱ የፖለቲካ",
+    "source": "Fana Media",
+    "publishedAt": "Sat, 05 Dec 2026 16:40:41 +0000"
+  },
+  {
+    "title": "የክልሉ ህብረት ሥራ ኮሚሽን 14 ቢሊየን ብር ለማሰባሰብ አቅዶ እየሠራ ነው",
+    "summary": "አዲስ አበባ፣ ሕዳር 26፣ 2019 (ኤፍ ኤም ሲ) የአማራ ክልል ህብረት ሥራ ኮሚሽን በውስጥ ካፒታልና በቁጠባ 14 ቢሊየን ብር ለማሰባሰብ አቅዶ እየሠራ መሆኑ ተመላከተ። ኮሚሽኑ በክልሉ የሚገኙ ማህበራትና ዩኒየኖች ለኢኮኖሚ ሽግግር የላቀ ሚና እንዲጫወቱ ለማስቻል የውስጥ ካፒታልና ቁጠባ ማሳደግን ዓላማ ያደረገ የንቅናቄ መድረክ በባሕር ዳር ከተማ አስጀምሯል። የክልሉ ህብረት ሥራ ኮሚሽን ኮሚሽነር ጌትነት አማረ",
+    "source": "Fana Media",
+    "publishedAt": "Sat, 05 Dec 2026 15:30:01 +0000"
+  },
+  {
     "title": "PM Abiy Says Constitutional Term Limits Will Secure Peaceful Leadership Succession",
     "summary": "Addis Ababa, December 5, 2026 (FMC) – Ethiopia’s constitutional amendments introduce a two-term limit on presidential tenure, a major institutional change that Prime Minister Abiy Ahmed (PhD) says is intended to prevent indefinite rule and make leadership rene",
     "source": "FBC English",
@@ -19,59 +73,5 @@ export const latestNews: NewsItem[] = [
     "summary": "Addis Ababa, December 5, 2026 (FMC) – Ethiopian Prime Minister Abiy Ahmed (PhD) has described the recently ratified constitutional amendments as a major step toward broadening political participation, strengthening recognition of the country’s diversity and sa",
     "source": "FBC English",
     "publishedAt": "Sat, 05 Dec 2026 14:40:23 +0000"
-  },
-  {
-    "title": "PM Abiy Underscores Private Sector’s Role in Expanding Healthcare Access During Jimma Hospital Visit",
-    "summary": "Addis Ababa, December 5, 2026 (FMC) – Ethiopian Prime Minister Abiy Ahmed (PhD) has called for stronger private sector investment in healthcare, emphasizing the importance of public-private collaboration in expanding access to quality medical services and addr",
-    "source": "FBC English",
-    "publishedAt": "Sat, 05 Dec 2026 12:16:09 +0000"
-  },
-  {
-    "title": "PM Abiy Inaugurates Major Cultural and Conference Complex in Jimma, Oromia Region",
-    "summary": "Addis Ababa, December 5, 2026 (FMC) – Ethiopian Prime Minister Abiy Ahmed (PhD) has inaugurated the Galma Shanan Gibe Cultural Center in Jimma, Oromia Region, a major facility designed to preserve and showcase the area’s historical and cultural heritage while ",
-    "source": "FBC English",
-    "publishedAt": "Sat, 05 Dec 2026 09:47:27 +0000"
-  },
-  {
-    "title": "African Union Welcomes Ethiopia’s Progress in Translating National Dialogue Outcomes into Constitutional Reform",
-    "summary": "Addis Ababa, December 5, 2026 (FMC) — The African Union Commission has welcomed Ethiopia’s progress in translating recommendations from its National Dialogue into concrete institutional measures, taking note of the constitutional amendments ratified by the cou",
-    "source": "FBC English",
-    "publishedAt": "Sat, 05 Dec 2026 09:45:39 +0000"
-  },
-  {
-    "title": "ጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር) የሕገ መንግሥት ማሻሻያውን መጽደቅ አስመልክቶ በሰጡት ማብራሪያ ያነሷቸው ዋና ዋና ነጥቦች፤",
-    "summary": "👉 በህገ መንግሥት ማሻሻያ የመለስናቸው ዋና ዋና ጉዳዮች ከሕግ ትርጉም አንጻር የሕግ ባለሙያዎች ብዙውን ጊዜ የፌዴሬሽን ምክር ቤት የህግ ሙያ በሌላቸው ሰዎች የህግ ትርጉም መሰጠቱ ችግር ነው፤ ከሌላ ሀገር ልምምድም አንጻር ተገቢ አይደለም የሚል 30 ዓመት ሙሉ ጭቅጭቅ ይነሳበት ነበር። ያንን ጉዳይ ሚዛን ጠብቆ ምላሽ የሰጠ ሕገ መንግሥት ነው። 👉 የሙያውም ጉዳይ ሊሰጠው የሚገባ ግምት […] The post ጠ",
-    "source": "Fana Media",
-    "publishedAt": "Fri, 04 Dec 2026 20:19:54 +0000"
-  },
-  {
-    "title": "ኢትዮጵያ ልገነጣጠል ብላ ሕግ የምታስቀምጥበት ምንም ምክንያት የለም – ጠቅላይ ሚኒስትር ዐቢይ (ዶ/ር)",
-    "summary": "አዲስ አበባ፣ ሕዳር 25፣ 2019 (ኤፍ ኤም ሲ) አንቀጽ 39ን በተመለከተ ኢትዮጵያ ከዓለም በተለየ ራሷን ነጥላ ልገነጣጠል ብላ ሕግ የምታስቀምጥበት ምንም ምክንያት የለም አሉ ጠቅላይ ሚኒስትር ዐቢይ (ዶ/ር)። ጠቅላይ ሚኒስትሩ የሕገ መንግሥት ማሻሻያውን መጽደቅ አስመልክቶ በሰጡት ማብራሪያ፤ በአንቀጽ 39 የተካተቱት ሕዝቦች የራሳቸውን ጉዳይ የመወሰን፣ ራሳቸውን የማስተዳደር፣ ቋንቋቸውንና ባህላቸውን የማሳደግ",
-    "source": "Fana Media",
-    "publishedAt": "Fri, 04 Dec 2026 19:27:42 +0000"
-  },
-  {
-    "title": "የሕገ መንግሥት ማሻሻያው ልማትን የሚያፋጥን ነው – አባ ገዳ ቢፎሚ ዋቆ",
-    "summary": "አዲስ አበባ፣ ሕዳር 25፣ 2019 (ኤፍ ኤም ሲ) የሕገ መንግሥት ማሻሻያው ልማትን የሚያፋጥን እና መልካም አስተዳደርን የሚያሰፍን ነው አሉ የጌዴኦ አባ ገዳ ቢፎሚ ዋቆ። የሕዝብ ተወካዮች እና የፌዴሬሽን ምክር ቤቶች ትናንት ባካሄዱት ልዩ እና ታሪካዊ የጋራ ስብሰባ ለረጅም ጊዜ ሲጠበቅ የነበረውንና በሀገራዊ ምክክር ሂደት የዳበረውን የሕገ መንግሥት ማሻሻያ ረቂቅ በትናንትናው ዕለት አጽድቀዋል። አባ ገዳ ቢፎሚ ",
-    "source": "Fana Media",
-    "publishedAt": "Fri, 04 Dec 2026 18:00:33 +0000"
-  },
-  {
-    "title": "በአዲስ መሶብ ዲጂታል የአንድ ማዕከል አገልግሎት ከ1 ነጥብ 6 ሚሊየን በላይ ተገልጋዮች ተስተናግደዋል",
-    "summary": "አዲስ አበባ፣ ሕዳር 25፣ 2019 (ኤፍ ኤም ሲ) በአዲስ አበባ የአገልግሎት አሰጣጡን ለማዘመን እና ቀልጣፋ አገልግሎት ለመስጠት በአዲስ መሶብ ዲጂታል የአንድ ማዕከል አገልግሎት ተግባራዊ መደረግ ለአገልግሎት መጓደሎችና የመልካም አስተዳደር ችግሮች መፍትሔ ሰጥቷል። መሶብ ዲጂታል የአንድ ማዕከል አገልግሎት በጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር) ሀሳብ አመንጪነት በቀደሙት በርካታ ዓመታት የነበረውን የመልካም",
-    "source": "Fana Media",
-    "publishedAt": "Fri, 04 Dec 2026 17:42:57 +0000"
-  },
-  {
-    "title": "ሕገ መንግሥቱ የሁሉንም ጥያቄ በሚመለስ መልኩ ነው የተሻሻለው – ጠቅላይ ሚኒስትር ዐቢይ (ዶ/ር)",
-    "summary": "አዲስ አበባ፣ ሕዳር 25፣ 2019 (ኤፍ ኤም ሲ) ሕገ መንግሥቱ የሁሉንም አካባቢ ጥያቄ በሚመለስ መልኩ ነው የተሻሻለው አሉ ጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር)። የሕዝብ ተወካዮች እና የፌዴሬሽን ምክር ቤቶች ትናንት ባካሄዱት ልዩ እና ታሪካዊ የጋራ ስብሰባ ለረጅም ጊዜ ሲጠበቅ የነበረውንና በሀገራዊ ምክክር ሂደት የዳበረውን የሕገ መንግሥት ማሻሻያ ረቂቅ አጽድቀዋል። ጠቅላይ ሚኒስትር ዐቢይ አሕመድ […] ",
-    "source": "Fana Media",
-    "publishedAt": "Fri, 04 Dec 2026 16:41:13 +0000"
-  },
-  {
-    "title": "ስም ከመቃብር በላይ ሲውል፤ አባ ገመቺስ (ኦነሲሞስ ነሲብ)",
-    "summary": "አዲስ አበባ፣ ሕዳር 25፣ 2019 (ኤፍ ኤም ሲ) በታሪክ ውስጥ አንዳንድ ሰዎች የሚዘከሩት በኖሩበት ዘመን በነበራቸው ዝና ሳይሆን፣ ለሕዝባቸውና ለትውልድ በሠሩት ዘላቂ ተግባር ነው። አባ ገመቺስ (ኦነሲሞስ ነሲብ) ከእነዚህ ታላላቅ ሰዎች መካከል አንዱ ሲሆኑ፣ ለኦሮሞ ሕዝብ ቋንቋ፣ ትምህርትና ሥነ ጽሑፍ እድገት ከፍተኛ አስተዋጽኦ ያበረከቱ ታሪካዊ ምሁር ናቸው። በ1848 ዓ.ም በኢሉ አባቦር የተወለዱት አባ ገ",
-    "source": "Fana Media",
-    "publishedAt": "Fri, 04 Dec 2026 15:47:20 +0000"
   }
 ];
