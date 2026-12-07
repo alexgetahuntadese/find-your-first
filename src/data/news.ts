@@ -3,75 +3,75 @@ export type NewsItem = { title: string; summary: string; source: string; publish
 
 export const latestNews: NewsItem[] = [
   {
-    "title": "የመደመር መንግሥት የልማት ትሩፋቶች በመላው ኢትዮጵያ እንዲደርሱ ቁርጠኝነቱን አጠናክሮ ይቀጥላል – ጠቅላይ ሚኒስትር ዐቢይ (ዶ/ር)",
-    "summary": "አዲስ አበባ፣ ሕዳር 28፣ 2019 (ኤፍ ኤም ሲ) የመደመር መንግሥት ዘመናዊ መሠረተ ልማቶችን ለማስፋፋትና የልማት ትሩፋቶች በመላው ኢትዮጵያ ላሉ ማኅበረሰቦች እንዲደርሱ ለማድረግ ቁርጠኝነቱን አጠናክሮ ይቀጥላል አሉ ጠቅላይ ሚኒስትር ዐቢይ አሕመድ(ዶ/ር)፡፡ ጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር) የቀኝ አዝማች ኮምትኬስ ካርጉ ሚዛን አማን አውሮፕላን ማረፊያን በዛሬው ዕለት መርቀው ሥራ አስጀምረዋል፡፡ አውሮ",
+    "title": "የከንቲባ አዳነች አቤቤ መልዕክት",
+    "summary": "የትውልድ ቃል ኪዳን !! እኛ፣ የህብረ ብሔራዊት የኢትዮጵያ ዜጎች ፣ ከቀደሙት ትውልዶች የተረከብነውና ለሚቀጥሉት ትውልዶች በአደራ የምናስተላልፈው ታላቅ ሀብት መሆኗን በመገንዘብ፣ የኢትዮጵያ ቀጣይ ሀገራዊ ጉዞ ባለአደራዎች በመሆን የድርሻችንን ኃላፊነት እንቀበላለን፤ ይህንኑ ለመፈጸምም ቃል እንገባለን። ሀገራችንን እንጠብቃለን። ሉዓላዊነታችንን፣ ሀገራዊ አንድነታችንን፣ ሥልጣኔያዊ ውርሳችንን፣ ሕገ መንግሥታዊ ሥ",
     "source": "Fana Media",
-    "publishedAt": "Mon, 07 Dec 2026 08:47:32 +0000"
+    "publishedAt": "Mon, 07 Dec 2026 19:46:24 +0000"
   },
   {
-    "title": "ጠቅላይ ሚኒስትር ዐቢይ (ዶ/ር) የቀኝ አዝማች ኮምትኬስ ካርጉ ሚዛን አማን አውሮፕላን ማረፊያን መርቀው ሥራ አስጀመሩ",
-    "summary": "አዲስ አበባ፣ ሕዳር 28፣ 2019 (ኤፍ ኤም ሲ) ጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር) የቀኝ አዝማች ኮምትኬስ ካርጉ ሚዛን አማን አውሮፕላን ማረፊያን በዛሬው ዕለት መርቀው ሥራ አስጀምረዋል፡፡ ጠቅላይ ሚኒስትሩ በማህበራዊ ትስስር ገጻቸው ባስተላለፉት መልዕክት፤ አውሮፕላን ማረፊያው የሚዛን አማን እና የአካባቢውን የአየር ትራንስፖርት አገልግሎት ያጠናክራል ብለዋል። በተጨማሪም የክልሉን የንግድና የቱሪዝም እ",
+    "title": "ኢትዮጵያውያን መዳረሻቸው የመደመር ሥልጣኔን ማረጋገጥ መሆኑን በግልጽ አውቀዋል-አቶ አደም ፋራህ",
+    "summary": "አዲስ አበባ፣ ሕዳር 28፣ 2019 (ኤፍ ኤም ሲ)ኢትዮጵያውያን ባለፉት ዓመታት ባከናወኗቸው የለውጥ ተግባራት የጋራ መዳረሻቸው የመደመር ሥልጣኔን ማረጋገጥ መሆኑን በግልጽ አውቀዋል አሉ በምክትል ጠቅላይ ሚኒስትር ማዕረግ የዴሞክራሲ ሥርዓት ግንባታ ማስተባበሪያ ማዕከል ኃላፊና የብልፅግና ፓርቲ ምክትል ፕሬዚዳንት አቶ አደም ፋራህ ። የ21ኛው የኅብረ ብሔራዊት ኢትዮጵያ ቀን አካል የሆነ ሲምፖዚየም በጅማ ከተማ በ",
     "source": "Fana Media",
-    "publishedAt": "Mon, 07 Dec 2026 08:37:11 +0000"
+    "publishedAt": "Mon, 07 Dec 2026 18:10:23 +0000"
   },
   {
-    "title": "በጤናው ዘርፍ እየተሠሩ ያሉ ስራዎች የነገውን ትውልድ ታሳቢ ያደረጉ ናቸው- የትምጌታ አስራት (ዶ/ር)",
-    "summary": "አዲስ አበባ፣ ሕዳር 28፣ 2019 (ኤፍ ኤም ሲ) በጤናው ዘርፍ እየተሠሩ ያሉ ስራዎች የዛሬውን ብቻ ሳይሆን የነገውን ትውልድ ጭምር ታሳቢ ያደረጉ ናቸው አሉ የማዕከላዊ ኢትዮጵያ ክልል ርዕሰ መስተዳድር የትምጌታ አስራት (ዶ/ር)፡፡ ርዕሰ መስተዳድሩ ከጤና ሚኒስትር ዶ/ር መቅደስ ዳባ ጋር በጋራ በሚሰሩ የጤና ጉዳዮች ላይ ተወያይተዋል፡፡ ከውይይት በበኋላ በተደረገ የጉብኝት መርሀ-ግብር ላይ በጤናው ዘርፍ እየተ",
+    "title": "ዓለም አቀፍ የችርቻሮ ንግድ ተቋሙ ካርፎር በኢትዮጵያ 30 የሚደርሱ ሱፐር ማርኬቶችን ሊከፍት ነው",
+    "summary": "አዲስ አበባ፣ ሕዳር 28፣ 2019 (ኤፍ ኤም ሲ) ዓለም አቀፍ የችርቻሮ ንግድ ተቋሙ ካርፎር ከሚድሮክ ኢንቨስትመንት ግሩፕ ጋር በመተባበር እስከ 30 የሚደርሱ የሱፐርማርኬት መደብሮችን ሊከፍት ነው፡፡ ሁለቱ ተቋማት ስምምነት ባደረጉበት ወቅት ንግግር ያደረጉት የሚድሮክ ኢንቨስትመንት ግሩፕ ዋና ሥራ አስፈጻሚ አቶ ጀማል አህመድ እንዳሉት፡- በ42 ሀገራት የተለያዩ የችርቻሮ መደብሮች ያሉት ካርፎር፣ በኢትዮጵያ ከ",
     "source": "Fana Media",
-    "publishedAt": "Mon, 07 Dec 2026 08:14:52 +0000"
+    "publishedAt": "Mon, 07 Dec 2026 13:28:38 +0000"
   },
   {
-    "title": "ወጣቶች የነገ ተስፋ ብቻ ሳይሆኑ ለዛሬ የሀገር ግንባታ ወሳኝ ኃይሎች ናቸው – ምክትል አፈ ጉባኤ ደስታ ሌዳሞ",
-    "summary": "አዲስ አበባ፣ ሕዳር 28፣ 2019 (ኤፍ ኤም ሲ) ወጣቶች የነገ ተስፋ ብቻ ሳይሆኑ በዛሬው የሀገር ግንባታ ጉዞ ንቁ ተሳትፎ ማድረግ የሚጠበቅባቸው ወሳኝ ኃይሎች ናቸው አሉ የፌዴሬሽን ምክር ቤት ምክትል አፈ ጉባኤ ደስታ ሌዳሞ። 21ኛው የኅብረ ብሔራዊት ኢትዮጵያ ቀን አከባበር አካል የሆነው የወጣቶች የፓናል ውይይት በጅማ ዩኒቨርሲቲ እየተካሄደ ነው። ምክትል አፈ ጉባኤው በዚሁ ወቅት እንዳሉት፤ ወጣቶች […] T",
+    "title": "ኅብረ-ብሔራዊነት በደም፣ በአጥንትና በላብ የተገነባ ዘላቂ የኅብረት መድረክ ነው – አፈ ጉባኤ ሙፈሪሃት ካሚል",
+    "summary": "አዲስ አበባ፣ ሕዳር 28፣ 2019 (ኤፍ ኤም ሲ) ኅብረ-ብሔራዊነት በደም፣ በአጥንትና በላብ የተገነባ የማይበጠስ ሀብትና ዘላቂ የኅብረት መድረክ ነው አሉ የፌዴሬሽን ምክር ቤት አፈ ጉባኤ ሙፈሪሃት ካሚል። አፈ ጉባኤዋ ይህንን ያሉት የኅብረ-ብሔራዊነት ቀንን አስመልክቶ በተዘጋጀው ሲምፖዚየም ላይ ባደረጉት ንግግር ነው። ኢትዮጵያ የጋራ ርዕይ፣ ማንነት፣ ታሪክና ቋንቋ ያላቸው ብሔረሰቦች ኅብረ-ብሔራዊት ሀገር ናት",
     "source": "Fana Media",
-    "publishedAt": "Mon, 07 Dec 2026 07:43:34 +0000"
+    "publishedAt": "Mon, 07 Dec 2026 13:18:54 +0000"
   },
   {
-    "title": "የአዋሽ 40 የኤሌክትሪክ መሠረተ ልማት ማሻሻያ ፕሮጀክት ተጠናቀቀ",
-    "summary": "አዲስ አበባ፣ ሕዳር 28፣ 2019 (ኤፍ ኤም ሲ) ከ2 ሺህ 500 በላይ ቤተሰቦችን ተጠቃሚ የሚያደርገው የአዋሽ 40 የኤሌክትሪክ መሠረተ ልማት ማሻሻያ ፕሮጀክት ተጠናቅቋል። ፕሮጀክቱ በአፋር ክልል ገቢ ረሱ ዞን አሚባራ ወረዳ በሚገኘው አዋሽ 40 ከተማ ይከሰት የነበረውን ተደጋጋሚ የኤሌክትሪክ ኃይል መቆራረጥ ለመቅረፍ የተከወነ ነው። በፕሮጀክቱ ማዕቀፍ 60 ኪሎ ሜትር የመካከለኛ እና 47 ኪሎ ሜትር የዝቅተኛ ",
+    "title": "የቻይና ትልቁ የአየር ላይ ወታደራዊ ትርኢት መካሄድ ጀመረ",
+    "summary": "አዲስ አበባ፣ ሕዳር 28፣ 2019 (ኤፍ ኤም ሲ) አዳዲስ መሳሪያዎች ሳይቀሩ ለህዝብ ይፋ የሚሆኑበት የቻይና ትልቁ የአየር ላይ ወታደራዊ ትርኢት መካሄድ ጀምሯል፡፡ በዛሬው ዕለት የተከፈተው ትርኢት፣ የአሜሪካ አየር ኃይል ባለሥልጣናትን ጨምሮ ለተገኙ ጎብኚዎች የሀገሪቱን የቅርብ ጊዜ ወታደራዊ እና ቴክኖሎጂያዊ እድገቶች እያስቃኘ ነው። በደቡባዊቷ ዙሃይ ከተማ በየሁለት ዓመቱ በሚካሄደው በዚህ ትርዒት መክፈቻ ላይ",
     "source": "Fana Media",
-    "publishedAt": "Mon, 07 Dec 2026 07:30:38 +0000"
+    "publishedAt": "Mon, 07 Dec 2026 13:10:21 +0000"
   },
   {
-    "title": "የስሎቫኪያ ሪፐብሊክ የውጭ ጉዳይና የአውሮፓ ጉዳዮች ሚኒስትር አዲስ አበባ ገቡ",
-    "summary": "አዲስ አበባ፣ ሕዳር 28፣ 2019 (ኤፍ ኤም ሲ) የስሎቫኪያ ሪፐብሊክ የውጭ ጉዳይና የአውሮፓ ጉዳዮች ሚኒስትር ጁራጅ ብላናር ለይፋዊ የሥራ ጉብኝት አዲስ አበባ ገብተዋል፡፡ ሚኒስትሩ ቦሌ ዓለም አቀፍ አውሮፕላን ማረፊያ ሲደርሱ የውጭ ጉዳይ ሚኒስትር ዴኤታ አምባሳደር ብርሃኑ ፀጋዬ አቀባበል አድርገውላቸዋል። ጉብኝቱ በኢትዮጵያና በስሎቫኪያ መካከል ያለውን የሁለትዮሽ ግንኙነት ይበልጥ ለማጠናከርና ለማስፋፋት የጋ",
+    "title": "ቀኝ አዝማች ኮምትኬስ ካርጉ ማን ናቸው?",
+    "summary": "አዲስ አበባ፣ ሕዳር 28፣ 2019 (ኤፍ ኤም ሲ) ቀኝ አዝማች ኮምትኬስ ካርጉ በደቡብ ምዕራብ ኢትዮጵያ ቤንች ሸኮ ዞን ታሪክ ውስጥ ጉልህ ስፍራ ያላቸው የማኅበረሰብ መሪ እንዲሁም የታሪክና የልማት አርበኛ ናቸው። ቀኝ አዝማች ኮምትኬስ ካርጉ (በቤንችኛ አጠራር ኮምትኬስ ካኃ-ኃርኩ) በቤንች ሕዝብ ታሪክ ውስጥ ትልቅ ስፍራ የነበራቸው የንጉሥ ቤንችቴት የልጅ ልጅ ናቸው፡፡ የንጉሥ ቤንችቴት ልጅ የሆኑት ግራ […]",
     "source": "Fana Media",
-    "publishedAt": "Mon, 07 Dec 2026 06:45:17 +0000"
+    "publishedAt": "Mon, 07 Dec 2026 13:08:19 +0000"
   },
   {
-    "title": "ቀዳማዊት እመቤት ዝናሽ ታያቸው በበሻሻ ከተማ ለአቅመ ደካማ ወገኖች ያስገነቡትን የጋራ መኖሪያ መንደር አበረከቱ",
-    "summary": "አዲስ አበባ፣ ሕዳር 28፣ 2019 (ኤፍ ኤም ሲ) ቀዳማዊት እመቤት ዝናሽ ታያቸው በደቡብ ምዕራብ ኦሮሚያ በበሻሻ ከተማ በአስቸጋሪ የመኖሪያ ሁኔታ ውስጥ ይኖሩ ለነበሩ አቅመ ደካሞችና ዝቅተኛ ገቢ ላላቸው ወገኖች ያስገነቡትን «ትዝታ» የጋራ መኖሪያ መንደር በስጦታ አበርክተዋል። የቀዳማዊት እመቤት ዝናሽ ታያቸው ጽሕፈት ቤት እንዳስታወቀው፤ ጽሕፈት ቤቱ ትኩረት ሰጥቶ ከሚሠራባቸው ዋና ዋና ዘርፎች አንዱ፣ በችግር",
-    "source": "Fana Media",
-    "publishedAt": "Mon, 07 Dec 2026 06:11:03 +0000"
-  },
-  {
-    "title": "ብዝኃነትን በማክበር የጋራ ሀገራዊ ማንነትን የማጠናከር ጉዞ",
-    "summary": "አዲስ አበባ፣ ሕዳር 27 ፣ 2019 (ኤፍ ኤም ሲ) የኢትዮጵያ የሕገ መንግሥት ማሻሻያ ሀገሪቱ ያላትን የፖለቲካ ሥርዓት፣ የሀገረ መንግሥት ግንባታና የዜጎችን የጋራ ተሳትፎ ለማጠናከር የተደረገ ለውጥ ነው። የማሻሻያው መሠረታዊ ሐሳብ የተለያዩ ቋንቋና ባህላዊ ማንነቶችን በማክበር ሁሉም ዜጎች የአንድ ሀገር እኩል ባለቤቶች የሚሆኑበትን የጋራ ሀገራዊ መዋቅር ማጠናከር ነው። ከዚህ አንጻር በሕገ መንግሥቱ መግቢያ ላ",
-    "source": "Fana Media",
-    "publishedAt": "Sun, 06 Dec 2026 19:46:40 +0000"
-  },
-  {
-    "title": "የተሻሻለው ሕገ መንግሥት ሕዝቡ በየደረጃው ተመካክሮ የወሰነበት ሕገ መንግሥት ነው – የመዲናዋ ነዋሪዎች",
-    "summary": "አዲስ አበባ፣ ሕዳር 27፣ 2019 (ኤፍ ኤም ሲ)የተሻሻለው ሕገ መንግሥት ሕዝቡ በየደረጃው ተመካክሮ የወሰነበት ሕገ መንግሥት ነው አሉ የአዲስ አበባ ከተማ ነዋሪዎች፡፡ በቅርቡ በተሻሻለው ሕገ መንግሥት ዙሪያ የአዲስ አበባ ከተማ ነዋሪዎች ለፋና ዲጂታል አስተያየታቸውን ሰጥተዋል፡፡ የመዲናዋ ነዋሪ የሆኑት አቶ ሰይፈ አርአያ በሰጡት አስተያየት ከዚህ ቀደም የነበረው ሕገ መንግሥት ህዝቡ ሳያውቀው በጭፍን ሲመራበት",
-    "source": "Fana Media",
-    "publishedAt": "Sun, 06 Dec 2026 16:04:31 +0000"
-  },
-  {
-    "title": "መቻል ፋሲል ከነማን አሸነፈ",
-    "summary": "አዲስ አበባ፣ ሕዳር 27፣ 2019 (ኤፍ ኤም ሲ) በ8ኛ ሳምንት የሲቢኢ ኢትዮጵያ ፕሪሚየር ሊግ መርሐ ግብር መቻል ፋሲል ከነማን 3 ለ 1 በሆነ ውጤት አሸንፏል፡፡ ቀን 10 ሰዓት ላይ በባህርዳር ዓለም አቀፍ ስታዲየም በተደረገው ጨዋታ የመቻልን የማሸነፊያ ግቦች አንዋር ሙቀዲስ እና ቸርነት ጉግሳ (2) አስቆጥረዋል፡፡ ፋሲል ከነማን ከሽንፈት ያልታደገችውን ብቸኛ ግብ ጄሮም ፊሊፕ ከመረብ አሳርፏል፡፡ […] Th",
-    "source": "Fana Media",
-    "publishedAt": "Sun, 06 Dec 2026 15:16:25 +0000"
-  },
-  {
-    "title": "PM Abiy Says Constitutional Term Limits Will Secure Peaceful Leadership Succession",
-    "summary": "Addis Ababa, December 5, 2026 (FMC) – Ethiopia’s constitutional amendments introduce a two-term limit on presidential tenure, a major institutional change that Prime Minister Abiy Ahmed (PhD) says is intended to prevent indefinite rule and make leadership rene",
+    "title": "Ethiopia Set to Bring Its Water Development Priorities to Global Stage at UN Water Conference",
+    "summary": "Addis Ababa, December 7, 2026 (FMC) – Ethiopia is set to bring its water-development priorities to the international stage as world leaders and stakeholders gather in Abu Dhabi for the 2026 United Nations Water Conference, which opens tomorrow amid growing glo",
     "source": "FBC English",
-    "publishedAt": "Sat, 05 Dec 2026 14:58:19 +0000"
+    "publishedAt": "Mon, 07 Dec 2026 12:48:22 +0000"
   },
   {
-    "title": "PM Abiy Says Ethiopia’s Ruling Party Is Giving Up Electoral Advantages for Broader Political Inclusion",
-    "summary": "Addis Ababa, December 5, 2026 (FMC) – Ethiopian Prime Minister Abiy Ahmed (PhD) has said Ethiopia’s ruling Prosperity Party is prepared to relinquish electoral advantages it could derive from the previous electoral arrangement in favor of a political system th",
+    "title": "ከ4 ሚሊየን በላይ ዜጎች የሙያ ምዘና ብቃት ማረጋገጫ አግኝተዋል – የኦሮሚያ የሙያ ብቃት ማረጋገጫ አገልግሎት",
+    "summary": "አዲስ አበባ፣ ሕዳር 28፣ 2019 (ኤፍ ኤም ሲ) የኦሮሚያ የሙያ ብቃት ማረጋገጫ አገልግሎት እስካሁን ድረስ ከ4 ሚሊየን በላይ ዜጎችን በመመዘን የሙያ ብቃት ማረጋገጫ ሰርተፍኬት ሰጥቻለሁ አለ። አገልግሎቱ ከስልጠና ተቋማትና ከግል የውጭ ሃገር የሥራ ስምሪት ኤጀንሲዎች ጋር በቅንጅት መሥራት በሚቻልባቸው ጉዳዮች ላይ ዛሬ የምክክር መድረክ አካሂዷል። የአገልግሎቱ ዳይሬክተር አለሙ ደጎ በመድረኩ ላይ እንደገለጹት ",
+    "source": "Fana Media",
+    "publishedAt": "Mon, 07 Dec 2026 11:49:03 +0000"
+  },
+  {
+    "title": "PM Abiy Entrusts Southwest Ethiopia with Advancing Medemer Government’s Vision of Shared Prosperity",
+    "summary": "Addis Ababa, December 7, 2026 (FMC) – Ethiopian Prime Minister Abiy Ahmed (PhD) has entrusted the people and leadership of Southwest Ethiopia Peoples’ Regional State with advancing the Medemer Government’s vision of shared prosperity, emphasizing collective re",
     "source": "FBC English",
-    "publishedAt": "Sat, 05 Dec 2026 14:50:28 +0000"
+    "publishedAt": "Mon, 07 Dec 2026 11:34:06 +0000"
+  },
+  {
+    "title": "PM Abiy Ahmed Says Mizan Aman Airport Can Unlock Southwest Ethiopia’s Vast Economic Potential",
+    "summary": "Addis Ababa, December 7, 2026 (FMC) – Ethiopian Prime Minister Abiy Ahmed (PhD) has described the newly inaugurated Mizan Aman Airport as a strategic asset for unlocking the economic potential of Southwest Ethiopia, calling for stronger regional connectivity a",
+    "source": "FBC English",
+    "publishedAt": "Mon, 07 Dec 2026 11:23:16 +0000"
+  },
+  {
+    "title": "Ethiopia’s First Lady Hands Over 150-House Residential Village to Low-Income Families in Oromia",
+    "summary": "Addis Ababa, December 7, 2026 (FMC) – Ethiopia’s First Lady Zinash Tayachew has handed over a newly constructed residential village comprising 150 homes to vulnerable and low-income residents in Beshasha town, the hometown of Prime Minister Abiy Ahmed (PhD), i",
+    "source": "FBC English",
+    "publishedAt": "Mon, 07 Dec 2026 10:57:35 +0000"
+  },
+  {
+    "title": "በመደመር እሳቤ በተገለጠ አዕምሮ እና ዐይን የዜጎችን ህይወት መለወጥ ይገባል – ጠቅላይ ሚኒስትር ዐቢይ (ዶ/ር)",
+    "summary": "አዲስ አበባ፣ ሕዳር 28፣ 2019 (ኤፍ ኤም ሲ) በመደመር እሳቤ በተገለጠ አዕምሮ እና ዐይን የዜጎችን ህይወት መለወጥ ይገባል አሉ ጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር)፡፡ ጠቅላይ ሚኒስትሩ የቀኝ አዝማች ኮምትኬስ ካርጉ ሚዛን አማን አውሮፕላን ማረፊያን በዛሬው ዕለት መርቀው ሥራ አስጀምረዋል፡፡ ጠቅላይ ሚኒስትር ዐቢይ (ዶ/ር) በወቅቱ ባስተላለፉት መልዕክት፤ ደቡብ ምዕራብ ኢትዮጵያ ህዝቦች ክልል ከፍተኛ ",
+    "source": "Fana Media",
+    "publishedAt": "Mon, 07 Dec 2026 10:56:04 +0000"
   }
 ];
