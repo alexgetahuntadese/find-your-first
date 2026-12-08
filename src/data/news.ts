@@ -3,75 +3,75 @@ export type NewsItem = { title: string; summary: string; source: string; publish
 
 export const latestNews: NewsItem[] = [
   {
-    "title": "በመደመር እሳቤ የዜጎች ተጠቃሚነት ያረጋገጡ ትሩፋቶች ተገኝተዋል – አፈ ጉባኤ ሙፈሪሃት ካሚል",
-    "summary": "አዲስ አበባ፣ ሕዳር 29፣ 2019 (ኤፍ ኤም ሲ) በመደመር እሳቤ ባለፉት ዓመታት የዜጎች ተጠቃሚነት ያረጋገጡ ትሩፋቶች ተገኝተዋል አሉ የፌዴሬሽን ምክር ቤት አፈ ጉባኤ ሙፈሪሃት ካሚል። 21ኛው የኅብረ ብሔራዊት ኢትዮጵያ ቀን በዓል በኦሮሚያ ክልል ጅማ ከተማ ‘በብዝኀነት የደመቀች፣ በምክክር የጸናች ሥልጡን ኢትዮጵያ’ በሚል መሪ ሃሳብ በድምቀት እየተከበረ ነው። አፈ ጉባኤ ሙፈሪሃት ካሚል በበዓሉ ላይ […] T",
-    "source": "Fana Media",
-    "publishedAt": "Tue, 08 Dec 2026 08:27:21 +0000"
-  },
-  {
-    "title": "ኢትዮጵያ ያሸነፈችው በመደመር መንገድ ተጉዛ ነው – ጠቅላይ ሚኒስትር ዐቢይ (ዶ/ር)",
-    "summary": "አዲስ አበባ፣ ሕዳር 29፣ 2019 (ኤፍ ኤም ሲ) ኢትዮጵያ የተፈጠረችው፣ የኖረችው፣ የጸናችው፣ የታገለችውና ያሸነፈችው በመደመር መንገድ ተጉዛ ነው አሉ ጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር)፡፡ 21ኛው የኅብረ ብሔራዊት ኢትዮጵያ ቀን “በብዝኀነት የደመቀች፣ በምክክር የጸናች ሥልጡን ኢትዮጵያ” በሚል መሪ ቃል በጅማ ከተማ በድምቀት እየተከበረ ይገኛል፡፡ ጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር) በዚሁ ወቅት ",
-    "source": "Fana Media",
-    "publishedAt": "Tue, 08 Dec 2026 08:27:07 +0000"
-  },
-  {
-    "title": "ዛሬ በጅማ የተሰባሰብነው ኢትዮጵያዊነትን ለመዘከርና ለማክበር ነው – ጠቅላይ ሚኒስትር ዐቢይ (ዶ/ር)",
-    "summary": "አዲስ አበባ፣ ሕዳር 29፣ 2019 (ኤፍ ኤም ሲ) ዛሬ በጅማ የተሰባሰብነው ኢትዮጵያዊነትን ለመዘከርና ለማክበር ነው አሉ ጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር)። 21ኛው የኅብረ ብሔራዊት ኢትዮጵያ ቀን «በብዝኀነት የደመቀች፣ በምክክር የጸናች ሥልጡን ኢትዮጵያ» በሚል መሪ ቃል በጅማ ከተማ በድምቀት እየተከበረ ይገኛል። ጠቅላይ ሚኒስትር ዐቢይ (ዶ/ር) በበዓሉ ላይ ተገኝተው ባስተላለፉት መልዕክት በቅድሚያ ለ",
-    "source": "Fana Media",
-    "publishedAt": "Tue, 08 Dec 2026 08:20:20 +0000"
-  },
-  {
-    "title": "UN Water Conference Gets Underway in Abu Dhabi, Putting Global Water Challenges at Centre of Action",
-    "summary": "Abu Dhabi, December 8, 2026 (FMC) – The 2026 United Nations Water Conference officially opened in Abu Dhabi today, bringing together governments, international institutions, development partners and other stakeholders for three days of discussions aimed at acc",
+    "title": "PM Abiy Credits Medemer as the Defining Force Behind Ethiopia’s Historic Resilience and Future Civilizational Ambition",
+    "summary": "Addis Ababa, December 8, 2026 (FMC) – Ethiopian Prime Minister Abiy Ahmed (PhD) has credited Medemer with sustaining Ethiopia’s historic resilience and connecting the values of its successive civilizations, arguing that fragmentation weakened their institution",
     "source": "FBC English",
-    "publishedAt": "Tue, 08 Dec 2026 08:06:39 +0000"
+    "publishedAt": "Tue, 08 Dec 2026 14:31:40 +0000"
   },
   {
-    "title": "በመደመር እሳቤ ተመርተን ተባብረን ኅብረ ብሔራዊቷን ኢትዮጵያ ለመገንባት ተግተን እንሰራለን – አቶ ሽመልስ አብዲሳ",
-    "summary": "አዲስ አበባ፣ ሕዳር 29፣ 2019 (ኤፍ ኤም ሲ) በመደመር እሳቤ ተመርተን ተባብረን ኅብረ-ብሔራዊቷን ኢትዮጵያ ለመገንባት እጅ ለእጅ ተያይዘን ተግተን እንሰራለን አሉ የኦሮሚያ ክልል ርዕሰ መስተዳድር ሽመልስ አብዲሳ። 21ኛው የኅብረ ብሔራዊት ኢትዮጵያ ቀን በዓል በኦሮሚያ ክልል ጅማ ከተማ ‘በብዝኀነት የደመቀች፣ በምክክር የጸናች ሥልጡን ኢትዮጵያ’ በሚል መሪ ሃሳብ በድምቀት እየተከበረ ነው። የኦሮሚያ ክልል ",
+    "title": "በታደሰ ቃል ኪዳን የጸናች፣ በመደመር የምትልቅ ምሉዕ ኢትዮጵያ!",
+    "summary": "ኢትዮጵያ ሁሉም ሕዝቦቿ በእኩልነትና በአብሮነት ሲሆኑ የማትናወጥ ከፍ የምትል ምሉዕ ሀገር ናት። አንዳችን ስንጎድል ኢትዮጵያ ትጎድላለች! አንዳችን ያለ ሌላችን ጎደሎ ነን! አንዳችን ያለ ኅብረታችን ባዶ ነን! አንዳችን ለሌላችን ሙላት ነን!! ኢትዮጵያ ማለት እንዲህ ናት! የብዝኃነት ሚስጥር፣ የአብሮ መኖር ትርጉምና ተምሳሌት! ሕዝቦቿ ቋንቋ፣ ማንነትና አካባቢ የማይገድባቸው፣ በደምና በባህል ተዋልደው ከመኖር ባ",
     "source": "Fana Media",
-    "publishedAt": "Tue, 08 Dec 2026 07:44:27 +0000"
+    "publishedAt": "Tue, 08 Dec 2026 13:04:15 +0000"
   },
   {
-    "title": "በብዝኀነት የደመቀችው ኢትዮጵያ",
-    "summary": "አዲስ አበባ፣ ሕዳር 29፣ 2019 (ኤፍ ኤም ሲ) ኢትዮጵያ የብዝኃ ቋንቋ፣ ብዝኃ ባህልና ብዝኃ ማንነት ሀገር ናት፡፡ 21ኛው የኅብረ ብሔራዊት ኢትዮጵያ ቀን “በብዝኀነት የደመቀች፣ በምክክር የጸናች ሥልጡን ኢትዮጵያ” በሚል መሪ ቃል በጅማ ከተማ በድምቀት እየተከበረ ይገኛል፡፡ ብዝኃነት ለኢትዮጵያውያን ተፈጥሯችን፣ ውበታችንና የጥንካሬያችን ምንጭ ነው፡፡ ብዝኃ ማንነት ያለበት ሕዝቦች ሀገር መሆናችን ጸጋችን ነ",
-    "source": "Fana Media",
-    "publishedAt": "Tue, 08 Dec 2026 07:30:19 +0000"
-  },
-  {
-    "title": "ኢትዮጵያ በአዲስ ምዕራፍ",
-    "summary": "አዲስ አበባ፣ ሕዳር 29፣ 2019 (ኤፍ ኤም ሲ) ዛሬ ለኅብረ ብሔራዊት ኢትዮጵያ አዲስ ቀን ነው። ሕዳር 29 የኢትዮጵያ ታሪክ አንድ ገጽ የተገለበጠበት ቀን ነው። ሕዳር 29 ቀን 1987 ዓ.ም የኢፌዲሪ ሕገ መንግሥት ፀድቆ ወደ ሥራ ገባ። ዛሬ በዚሁ ቀን የሌላ አዲስ ምዕራፍ ገጽ ይገለጣል። የሕዝብ ተወካዮች እና የፌዴሬሽን ምክር ቤቶች ሕዳር 24 ቀን 2019 ዓ.ም […] The post ኢትዮጵያ በአዲስ ምዕራ",
-    "source": "Fana Media",
-    "publishedAt": "Tue, 08 Dec 2026 06:42:33 +0000"
-  },
-  {
-    "title": "Water Security in an Interconnected World: Why Global Cooperation Matters More Than Ever",
-    "summary": "Addis Ababa, December 8, 2026 (FMC) – Water security has become one of the defining challenges of sustainable development, with consequences extending far beyond access to drinking water. From food production and energy generation to public health, economic st",
+    "title": "Ethiopia Reaffirms Commitment to Water Development, Regional Cooperation and Global Partnerships",
+    "summary": "Addis Ababa, December 8, 2026 (FMC) – Ethiopia has reaffirmed its commitment to advancing its water-development plans through sustained national efforts and cooperation with regional and global partners. Addressing the 2026 UN Water Conference, Ethiopian Presi",
     "source": "FBC English",
-    "publishedAt": "Tue, 08 Dec 2026 06:35:25 +0000"
+    "publishedAt": "Tue, 08 Dec 2026 12:10:39 +0000"
   },
   {
-    "title": "21st Edition of Multinational Ethiopia Day Celebrations Commence in Jimma",
-    "summary": "Addis Ababa, December 8, 2026 (FMC) – The 21st Multinational Ethiopia Day celebrations have commenced in the historic city of Jimma, bringing together senior government officials and numerous invited guests for the national observance. This year’s celebration ",
+    "title": "Ethiopian President Rejects Narrow Political and Security Interests in Shared Waters, Calls for Equitable Use of Shared Rivers",
+    "summary": "Addis Ababa, December 8, 2026 (FMC) – Ethiopian President Taye Atske-Selassie has stressed that shared water resources must be managed through equitable and reasonable utilization, mutual trust and cooperation, rejecting approaches driven by narrow political a",
     "source": "FBC English",
-    "publishedAt": "Tue, 08 Dec 2026 05:48:07 +0000"
+    "publishedAt": "Tue, 08 Dec 2026 12:03:07 +0000"
   },
   {
-    "title": "Ethiopia’s Multinational Compact: Historical Continuity, Constitutional Renewal and the Imperative of National Cohesion",
-    "summary": "Addis Ababa, December 8, 2026 (FMC) – Ethiopia’s multinational character is rooted in centuries of shared history, collective experience and enduring solidarity among its peoples. Preserving that legacy while strengthening the foundations of a cohesive and pro",
+    "title": "ብዝኃነት የኢትዮጵያውያን ካስማ እና የጋራ ድምቀታችን ነው – ፕሬዚዳንት ታዬ",
+    "summary": "አዲስ አበባ፣ ሕዳር 29፣ 2019 (ኤፍ ኤም ሲ) ብዝኃነት የኢትዮጵያውያን ካስማ እና የጋራ ድምቀታችን ነው አሉ ፕሬዚዳንት ታዬ አጽቀ ሥላሴ፡፡ ፕሬዚዳንቱ ለ21ኛው የኅብረ ብሔራዊት ኢትዮጵያ ቀን በዓል የእንኳን አደረሳችሁ መልዕክት አስተላልፈዋል። በመልዕክታቸውም ኢትዮጵያ የብዝኃ ባህሎች፣ ቋንቋዎች፣ እምነቶችና ማንነቶች ሀገር መሆኗን አውስተዋል፡፡ ብዝኃነት የኢትዮጵያውያን ካስማ እና የጋራ ድምቀት መሆኑን ",
+    "source": "Fana Media",
+    "publishedAt": "Tue, 08 Dec 2026 11:07:52 +0000"
+  },
+  {
+    "title": "UN Secretary-General Calls Water Humanity’s Common Denominator, Sets Three Priorities for Global Action Amid $130B Financing Gap",
+    "summary": "Addis Ababa, December 8, 2026 (FMC) – The United Nations Secretary-General has described water as “humanity’s common denominator,” placing it at the centre of human rights, development, climate action and international cooperation while outlining three priorit",
     "source": "FBC English",
-    "publishedAt": "Tue, 08 Dec 2026 05:29:39 +0000"
+    "publishedAt": "Tue, 08 Dec 2026 10:23:26 +0000"
   },
   {
-    "title": "የከንቲባ አዳነች አቤቤ መልዕክት",
-    "summary": "የትውልድ ቃል ኪዳን !! እኛ፣ የህብረ ብሔራዊት የኢትዮጵያ ዜጎች ፣ ከቀደሙት ትውልዶች የተረከብነውና ለሚቀጥሉት ትውልዶች በአደራ የምናስተላልፈው ታላቅ ሀብት መሆኗን በመገንዘብ፣ የኢትዮጵያ ቀጣይ ሀገራዊ ጉዞ ባለአደራዎች በመሆን የድርሻችንን ኃላፊነት እንቀበላለን፤ ይህንኑ ለመፈጸምም ቃል እንገባለን። ሀገራችንን እንጠብቃለን። ሉዓላዊነታችንን፣ ሀገራዊ አንድነታችንን፣ ሥልጣኔያዊ ውርሳችንን፣ ሕገ መንግሥታዊ ሥ",
-    "source": "Fana Media",
-    "publishedAt": "Mon, 07 Dec 2026 19:46:24 +0000"
+    "title": "PM Abiy Casts Ethiopia’s Civilizational Renewal as a Defining Mission of the Present Generation",
+    "summary": "Addis Ababa, December 8, 2026 (FMC) – Ethiopian Prime Minister Abiy Ahmed (PhD) has framed the renewal of Ethiopia’s civilizational standing as a defining responsibility of the present generation, stressing that the country’s historical achievements must be ma",
+    "source": "FBC English",
+    "publishedAt": "Tue, 08 Dec 2026 09:58:03 +0000"
   },
   {
-    "title": "ኢትዮጵያውያን መዳረሻቸው የመደመር ሥልጣኔን ማረጋገጥ መሆኑን በግልጽ አውቀዋል-አቶ አደም ፋራህ",
-    "summary": "አዲስ አበባ፣ ሕዳር 28፣ 2019 (ኤፍ ኤም ሲ)ኢትዮጵያውያን ባለፉት ዓመታት ባከናወኗቸው የለውጥ ተግባራት የጋራ መዳረሻቸው የመደመር ሥልጣኔን ማረጋገጥ መሆኑን በግልጽ አውቀዋል አሉ በምክትል ጠቅላይ ሚኒስትር ማዕረግ የዴሞክራሲ ሥርዓት ግንባታ ማስተባበሪያ ማዕከል ኃላፊና የብልፅግና ፓርቲ ምክትል ፕሬዚዳንት አቶ አደም ፋራህ ። የ21ኛው የኅብረ ብሔራዊት ኢትዮጵያ ቀን አካል የሆነ ሲምፖዚየም በጅማ ከተማ በ",
+    "title": "PM Abiy Ahmed Cites Ethiopia’s Indigenous Traditions as Foundations for National Unity and Collective Progress",
+    "summary": "Addis Ababa, December 8, 2026 (FMC) – Ethiopian Prime Minister Abiy Ahmed (PhD) has highlighted the role of indigenous traditions and the Medemer philosophy in strengthening national unity, resolving differences and advancing collective development, following ",
+    "source": "FBC English",
+    "publishedAt": "Tue, 08 Dec 2026 09:36:15 +0000"
+  },
+  {
+    "title": "ገነጣጥለው ሊከፋፍሉን የሞከሩ ኃይሎች ያልተሳካላቸው ጽኑ ሕዝቦች በመሆናችን ነው – ጠቅላይ ሚኒስትር ዐቢይ (ዶ/ር)",
+    "summary": "አዲስ አበባ፣ ሕዳር 29፣ 2019 (ኤፍ ኤም ሲ) ጨፍልቀው አንድ ሊያደርጉንም ሆነ ገነጣጥለው ሊከፋፍሉን የሞከሩ ኃይሎች ያልተሳካላቸው፣ በልዩነታችን የምንዋብና በአንድነታችን የምንጠበብ ጽኑ ሕዝቦች በመሆናችን ነው አሉ ጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር)። ጠቅላይ ሚኒስትሩ በማህበራዊ የትስስር ገጻውቸ ባስተላለፉት መልዕክት፤ “በብዝኃነት የደመቀች፣ በምክክር የጸናች ሥልጡን ኢትዮጵያ” በሚል መሪ ቃል በጅ",
     "source": "Fana Media",
-    "publishedAt": "Mon, 07 Dec 2026 18:10:23 +0000"
+    "publishedAt": "Tue, 08 Dec 2026 09:35:44 +0000"
+  },
+  {
+    "title": "የመደመር ስልጣኔን የመገንባት ኃላፊነት በእኛ ትከሻ ላይ ወድቋል – ጠቅላይ ሚኒስትር ዐቢይ (ዶ/ር)",
+    "summary": "አዲስ አበባ፣ ሕዳር 29፣ 2019 (ኤፍ ኤም ሲ) የአዲሲቷን ኢትዮጵያ እምቅ አቅም ወደ ድርጁ አቅም የሚለውጥ የመደመር ስልጣኔ የመገንባት ኃላፊነት በእኛ ትከሻ ላይ ወድቋል አሉ ጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር)። 21ኛው የኅብረ ብሔራዊት ኢትዮጵያ ቀን «በብዝኀነት የደመቀች፣ በምክክር የጸናች ሥልጡን ኢትዮጵያ» በሚል መሪ ቃል በጅማ ከተማ በድምቀት እየተከበረ ይገኛል። ጠቅላይ ሚኒስትር ዐቢይ (ዶ/ር)",
+    "source": "Fana Media",
+    "publishedAt": "Tue, 08 Dec 2026 09:06:35 +0000"
+  },
+  {
+    "title": "በኢትዮጵያ ብሔራዊ ጥቅምና የሥልጣኔ ግብ ላይ የተግባባ ማህበረሰብ መፍጠር ያስፈልጋል – ጠቅላይ ሚኒስትር ዐቢይ (ዶ/ር)",
+    "summary": "አዲስ አበባ፣ ሕዳር 29፣ 2019 (ኤፍ ኤም ሲ) በኢትዮጵያ ብሔራዊ ጥቅም እና የሥልጣኔ ግብ ላይ የተግባባ ማህበረሰብ መፍጠር ያስፈልጋል አሉ ጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር)፡፡ 21ኛው የኅብረ ብሔራዊት ኢትዮጵያ ቀን “በብዝኀነት የደመቀች፣ በምክክር የጸናች ሥልጡን ኢትዮጵያ” በሚል መሪ ቃል በጅማ ከተማ በድምቀት እየተከበረ ይገኛል፡፡ ጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር) በዚሁ ወቅት ባደረጉት ",
+    "source": "Fana Media",
+    "publishedAt": "Tue, 08 Dec 2026 08:55:36 +0000"
+  },
+  {
+    "title": "ጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር) በጅማ እየተከበረ ባለው 21ኛው የሕብረ ብሔራዊት ኢትዮጵያ ቀን ላይ ባደረጉት ንግግር ያነሷቸው ዋና ዋና ነጥቦች",
+    "summary": "👉 ከዋሮ እስከ አክሱም፣ ከኢፋት እስከ ባሌ፣ ከሃርላ እስከ ግቤ፣ ከሮሃ እስከ ጅማ፣ ከሃውሳ እስከ ወላይታ፣ ከነቀምቴ እስከ ከፋ፣ ከሀዲያ እስከ ጎንደር፣ ከዳውሮ እስከ አንኮበር፣ ከአሰብ እስከ ዳሞት፣ ከጀጎል እስከ ዳማት የነበሩ ስልጣኔዎች ሁሉ መደመር እሴታቸውና ሰዋሰዋቸው ነበር። 👉 ታዲያ ለምን አልዘለቁም? የሚለውን ጥያቄ ማንሳት ተገቢ ይሆናል። ሁሉም አንድ ፈተና ገጥሟቸዋል። ያም መበታተን ነው – [",
+    "source": "Fana Media",
+    "publishedAt": "Tue, 08 Dec 2026 08:40:48 +0000"
   }
 ];
