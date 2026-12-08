@@ -3,6 +3,66 @@ export type NewsItem = { title: string; summary: string; source: string; publish
 
 export const latestNews: NewsItem[] = [
   {
+    "title": "በመደመር እሳቤ የዜጎች ተጠቃሚነት ያረጋገጡ ትሩፋቶች ተገኝተዋል – አፈ ጉባኤ ሙፈሪሃት ካሚል",
+    "summary": "አዲስ አበባ፣ ሕዳር 29፣ 2019 (ኤፍ ኤም ሲ) በመደመር እሳቤ ባለፉት ዓመታት የዜጎች ተጠቃሚነት ያረጋገጡ ትሩፋቶች ተገኝተዋል አሉ የፌዴሬሽን ምክር ቤት አፈ ጉባኤ ሙፈሪሃት ካሚል። 21ኛው የኅብረ ብሔራዊት ኢትዮጵያ ቀን በዓል በኦሮሚያ ክልል ጅማ ከተማ ‘በብዝኀነት የደመቀች፣ በምክክር የጸናች ሥልጡን ኢትዮጵያ’ በሚል መሪ ሃሳብ በድምቀት እየተከበረ ነው። አፈ ጉባኤ ሙፈሪሃት ካሚል በበዓሉ ላይ […] T",
+    "source": "Fana Media",
+    "publishedAt": "Tue, 08 Dec 2026 08:27:21 +0000"
+  },
+  {
+    "title": "ኢትዮጵያ ያሸነፈችው በመደመር መንገድ ተጉዛ ነው – ጠቅላይ ሚኒስትር ዐቢይ (ዶ/ር)",
+    "summary": "አዲስ አበባ፣ ሕዳር 29፣ 2019 (ኤፍ ኤም ሲ) ኢትዮጵያ የተፈጠረችው፣ የኖረችው፣ የጸናችው፣ የታገለችውና ያሸነፈችው በመደመር መንገድ ተጉዛ ነው አሉ ጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር)፡፡ 21ኛው የኅብረ ብሔራዊት ኢትዮጵያ ቀን “በብዝኀነት የደመቀች፣ በምክክር የጸናች ሥልጡን ኢትዮጵያ” በሚል መሪ ቃል በጅማ ከተማ በድምቀት እየተከበረ ይገኛል፡፡ ጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር) በዚሁ ወቅት ",
+    "source": "Fana Media",
+    "publishedAt": "Tue, 08 Dec 2026 08:27:07 +0000"
+  },
+  {
+    "title": "ዛሬ በጅማ የተሰባሰብነው ኢትዮጵያዊነትን ለመዘከርና ለማክበር ነው – ጠቅላይ ሚኒስትር ዐቢይ (ዶ/ር)",
+    "summary": "አዲስ አበባ፣ ሕዳር 29፣ 2019 (ኤፍ ኤም ሲ) ዛሬ በጅማ የተሰባሰብነው ኢትዮጵያዊነትን ለመዘከርና ለማክበር ነው አሉ ጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር)። 21ኛው የኅብረ ብሔራዊት ኢትዮጵያ ቀን «በብዝኀነት የደመቀች፣ በምክክር የጸናች ሥልጡን ኢትዮጵያ» በሚል መሪ ቃል በጅማ ከተማ በድምቀት እየተከበረ ይገኛል። ጠቅላይ ሚኒስትር ዐቢይ (ዶ/ር) በበዓሉ ላይ ተገኝተው ባስተላለፉት መልዕክት በቅድሚያ ለ",
+    "source": "Fana Media",
+    "publishedAt": "Tue, 08 Dec 2026 08:20:20 +0000"
+  },
+  {
+    "title": "UN Water Conference Gets Underway in Abu Dhabi, Putting Global Water Challenges at Centre of Action",
+    "summary": "Abu Dhabi, December 8, 2026 (FMC) – The 2026 United Nations Water Conference officially opened in Abu Dhabi today, bringing together governments, international institutions, development partners and other stakeholders for three days of discussions aimed at acc",
+    "source": "FBC English",
+    "publishedAt": "Tue, 08 Dec 2026 08:06:39 +0000"
+  },
+  {
+    "title": "በመደመር እሳቤ ተመርተን ተባብረን ኅብረ ብሔራዊቷን ኢትዮጵያ ለመገንባት ተግተን እንሰራለን – አቶ ሽመልስ አብዲሳ",
+    "summary": "አዲስ አበባ፣ ሕዳር 29፣ 2019 (ኤፍ ኤም ሲ) በመደመር እሳቤ ተመርተን ተባብረን ኅብረ-ብሔራዊቷን ኢትዮጵያ ለመገንባት እጅ ለእጅ ተያይዘን ተግተን እንሰራለን አሉ የኦሮሚያ ክልል ርዕሰ መስተዳድር ሽመልስ አብዲሳ። 21ኛው የኅብረ ብሔራዊት ኢትዮጵያ ቀን በዓል በኦሮሚያ ክልል ጅማ ከተማ ‘በብዝኀነት የደመቀች፣ በምክክር የጸናች ሥልጡን ኢትዮጵያ’ በሚል መሪ ሃሳብ በድምቀት እየተከበረ ነው። የኦሮሚያ ክልል ",
+    "source": "Fana Media",
+    "publishedAt": "Tue, 08 Dec 2026 07:44:27 +0000"
+  },
+  {
+    "title": "በብዝኀነት የደመቀችው ኢትዮጵያ",
+    "summary": "አዲስ አበባ፣ ሕዳር 29፣ 2019 (ኤፍ ኤም ሲ) ኢትዮጵያ የብዝኃ ቋንቋ፣ ብዝኃ ባህልና ብዝኃ ማንነት ሀገር ናት፡፡ 21ኛው የኅብረ ብሔራዊት ኢትዮጵያ ቀን “በብዝኀነት የደመቀች፣ በምክክር የጸናች ሥልጡን ኢትዮጵያ” በሚል መሪ ቃል በጅማ ከተማ በድምቀት እየተከበረ ይገኛል፡፡ ብዝኃነት ለኢትዮጵያውያን ተፈጥሯችን፣ ውበታችንና የጥንካሬያችን ምንጭ ነው፡፡ ብዝኃ ማንነት ያለበት ሕዝቦች ሀገር መሆናችን ጸጋችን ነ",
+    "source": "Fana Media",
+    "publishedAt": "Tue, 08 Dec 2026 07:30:19 +0000"
+  },
+  {
+    "title": "ኢትዮጵያ በአዲስ ምዕራፍ",
+    "summary": "አዲስ አበባ፣ ሕዳር 29፣ 2019 (ኤፍ ኤም ሲ) ዛሬ ለኅብረ ብሔራዊት ኢትዮጵያ አዲስ ቀን ነው። ሕዳር 29 የኢትዮጵያ ታሪክ አንድ ገጽ የተገለበጠበት ቀን ነው። ሕዳር 29 ቀን 1987 ዓ.ም የኢፌዲሪ ሕገ መንግሥት ፀድቆ ወደ ሥራ ገባ። ዛሬ በዚሁ ቀን የሌላ አዲስ ምዕራፍ ገጽ ይገለጣል። የሕዝብ ተወካዮች እና የፌዴሬሽን ምክር ቤቶች ሕዳር 24 ቀን 2019 ዓ.ም […] The post ኢትዮጵያ በአዲስ ምዕራ",
+    "source": "Fana Media",
+    "publishedAt": "Tue, 08 Dec 2026 06:42:33 +0000"
+  },
+  {
+    "title": "Water Security in an Interconnected World: Why Global Cooperation Matters More Than Ever",
+    "summary": "Addis Ababa, December 8, 2026 (FMC) – Water security has become one of the defining challenges of sustainable development, with consequences extending far beyond access to drinking water. From food production and energy generation to public health, economic st",
+    "source": "FBC English",
+    "publishedAt": "Tue, 08 Dec 2026 06:35:25 +0000"
+  },
+  {
+    "title": "21st Edition of Multinational Ethiopia Day Celebrations Commence in Jimma",
+    "summary": "Addis Ababa, December 8, 2026 (FMC) – The 21st Multinational Ethiopia Day celebrations have commenced in the historic city of Jimma, bringing together senior government officials and numerous invited guests for the national observance. This year’s celebration ",
+    "source": "FBC English",
+    "publishedAt": "Tue, 08 Dec 2026 05:48:07 +0000"
+  },
+  {
+    "title": "Ethiopia’s Multinational Compact: Historical Continuity, Constitutional Renewal and the Imperative of National Cohesion",
+    "summary": "Addis Ababa, December 8, 2026 (FMC) – Ethiopia’s multinational character is rooted in centuries of shared history, collective experience and enduring solidarity among its peoples. Preserving that legacy while strengthening the foundations of a cohesive and pro",
+    "source": "FBC English",
+    "publishedAt": "Tue, 08 Dec 2026 05:29:39 +0000"
+  },
+  {
     "title": "የከንቲባ አዳነች አቤቤ መልዕክት",
     "summary": "የትውልድ ቃል ኪዳን !! እኛ፣ የህብረ ብሔራዊት የኢትዮጵያ ዜጎች ፣ ከቀደሙት ትውልዶች የተረከብነውና ለሚቀጥሉት ትውልዶች በአደራ የምናስተላልፈው ታላቅ ሀብት መሆኗን በመገንዘብ፣ የኢትዮጵያ ቀጣይ ሀገራዊ ጉዞ ባለአደራዎች በመሆን የድርሻችንን ኃላፊነት እንቀበላለን፤ ይህንኑ ለመፈጸምም ቃል እንገባለን። ሀገራችንን እንጠብቃለን። ሉዓላዊነታችንን፣ ሀገራዊ አንድነታችንን፣ ሥልጣኔያዊ ውርሳችንን፣ ሕገ መንግሥታዊ ሥ",
     "source": "Fana Media",
@@ -13,65 +73,5 @@ export const latestNews: NewsItem[] = [
     "summary": "አዲስ አበባ፣ ሕዳር 28፣ 2019 (ኤፍ ኤም ሲ)ኢትዮጵያውያን ባለፉት ዓመታት ባከናወኗቸው የለውጥ ተግባራት የጋራ መዳረሻቸው የመደመር ሥልጣኔን ማረጋገጥ መሆኑን በግልጽ አውቀዋል አሉ በምክትል ጠቅላይ ሚኒስትር ማዕረግ የዴሞክራሲ ሥርዓት ግንባታ ማስተባበሪያ ማዕከል ኃላፊና የብልፅግና ፓርቲ ምክትል ፕሬዚዳንት አቶ አደም ፋራህ ። የ21ኛው የኅብረ ብሔራዊት ኢትዮጵያ ቀን አካል የሆነ ሲምፖዚየም በጅማ ከተማ በ",
     "source": "Fana Media",
     "publishedAt": "Mon, 07 Dec 2026 18:10:23 +0000"
-  },
-  {
-    "title": "ዓለም አቀፍ የችርቻሮ ንግድ ተቋሙ ካርፎር በኢትዮጵያ 30 የሚደርሱ ሱፐር ማርኬቶችን ሊከፍት ነው",
-    "summary": "አዲስ አበባ፣ ሕዳር 28፣ 2019 (ኤፍ ኤም ሲ) ዓለም አቀፍ የችርቻሮ ንግድ ተቋሙ ካርፎር ከሚድሮክ ኢንቨስትመንት ግሩፕ ጋር በመተባበር እስከ 30 የሚደርሱ የሱፐርማርኬት መደብሮችን ሊከፍት ነው፡፡ ሁለቱ ተቋማት ስምምነት ባደረጉበት ወቅት ንግግር ያደረጉት የሚድሮክ ኢንቨስትመንት ግሩፕ ዋና ሥራ አስፈጻሚ አቶ ጀማል አህመድ እንዳሉት፡- በ42 ሀገራት የተለያዩ የችርቻሮ መደብሮች ያሉት ካርፎር፣ በኢትዮጵያ ከ",
-    "source": "Fana Media",
-    "publishedAt": "Mon, 07 Dec 2026 13:28:38 +0000"
-  },
-  {
-    "title": "ኅብረ-ብሔራዊነት በደም፣ በአጥንትና በላብ የተገነባ ዘላቂ የኅብረት መድረክ ነው – አፈ ጉባኤ ሙፈሪሃት ካሚል",
-    "summary": "አዲስ አበባ፣ ሕዳር 28፣ 2019 (ኤፍ ኤም ሲ) ኅብረ-ብሔራዊነት በደም፣ በአጥንትና በላብ የተገነባ የማይበጠስ ሀብትና ዘላቂ የኅብረት መድረክ ነው አሉ የፌዴሬሽን ምክር ቤት አፈ ጉባኤ ሙፈሪሃት ካሚል። አፈ ጉባኤዋ ይህንን ያሉት የኅብረ-ብሔራዊነት ቀንን አስመልክቶ በተዘጋጀው ሲምፖዚየም ላይ ባደረጉት ንግግር ነው። ኢትዮጵያ የጋራ ርዕይ፣ ማንነት፣ ታሪክና ቋንቋ ያላቸው ብሔረሰቦች ኅብረ-ብሔራዊት ሀገር ናት",
-    "source": "Fana Media",
-    "publishedAt": "Mon, 07 Dec 2026 13:18:54 +0000"
-  },
-  {
-    "title": "የቻይና ትልቁ የአየር ላይ ወታደራዊ ትርኢት መካሄድ ጀመረ",
-    "summary": "አዲስ አበባ፣ ሕዳር 28፣ 2019 (ኤፍ ኤም ሲ) አዳዲስ መሳሪያዎች ሳይቀሩ ለህዝብ ይፋ የሚሆኑበት የቻይና ትልቁ የአየር ላይ ወታደራዊ ትርኢት መካሄድ ጀምሯል፡፡ በዛሬው ዕለት የተከፈተው ትርኢት፣ የአሜሪካ አየር ኃይል ባለሥልጣናትን ጨምሮ ለተገኙ ጎብኚዎች የሀገሪቱን የቅርብ ጊዜ ወታደራዊ እና ቴክኖሎጂያዊ እድገቶች እያስቃኘ ነው። በደቡባዊቷ ዙሃይ ከተማ በየሁለት ዓመቱ በሚካሄደው በዚህ ትርዒት መክፈቻ ላይ",
-    "source": "Fana Media",
-    "publishedAt": "Mon, 07 Dec 2026 13:10:21 +0000"
-  },
-  {
-    "title": "ቀኝ አዝማች ኮምትኬስ ካርጉ ማን ናቸው?",
-    "summary": "አዲስ አበባ፣ ሕዳር 28፣ 2019 (ኤፍ ኤም ሲ) ቀኝ አዝማች ኮምትኬስ ካርጉ በደቡብ ምዕራብ ኢትዮጵያ ቤንች ሸኮ ዞን ታሪክ ውስጥ ጉልህ ስፍራ ያላቸው የማኅበረሰብ መሪ እንዲሁም የታሪክና የልማት አርበኛ ናቸው። ቀኝ አዝማች ኮምትኬስ ካርጉ (በቤንችኛ አጠራር ኮምትኬስ ካኃ-ኃርኩ) በቤንች ሕዝብ ታሪክ ውስጥ ትልቅ ስፍራ የነበራቸው የንጉሥ ቤንችቴት የልጅ ልጅ ናቸው፡፡ የንጉሥ ቤንችቴት ልጅ የሆኑት ግራ […]",
-    "source": "Fana Media",
-    "publishedAt": "Mon, 07 Dec 2026 13:08:19 +0000"
-  },
-  {
-    "title": "Ethiopia Set to Bring Its Water Development Priorities to Global Stage at UN Water Conference",
-    "summary": "Addis Ababa, December 7, 2026 (FMC) – Ethiopia is set to bring its water-development priorities to the international stage as world leaders and stakeholders gather in Abu Dhabi for the 2026 United Nations Water Conference, which opens tomorrow amid growing glo",
-    "source": "FBC English",
-    "publishedAt": "Mon, 07 Dec 2026 12:48:22 +0000"
-  },
-  {
-    "title": "ከ4 ሚሊየን በላይ ዜጎች የሙያ ምዘና ብቃት ማረጋገጫ አግኝተዋል – የኦሮሚያ የሙያ ብቃት ማረጋገጫ አገልግሎት",
-    "summary": "አዲስ አበባ፣ ሕዳር 28፣ 2019 (ኤፍ ኤም ሲ) የኦሮሚያ የሙያ ብቃት ማረጋገጫ አገልግሎት እስካሁን ድረስ ከ4 ሚሊየን በላይ ዜጎችን በመመዘን የሙያ ብቃት ማረጋገጫ ሰርተፍኬት ሰጥቻለሁ አለ። አገልግሎቱ ከስልጠና ተቋማትና ከግል የውጭ ሃገር የሥራ ስምሪት ኤጀንሲዎች ጋር በቅንጅት መሥራት በሚቻልባቸው ጉዳዮች ላይ ዛሬ የምክክር መድረክ አካሂዷል። የአገልግሎቱ ዳይሬክተር አለሙ ደጎ በመድረኩ ላይ እንደገለጹት ",
-    "source": "Fana Media",
-    "publishedAt": "Mon, 07 Dec 2026 11:49:03 +0000"
-  },
-  {
-    "title": "PM Abiy Entrusts Southwest Ethiopia with Advancing Medemer Government’s Vision of Shared Prosperity",
-    "summary": "Addis Ababa, December 7, 2026 (FMC) – Ethiopian Prime Minister Abiy Ahmed (PhD) has entrusted the people and leadership of Southwest Ethiopia Peoples’ Regional State with advancing the Medemer Government’s vision of shared prosperity, emphasizing collective re",
-    "source": "FBC English",
-    "publishedAt": "Mon, 07 Dec 2026 11:34:06 +0000"
-  },
-  {
-    "title": "PM Abiy Ahmed Says Mizan Aman Airport Can Unlock Southwest Ethiopia’s Vast Economic Potential",
-    "summary": "Addis Ababa, December 7, 2026 (FMC) – Ethiopian Prime Minister Abiy Ahmed (PhD) has described the newly inaugurated Mizan Aman Airport as a strategic asset for unlocking the economic potential of Southwest Ethiopia, calling for stronger regional connectivity a",
-    "source": "FBC English",
-    "publishedAt": "Mon, 07 Dec 2026 11:23:16 +0000"
-  },
-  {
-    "title": "Ethiopia’s First Lady Hands Over 150-House Residential Village to Low-Income Families in Oromia",
-    "summary": "Addis Ababa, December 7, 2026 (FMC) – Ethiopia’s First Lady Zinash Tayachew has handed over a newly constructed residential village comprising 150 homes to vulnerable and low-income residents in Beshasha town, the hometown of Prime Minister Abiy Ahmed (PhD), i",
-    "source": "FBC English",
-    "publishedAt": "Mon, 07 Dec 2026 10:57:35 +0000"
-  },
-  {
-    "title": "በመደመር እሳቤ በተገለጠ አዕምሮ እና ዐይን የዜጎችን ህይወት መለወጥ ይገባል – ጠቅላይ ሚኒስትር ዐቢይ (ዶ/ር)",
-    "summary": "አዲስ አበባ፣ ሕዳር 28፣ 2019 (ኤፍ ኤም ሲ) በመደመር እሳቤ በተገለጠ አዕምሮ እና ዐይን የዜጎችን ህይወት መለወጥ ይገባል አሉ ጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር)፡፡ ጠቅላይ ሚኒስትሩ የቀኝ አዝማች ኮምትኬስ ካርጉ ሚዛን አማን አውሮፕላን ማረፊያን በዛሬው ዕለት መርቀው ሥራ አስጀምረዋል፡፡ ጠቅላይ ሚኒስትር ዐቢይ (ዶ/ር) በወቅቱ ባስተላለፉት መልዕክት፤ ደቡብ ምዕራብ ኢትዮጵያ ህዝቦች ክልል ከፍተኛ ",
-    "source": "Fana Media",
-    "publishedAt": "Mon, 07 Dec 2026 10:56:04 +0000"
   }
 ];
