@@ -3,75 +3,75 @@ export type NewsItem = { title: string; summary: string; source: string; publish
 
 export const latestNews: NewsItem[] = [
   {
+    "title": "Global Fund Secures $250 Million to Accelerate Trachoma Elimination, Support Ethiopia’s 2030 Goal",
+    "summary": "Abu Dhabi, December 9, 2026 (FMC) – Four international philanthropic foundations have pledged a combined $250 million to accelerate global efforts to eliminate trachoma, the world’s leading infectious cause of blindness, as Ethiopia steps up its campaign to er",
+    "source": "FBC English",
+    "publishedAt": "Wed, 09 Dec 2026 14:28:33 +0000"
+  },
+  {
+    "title": "Ethiopian Deputy PM: Africa’s Next Great Victory Must Be Over Poverty, Unemployment and Hopelessness",
+    "summary": "Addis Ababa, December 9, 2026 (FMC) – Ethiopian Deputy Prime Minister Temesgen Truneh has called for making job creation a central pillar of Africa’s economic transformation, emphasizing investment in human capital, entrepreneurship and productive sectors as e",
+    "source": "FBC English",
+    "publishedAt": "Wed, 09 Dec 2026 12:04:07 +0000"
+  },
+  {
+    "title": "PM Abiy Underscores Medemer as Basis for Harnessing Complementary Strengths of Ethiopia, Mozambique",
+    "summary": "Addis Ababa, December 9, 2026 (FMC) – Prime Minister Abiy Ahmed (PhD) has underscored the Medemer principle as a basis for Ethiopia and Mozambique to harness their complementary strengths and advance mutually beneficial economic cooperation. The Prime Minister",
+    "source": "FBC English",
+    "publishedAt": "Wed, 09 Dec 2026 11:45:43 +0000"
+  },
+  {
+    "title": "ጠቅላይ ሚኒስትር ዐቢይ (ዶ/ር) ከሞዛምቢክ ፕሬዚዳንት ዳንኤል ቻፖ ጋር ተወያዩ",
+    "summary": "አዲስ አበባ፣ ሕዳር 29፣ 2019 (ኤፍ ኤም ሲ) ጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር) ከሞዛምቢክ ፕሬዚዳንት ዳንኤል ቻፖ ጋር በሁለቱ ሀገራት ግንኙነት ዙሪያ ተወያይተዋል፡፡ ጠቅላይ ሚኒስትር ዐቢይ (ዶ/ር) በዛሬው ዕለት ለይፋዊ የሥራ ጉብኝት ሞዛምቢክ የገቡ ሲሆን፤ ማፑቶ ዓለም አቀፍ አውሮፕላን ማረፊያ ሲደርሱ በፕሬዚዳንት ዳንኤል ቻፖ ደማቅ አቀባበል ተደርጎላቸዋል። ጠቅላይ ሚኒስትሩ በማህበራዊ ትስስር ",
+    "source": "Fana Media",
+    "publishedAt": "Tue, 08 Dec 2026 19:34:32 +0000"
+  },
+  {
+    "title": "ጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር) ሞዛምቢክ ገቡ",
+    "summary": "አዲስ አበባ፣ ሕዳር 29፣ 2019 (ኤፍ ኤም ሲ) ጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር) ለይፋዊ የሥራ ጉብኝት ሞዛምቢክ ገብተዋል። ጠቅላይ ሚኒስትሩ ማፑቶ ዓለም አቀፍ አውሮፕላን ማረፊያ ሲደርሱ በሀገሪቱ ፕሬዚዳንት ዳንኤል ቻፖ ደማቅ አቀባበል ተደርጎላቸዋል።‎ The post ጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር) ሞዛምቢክ ገቡ appeared first on Welcome to Fana Media Corporati",
+    "source": "Fana Media",
+    "publishedAt": "Tue, 08 Dec 2026 19:32:30 +0000"
+  },
+  {
+    "title": "ጌዲዮን ጢሞቲዎስ (ዶ/ር) ከስሎቫኪያ የውጭ ጉዳይ ሚኒስትር ጋር ተወያዩ",
+    "summary": "አዲስ አበባ፣ ሕዳር 29፣ 2019 (ኤፍ ኤም ሲ) የውጭ ጉዳይ ሚኒስትር ጌዲዮን ጢሞቲዎስ (ዶ/ር) ከስሎቫኪያ የውጭ ጉዳይ ሚኒስትር ዩራይ ብላናር ጋር ተወያይተዋል። ሚኒስትሩ በውይይቱ ወቅት የስሎቫኪያ ሪፐብሊክ ኤምባሲ በአዲስ አበባ ዳግም መከፈት በሁለቱ ሀገራት መካከል እያደገ የመጣውን ዲፕሎማሲያዊ ግንኙነት የሚያመላክት መሆኑን አንስተዋል። ኢትዮጵያ በኢኮኖሚ፣ በቴክኖሎጂ እና በዲጂታል ልማት መስኮች እንዲሁ",
+    "source": "Fana Media",
+    "publishedAt": "Tue, 08 Dec 2026 15:12:19 +0000"
+  },
+  {
+    "title": "ኢትዮጵያ ዘላቂ የውሃ ደኅንነትን ለማረጋገጥ የምታደርገውን ጥረት የሚደግፍ ዓለም አቀፍ መድረክ ተካሄደ",
+    "summary": "አዲስ አበባ፣ ሕዳር 29፣ 2019 (ኤፍ ኤም ሲ) ኢትዮጵያ ዘላቂ የውሃ ደኅንነትን ለማረጋገጥ የምታደርገውን ጥረት የሚደግፍ ከፍተኛ ደረጃ ዓለም አቀፍ መድረክ ተካሂዷል። ኢትዮጵያ በአፍሪካ የውሃ ልማት ፋይናንስና የአየር ንብረት ለውጥን የሚቋቋም መሠረተ ልማት ግንባታ ዙሪያ በተካሄደው መድረክ ተሳትፋለች። የአፍሪካን የውሃ ደኅንነት ለማረጋገጥ፣ በውሃ ዘርፍ ያለውን የፋይናንስ ክፍተት ለመቀነስና የአየር ንብረት",
+    "source": "Fana Media",
+    "publishedAt": "Tue, 08 Dec 2026 14:32:56 +0000"
+  },
+  {
     "title": "PM Abiy Credits Medemer as the Defining Force Behind Ethiopia’s Historic Resilience and Future Civilizational Ambition",
     "summary": "Addis Ababa, December 8, 2026 (FMC) – Ethiopian Prime Minister Abiy Ahmed (PhD) has credited Medemer with sustaining Ethiopia’s historic resilience and connecting the values of its successive civilizations, arguing that fragmentation weakened their institution",
     "source": "FBC English",
     "publishedAt": "Tue, 08 Dec 2026 14:31:40 +0000"
   },
   {
+    "title": "ባርሴሎና ከማንቼስተር ሲቲ – ተጠባቂው ጨዋታ",
+    "summary": "አዲስ አበባ፣ ሕዳር 29፣ 2019 (ኤፍ ኤም ሲ) በአውሮፓ ሻምፒየንስ ሊግ 6ኛ ዙር መርሐ ግብር በዛሬው ዕለት ዘጠኝ ጨዋታዎች ይደረጋሉ፡፡ በዚህም ምሽት 5 ሰዓት ላይ ባርሴሎና በሜዳው ማንቼስተር ሲቲን የሚያስተናግድበት ጨዋታ ይጠበቃል፡፡ ባርሴሎና በሻምፒየንስ ሊጉ 3ኛ ተከታታይ ድሉን ለማሳካት ወደ ሜዳ የሚገባ ይሆናል፡፡ ተጋጣሚው ማንቼስተር ሲቲ በበኩሉ ወደ ድል ለመመለስ የሚያደርገው ፍልሚያ ተጠባቂ ነው፡",
+    "source": "Fana Media",
+    "publishedAt": "Tue, 08 Dec 2026 14:05:46 +0000"
+  },
+  {
+    "title": "21 ሺህ ሲኒ ቡና በጅማ",
+    "summary": "አዲስ አበባ፣ ሕዳር 29፣ 2019 (ኤፍ ኤም ሲ) 21ኛውን የኅብረ ብሔራዊት ኢትዮጵያ ቀን በዓል አስመልክቶ በጅማ ከተማ በ24 ሰዓታት ውስጥ 21 ሺህ ሲኒ ቡና የማጠጣት መርሐ ግብር እየተካሄደ ይገኛል። መርሐ ግብሩን የፌዴሬሽን ምክር ቤት አፈ ጉባኤ ሙፈሪሃት ካሚል፣ የፌዴሬሽን ምክር ቤት ምክትል አፈ ጉባኤ ደስታ ሌዳሞ እና የቱሪዝም ሚኒስትር ሰላማዊት ካሳ በይፋ አስጀምረውታል። አፈ ጉባኤ […] The pos",
+    "source": "Fana Media",
+    "publishedAt": "Tue, 08 Dec 2026 13:38:28 +0000"
+  },
+  {
+    "title": "የውሃ ሀብቶችን ለዜሮ ድምር የፖለቲካ ፍጆታ ከማዋል ይልቅ በትብብር መጠቀም ይገባል – ፕሬዚዳንት ታዬ አጽቀሥላሴ",
+    "summary": "አዲስ አበባ፣ ሕዳር 29፣ 2019 (ኤፍ ኤም ሲ) የውሃ ሀብቶችን ለዜሮ ድምር የፖለቲካ ፍጆታ ከማዋል ይልቅ በትብብር ላይ በተመሰረተ የጋራ የውሃ ሀብት አስተዳደር መሰረት በጋራ መጠቀም ይገባል አሉ ፕሬዚዳንት ታዬ አጽቀሥላሴ፡፡ የዘንድሮው የተባበሩት መንግሥታት የውሃ ኮንፈረንስ በተባበሩት ዓረብ ኤሚሬቶች አቡዳቢ እየተካሄደ ይገኛል፡፡ ፕሬዚዳንት ታዬ በዚሁ ወቅት እንዳሉት፤ ኢትዮጵያ በድርቅ ለተጎዱና ለአየር ",
+    "source": "Fana Media",
+    "publishedAt": "Tue, 08 Dec 2026 13:36:46 +0000"
+  },
+  {
     "title": "በታደሰ ቃል ኪዳን የጸናች፣ በመደመር የምትልቅ ምሉዕ ኢትዮጵያ!",
     "summary": "ኢትዮጵያ ሁሉም ሕዝቦቿ በእኩልነትና በአብሮነት ሲሆኑ የማትናወጥ ከፍ የምትል ምሉዕ ሀገር ናት። አንዳችን ስንጎድል ኢትዮጵያ ትጎድላለች! አንዳችን ያለ ሌላችን ጎደሎ ነን! አንዳችን ያለ ኅብረታችን ባዶ ነን! አንዳችን ለሌላችን ሙላት ነን!! ኢትዮጵያ ማለት እንዲህ ናት! የብዝኃነት ሚስጥር፣ የአብሮ መኖር ትርጉምና ተምሳሌት! ሕዝቦቿ ቋንቋ፣ ማንነትና አካባቢ የማይገድባቸው፣ በደምና በባህል ተዋልደው ከመኖር ባ",
     "source": "Fana Media",
     "publishedAt": "Tue, 08 Dec 2026 13:04:15 +0000"
-  },
-  {
-    "title": "Ethiopia Reaffirms Commitment to Water Development, Regional Cooperation and Global Partnerships",
-    "summary": "Addis Ababa, December 8, 2026 (FMC) – Ethiopia has reaffirmed its commitment to advancing its water-development plans through sustained national efforts and cooperation with regional and global partners. Addressing the 2026 UN Water Conference, Ethiopian Presi",
-    "source": "FBC English",
-    "publishedAt": "Tue, 08 Dec 2026 12:10:39 +0000"
-  },
-  {
-    "title": "Ethiopian President Rejects Narrow Political and Security Interests in Shared Waters, Calls for Equitable Use of Shared Rivers",
-    "summary": "Addis Ababa, December 8, 2026 (FMC) – Ethiopian President Taye Atske-Selassie has stressed that shared water resources must be managed through equitable and reasonable utilization, mutual trust and cooperation, rejecting approaches driven by narrow political a",
-    "source": "FBC English",
-    "publishedAt": "Tue, 08 Dec 2026 12:03:07 +0000"
-  },
-  {
-    "title": "ብዝኃነት የኢትዮጵያውያን ካስማ እና የጋራ ድምቀታችን ነው – ፕሬዚዳንት ታዬ",
-    "summary": "አዲስ አበባ፣ ሕዳር 29፣ 2019 (ኤፍ ኤም ሲ) ብዝኃነት የኢትዮጵያውያን ካስማ እና የጋራ ድምቀታችን ነው አሉ ፕሬዚዳንት ታዬ አጽቀ ሥላሴ፡፡ ፕሬዚዳንቱ ለ21ኛው የኅብረ ብሔራዊት ኢትዮጵያ ቀን በዓል የእንኳን አደረሳችሁ መልዕክት አስተላልፈዋል። በመልዕክታቸውም ኢትዮጵያ የብዝኃ ባህሎች፣ ቋንቋዎች፣ እምነቶችና ማንነቶች ሀገር መሆኗን አውስተዋል፡፡ ብዝኃነት የኢትዮጵያውያን ካስማ እና የጋራ ድምቀት መሆኑን ",
-    "source": "Fana Media",
-    "publishedAt": "Tue, 08 Dec 2026 11:07:52 +0000"
-  },
-  {
-    "title": "UN Secretary-General Calls Water Humanity’s Common Denominator, Sets Three Priorities for Global Action Amid $130B Financing Gap",
-    "summary": "Addis Ababa, December 8, 2026 (FMC) – The United Nations Secretary-General has described water as “humanity’s common denominator,” placing it at the centre of human rights, development, climate action and international cooperation while outlining three priorit",
-    "source": "FBC English",
-    "publishedAt": "Tue, 08 Dec 2026 10:23:26 +0000"
-  },
-  {
-    "title": "PM Abiy Casts Ethiopia’s Civilizational Renewal as a Defining Mission of the Present Generation",
-    "summary": "Addis Ababa, December 8, 2026 (FMC) – Ethiopian Prime Minister Abiy Ahmed (PhD) has framed the renewal of Ethiopia’s civilizational standing as a defining responsibility of the present generation, stressing that the country’s historical achievements must be ma",
-    "source": "FBC English",
-    "publishedAt": "Tue, 08 Dec 2026 09:58:03 +0000"
-  },
-  {
-    "title": "PM Abiy Ahmed Cites Ethiopia’s Indigenous Traditions as Foundations for National Unity and Collective Progress",
-    "summary": "Addis Ababa, December 8, 2026 (FMC) – Ethiopian Prime Minister Abiy Ahmed (PhD) has highlighted the role of indigenous traditions and the Medemer philosophy in strengthening national unity, resolving differences and advancing collective development, following ",
-    "source": "FBC English",
-    "publishedAt": "Tue, 08 Dec 2026 09:36:15 +0000"
-  },
-  {
-    "title": "ገነጣጥለው ሊከፋፍሉን የሞከሩ ኃይሎች ያልተሳካላቸው ጽኑ ሕዝቦች በመሆናችን ነው – ጠቅላይ ሚኒስትር ዐቢይ (ዶ/ር)",
-    "summary": "አዲስ አበባ፣ ሕዳር 29፣ 2019 (ኤፍ ኤም ሲ) ጨፍልቀው አንድ ሊያደርጉንም ሆነ ገነጣጥለው ሊከፋፍሉን የሞከሩ ኃይሎች ያልተሳካላቸው፣ በልዩነታችን የምንዋብና በአንድነታችን የምንጠበብ ጽኑ ሕዝቦች በመሆናችን ነው አሉ ጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር)። ጠቅላይ ሚኒስትሩ በማህበራዊ የትስስር ገጻውቸ ባስተላለፉት መልዕክት፤ “በብዝኃነት የደመቀች፣ በምክክር የጸናች ሥልጡን ኢትዮጵያ” በሚል መሪ ቃል በጅ",
-    "source": "Fana Media",
-    "publishedAt": "Tue, 08 Dec 2026 09:35:44 +0000"
-  },
-  {
-    "title": "የመደመር ስልጣኔን የመገንባት ኃላፊነት በእኛ ትከሻ ላይ ወድቋል – ጠቅላይ ሚኒስትር ዐቢይ (ዶ/ር)",
-    "summary": "አዲስ አበባ፣ ሕዳር 29፣ 2019 (ኤፍ ኤም ሲ) የአዲሲቷን ኢትዮጵያ እምቅ አቅም ወደ ድርጁ አቅም የሚለውጥ የመደመር ስልጣኔ የመገንባት ኃላፊነት በእኛ ትከሻ ላይ ወድቋል አሉ ጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር)። 21ኛው የኅብረ ብሔራዊት ኢትዮጵያ ቀን «በብዝኀነት የደመቀች፣ በምክክር የጸናች ሥልጡን ኢትዮጵያ» በሚል መሪ ቃል በጅማ ከተማ በድምቀት እየተከበረ ይገኛል። ጠቅላይ ሚኒስትር ዐቢይ (ዶ/ር)",
-    "source": "Fana Media",
-    "publishedAt": "Tue, 08 Dec 2026 09:06:35 +0000"
-  },
-  {
-    "title": "በኢትዮጵያ ብሔራዊ ጥቅምና የሥልጣኔ ግብ ላይ የተግባባ ማህበረሰብ መፍጠር ያስፈልጋል – ጠቅላይ ሚኒስትር ዐቢይ (ዶ/ር)",
-    "summary": "አዲስ አበባ፣ ሕዳር 29፣ 2019 (ኤፍ ኤም ሲ) በኢትዮጵያ ብሔራዊ ጥቅም እና የሥልጣኔ ግብ ላይ የተግባባ ማህበረሰብ መፍጠር ያስፈልጋል አሉ ጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር)፡፡ 21ኛው የኅብረ ብሔራዊት ኢትዮጵያ ቀን “በብዝኀነት የደመቀች፣ በምክክር የጸናች ሥልጡን ኢትዮጵያ” በሚል መሪ ቃል በጅማ ከተማ በድምቀት እየተከበረ ይገኛል፡፡ ጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር) በዚሁ ወቅት ባደረጉት ",
-    "source": "Fana Media",
-    "publishedAt": "Tue, 08 Dec 2026 08:55:36 +0000"
-  },
-  {
-    "title": "ጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር) በጅማ እየተከበረ ባለው 21ኛው የሕብረ ብሔራዊት ኢትዮጵያ ቀን ላይ ባደረጉት ንግግር ያነሷቸው ዋና ዋና ነጥቦች",
-    "summary": "👉 ከዋሮ እስከ አክሱም፣ ከኢፋት እስከ ባሌ፣ ከሃርላ እስከ ግቤ፣ ከሮሃ እስከ ጅማ፣ ከሃውሳ እስከ ወላይታ፣ ከነቀምቴ እስከ ከፋ፣ ከሀዲያ እስከ ጎንደር፣ ከዳውሮ እስከ አንኮበር፣ ከአሰብ እስከ ዳሞት፣ ከጀጎል እስከ ዳማት የነበሩ ስልጣኔዎች ሁሉ መደመር እሴታቸውና ሰዋሰዋቸው ነበር። 👉 ታዲያ ለምን አልዘለቁም? የሚለውን ጥያቄ ማንሳት ተገቢ ይሆናል። ሁሉም አንድ ፈተና ገጥሟቸዋል። ያም መበታተን ነው – [",
-    "source": "Fana Media",
-    "publishedAt": "Tue, 08 Dec 2026 08:40:48 +0000"
   }
 ];
