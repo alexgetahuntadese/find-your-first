@@ -3,75 +3,75 @@ export type NewsItem = { title: string; summary: string; source: string; publish
 
 export const latestNews: NewsItem[] = [
   {
-    "title": "Improved Wheat Seed Production and Distribution Broadens Farmers’ Choices in Oromia Region",
-    "summary": "Addis Ababa, December 10, 2026 (FMC) – Improved wheat seed production and distribution initiatives are expanding farmers’ access to quality seeds and enabling them to make informed choices among different wheat varieties in Ethiopia’s Oromia Region, one of the",
+    "title": "Ethiopia Reaffirms Zero-Tolerance Stance on Corruption, Cites Institutional Reforms and Digitalization",
+    "summary": "Addis Ababa, December 11, 2026 (FMC) – Ethiopia’s government has reiterated its commitment to combating corruption through institutional reforms, digitalization and stronger accountability, identifying the practice as a major obstacle to national prosperity an",
     "source": "FBC English",
-    "publishedAt": "Thu, 10 Dec 2026 05:29:15 +0000"
+    "publishedAt": "Fri, 11 Dec 2026 10:54:42 +0000"
   },
   {
-    "title": "Global Fund Secures $250 Million to Accelerate Trachoma Elimination, Support Ethiopia’s 2030 Goal",
-    "summary": "Abu Dhabi, December 9, 2026 (FMC) – Four international philanthropic foundations have pledged a combined $250 million to accelerate global efforts to eliminate trachoma, the world’s leading infectious cause of blindness, as Ethiopia steps up its campaign to er",
+    "title": "Ethiopia Reaffirms Commitment to Equitable Water Use and Nile Basin Cooperation at UN Conference",
+    "summary": "Addis Ababa, December 11, 2026 (FMC) – Ethiopia has reaffirmed its commitment to the equitable and cooperative utilization of shared water resources, emphasizing dialogue, mutual benefit, and regional partnership as essential to sustainable water development a",
     "source": "FBC English",
-    "publishedAt": "Wed, 09 Dec 2026 14:28:33 +0000"
+    "publishedAt": "Fri, 11 Dec 2026 10:46:00 +0000"
   },
   {
-    "title": "ኢትዮጵያ ያላትን ፀጋዎች በመጠቀም የዜጎችን ተጠቃሚነት ማሳደግ ይገባል",
-    "summary": "አዲስ አበባ፣ ሕዳር 30፣ 2019 (ኤፍ ኤም ሲ) ኢትዮጵያ ያላትን ፀጋዎች በመጠቀም ለኢንቨስተሮች ምቹ አካባቢን በመፍጠር የዜጎችን ተጠቃሚነት ማሳደግ ይገባል አሉ በህዝብ ተወካዮች ምክር ቤት የኢንዱስትሪና ማዕድን ጉዳዮች ቋሚ ኮሚቴ ሰብሳቢ አቶ ደሳለኝ ወዳጄ። ቋሚ ኮሚቴው የኢትዮጵያ ኢንቨስትመንት ኮሚሽን የ1ኛ ሩብ ዓመት ዕቅድ አፈፃፀም ሪፖርትን ገምግሟል። አቶ ደሳለኝ ወዳጄ በዚህ ወ ቅት እንዳሉት፤ የኢን",
+    "title": "ዘመናዊ የቁም እንስሳት ግብይት ማዕከላት የውጭ ምንዛሪ ገቢ ለማሳደግ ወሳኝ ሚና ይጫወታሉ – ወ/ሮ ያስሚን ወሀብረቢ",
+    "summary": "አዲስ አበባ፣ ታህሳስ 1፣ 2019 (ኤፍ ኤም ሲ) በኢትዮጵያ እየተገነቡ ያሉ ዘመናዊ የቁም እንስሳት ግብይት ማዕከላት የግብይት ሥርዓቱን ከማዘመን ባለፈ ከእንስሳት ሀብት ዘርፍ የሚገኘውን የውጭ ምንዛሪ ገቢ ለማሳደግ ወሳኝ ሚና ይጫወታሉ አሉ የንግድና ቀጣናዊ ትስስር ሚኒስትር ያስሚን ወሀብረቢ። ሚኒስትሯ ይህንን ያሉት በደቡብ ኢትዮጵያ ክልል ደቡብ ኦሞ ዞን ናፀማይ ወረዳ የተገነባውን የቀይ አፈር 2ኛ ደረጃ የ",
     "source": "Fana Media",
-    "publishedAt": "Wed, 09 Dec 2026 14:18:16 +0000"
+    "publishedAt": "Thu, 10 Dec 2026 18:16:41 +0000"
   },
   {
-    "title": "ጌዲዮን ጢሞቲዎስ (ዶ/ር) በአዲስ አበባ ለሚገኙ ዲፕሎማቶች በወቅታዊ ጉዳዮች ዙሪያ ማብራሪያ ሰጡ",
-    "summary": "አዲስ አበባ፣ ሕዳር 30፣ 2019 (ኤፍ ኤም ሲ) የውጭ ጉዳይ ሚኒስትር ጌዲዮን ጢሞቲዎስ (ዶ/ር) መቀመጫቸውን በአዲስ አበባ ላደረጉ የዲፕሎማቲክ ማኀበረሰብ አባላት በተለያዩ ወቅታዊ ጉዳዮች ዙሪያ ሰፊ ማብራሪያ ሰጥተዋል። ጌዲዮን ጢሞቲዎስ (ዶ/ር) በመድረኩ ላይ በሀገራዊ፣ ቀጣናዊና ዓለም አቀፋዊ ወቅታዊ ሁኔታዎች ላይ ያተኮረ ገለጻ አድርገዋል። በተጨማሪም ኢትዮጵያ በቀጣይ ስለምታስተናግደው 32ኛው የተባበሩት",
+    "title": "ኑ ተፈጥሮ ወዳደላችለት ለም ምድር እንጓዝ",
+    "summary": "አዲስ አበባ፣ ታሕሣሥ 1፣ 2019 (ኤፍ ኤም ሲ) ከመሬት ሥር በእምቅ የማዕድን ሀብት የበለጸገ፣ ለም አፈርን የታደለ፣ ደግሞም በልምላሜው ለኑሮ ምቹ የሆነ፤ የቡና፣ የሻይ እንዲሁም የፍራፍሬ ባለጸጋ ነው — ደቡብ ምዕራብ ኢትዮጵያ ሕዝቦች ክልል፡፡ ሕዝቡም በዘመናት ባዳበረው ጥብቅ ማኅበራዊ ትስስር ተዋድዶ መኖርንና በጋራ መልማትን የሚያውቅ፣ ታታሪና እንግዳ ተቀባይ የኅብረ ብሔራዊት ኢትዮጵያ ሕያው ተምሳሌት ነ",
     "source": "Fana Media",
-    "publishedAt": "Wed, 09 Dec 2026 14:06:40 +0000"
+    "publishedAt": "Thu, 10 Dec 2026 16:51:52 +0000"
   },
   {
-    "title": "ጠብመንጃውን ጥሎ ልማትን የመረጠው የትግራይ ወጣት",
-    "summary": "አዲስ አበባ፣ ሕዳር 30፣ 2019 (ኤፍ ኤም ሲ) የትግራይ ወጣቶች ጦርነት ያደቀቀውን መንፈስ በልማት ለመጠገን ዛሬ አዲስ ታሪክ እየጻፉ ነው። በትግራይ በመቐለ ከተማ በሚገኙ የተሃድሶ ማዕከላት የሚታየው እንቅስቃሴም ይህንኑ እውነት የሚመሰክር ሆኗል። ለአብነትም በዛሬው ዕለት የተለያዩ ዓለም አቀፍ ተቋማት ተወካዮች በቦታው ተገኝተው የተሃድሶ እና የሰው ሰራሽ አካል ማምረቻና ጥገና ማዕከላትን ሲጎበኙ በሌላ በኩ",
+    "title": "ጠቅላይ ሚኒስትር ዐቢይ (ዶ/ር) የአፈጻጸም ሂደቱን የተመለከቱት የአዲስ አበባ የትራንስፖርት ማዕከል በውስጡ ምን ምን አካትቷል",
+    "summary": "👉 ማዕከሉ በ6 ሺህ 672 ካሬ ሜትር ቦታ ላይ ያረፈ ነው። 👉ግዙፍ የሕንፃ ግንባታና ፓርኪንግ፦ የተለያዩ አገልግሎቶችን የያዘ ባለ 20 ወለል (G+20) እና የ3 ወለል (G-3) የመሬት ውስጥ የፓርኪንግ ወለሎች፣ በድምሩ 25 ወለሎችን ያካተተ ሕንፃ ነው። 👉 ስማርት የትራንስፖርት ማኔጅመንት ማዕከል (TMC)፦ ከዋናው ሕንፃ ጎን በመሬት ውስጥ መተላለፊያ (ታናል) የተገናኘ ባለ 4 ወለል (G-4) ስማርት ",
     "source": "Fana Media",
-    "publishedAt": "Wed, 09 Dec 2026 13:10:58 +0000"
+    "publishedAt": "Thu, 10 Dec 2026 16:02:35 +0000"
   },
   {
-    "title": "የኢትዮጵያ የባህር በር ባለቤትነት ጉዳይ የዓለም አቀፉን ማኅበረሰብ ትኩረትና ድጋፍ ማግኘት ችሏል – ጌዲዮን ጢሞቴዎስ (ዶ/ር)",
-    "summary": "አዲስ አበባ፣ ሕዳር 30፣ 2019 (ኤፍ ኤም ሲ) ኢትዮጵያ የባሕር በር ባለቤት ለመሆን የምታደርገው ዲፕሎማሲያዊ ጥረት የዓለም አቀፉን ማኅበረሰብ ትኩረትና ድጋፍ እያገኘ መጥቷል አሉ የውጭ ጉዳይ ሚኒስትር ጌዲዮን ጢሞቴዎስ (ዶ/ር)። ጌዲዮን ጢሞቴዎስ (ዶ/ር) የውጭ ጉዳይ ሚኒስቴር የ2019 በጀት ዓመት የመጀመሪያ ሩብ ዓመት አፈጻጸምን ለሕዝብ ተወካዮች ምክር ቤት የውጭ ግንኙነትና የሰላም ጉዳዮች ቋሚ ኮሚቴ ",
+    "title": "በትግራይ የተፈናቃዮች ጉዳይ ትኩረት ተሰጥቶት እየተሰራ ነው – የባለአደራ አስተዳደሩ አመራሮች",
+    "summary": "አዲስ አበባ፣ ታህሣሥ 1፣ 2019 (ኤፍ ኤም ሲ)በትግራይ የተፈናቃዮች ጉዳይ ትኩረት ተሰጥቶት እየተሰራ ነው አሉ የትግራይ ክልል ባለአደራ አስተዳደር አመራሮች። በትግራይ ክልል ሽረ እንዳሥላሴ ከተለያዩ የህብረተሰብ ክፍሎች ጋር በተደረገው ህዝባዊ የውይይት መድረክ ላይ ነዋሪዎች ትኩረት ቢሰጣቸው ያሏቸውን ጥያቄዎች አንስተዋል። ጥያቄዎቹን አስመልክተው ማብራሪያ የሰጡት አወያዮች የተፈናቃዮች መመለስ በተረጋገጠ ፀ",
     "source": "Fana Media",
-    "publishedAt": "Wed, 09 Dec 2026 12:39:19 +0000"
+    "publishedAt": "Thu, 10 Dec 2026 15:46:27 +0000"
   },
   {
-    "title": "የሰላማዊ ኒውክሌር ኃይል ልማት ለኢትዮጵያ የኢነርጂ ዋስትና እና ሁለንተናዊ ዕድገት",
-    "summary": "አዲስ አበባ፣ ሕዳር 30፣ 2019 (ኤፍ ኤም ሲ) በአንድ የኃይል ምንጭ ላይ ብቻ ያለ ከፍተኛ ጥገኝነት የኃይል እጥረት ስጋትን የሚፈጥር በመሆኑ፣ ኢትዮጵያ የኃይል አማራጮቿን የማስፋፋት ስትራቴጂ ነድፋ ወደ ተግባር ገብታለች። ከእነዚህ አዳዲስ አማራጮች መካከል የሰላማዊ ኒውክሌር ኃይል ልማት ዋነኛው እና ስትራቴጂካዊው ተነሳሽነት ነው። እንደ ፀሐይ እና ነፋስ ያሉ ታዳሽ የኃይል ምንጮች ለአካባቢ ተስማሚ ቢሆኑም",
+    "title": "የአዲስ አበባ የትራንስፖርት ማዕከል አዳዲስ ቴክኖሎጂዎችን ለመጠቀም ትልቅ ዕድል ፈጥሯል – ጠቅላይ ሚኒስትር ዐቢይ (ዶ/ር)",
+    "summary": "አዲስ አበባ፣ ታህሣሥ 1፣ 2019 (ኤፍ ኤም ሲ) የአዲስ አበባ የትራንስፖርት ማዕከል በሰው ሰራሽ አስተውሎት የተደገፈ አዳዲስ ቴክኖሎጂዎችን ለመጠቀም ትልቅ ዕድል ፈጥሯል አሉ ጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር)። ጠቅላይ ሚኒስትሩ በማሕበራዊ ትስስር ገጻቸው ባሰፈሩት መልዕክት ፥ ግንባታው በመጠናቀቅ ላይ የሚገኘውን የአዲስ አበባ የትራንስፖርት ማዕከል የአፈጻጸም ሂደት ዛሬ ተመልክቻለሁ ብለዋል። ‎ጠቅላይ",
     "source": "Fana Media",
-    "publishedAt": "Wed, 09 Dec 2026 12:04:34 +0000"
+    "publishedAt": "Thu, 10 Dec 2026 15:12:37 +0000"
   },
   {
-    "title": "Ethiopian Deputy PM: Africa’s Next Great Victory Must Be Over Poverty, Unemployment and Hopelessness",
-    "summary": "Addis Ababa, December 9, 2026 (FMC) – Ethiopian Deputy Prime Minister Temesgen Truneh has called for making job creation a central pillar of Africa’s economic transformation, emphasizing investment in human capital, entrepreneurship and productive sectors as e",
-    "source": "FBC English",
-    "publishedAt": "Wed, 09 Dec 2026 12:04:07 +0000"
-  },
-  {
-    "title": "PM Abiy Underscores Medemer as Basis for Harnessing Complementary Strengths of Ethiopia, Mozambique",
-    "summary": "Addis Ababa, December 9, 2026 (FMC) – Prime Minister Abiy Ahmed (PhD) has underscored the Medemer principle as a basis for Ethiopia and Mozambique to harness their complementary strengths and advance mutually beneficial economic cooperation. The Prime Minister",
-    "source": "FBC English",
-    "publishedAt": "Wed, 09 Dec 2026 11:45:43 +0000"
-  },
-  {
-    "title": "የአፍሪካ የወደፊት ብልጽግና በወጣቶቿ አቅም ላይ የተመሠረተ ነው – ምክትል ጠቅላይ ሚኒስትር ተመስገን ጥሩነህ",
-    "summary": "አዲስ አበባ፣ ሕዳር 30፣ 2019 (ኤፍ ኤም ሲ) የአፍሪካ የወደፊት ብልጽግና በወጣቶቿ አቅም ላይ የተመሠረተ ነው አሉ ምክትል ጠቅላይ ሚኒስትር ተመስገን ጥሩነህ። ‎ምክትል ጠቅላይ ሚኒስትሩ በማህበራዊ ትስስር ገጻቸው ባስተላለፉት መልዕክት፤ 4ኛውን የአፍሪካ የሥራ ዕድል ፈጠራ ፎረም ዛሬ በአዲስ አበባ አስጀምረናል ብለዋል። ‎በየዓመቱ በርካታ ወጣቶች ወደ አፍሪካ የሥራ ገበያ እየተቀላቀሉ ቢሆንም፣ አህጉሩ ካለ",
+    "title": "5 ሚሊየን አርሶና አርብቶ አደሮችን ተጠቃሚ የሚያደርግ የሌማት ትሩፋት ፕላስ ፍኖተ ካርታ ይፋ ሆነ",
+    "summary": "አዲስ አበባ፣ ታህሣሥ 1፣ 2019 (ኤፍ ኤም ሲ) 5 ሚሊየን አርሶና አርብቶ አደሮችን ተጠቃሚ የሚያደርግ የሌማት ትሩፋት ፕላስ ፍኖተ ካርታ ይፋ ሆኗል። ፍኖተ ካርታው ኢትዮጵያ የረሃብና ድህነት ተግዳሮትን ለመቅረፍ ከተቋቋመው ዓለም አቀፍ ጥምረት ጋር በመተባበር ያዘጋጀችው እና የ16 አባል ሃገራትና ተቋማትን ድጋፍ ያሰባሰበ ነው። ፕሮግራሙ የእንስሳት ምርታማነትን፣ የምግብና ስርዓተ-ምግብ ዋስትናን፣ የገቢና የ",
     "source": "Fana Media",
-    "publishedAt": "Wed, 09 Dec 2026 09:43:28 +0000"
+    "publishedAt": "Thu, 10 Dec 2026 14:57:46 +0000"
   },
   {
-    "title": "የቀድሞ ታጣቂዎች የመለሱት የጦር መሳሪያ መወገድ መንግሥት ለሰላምና ልማት ያለውን ቁርጠኝነት ያሳያል – ብ/ጄኔራል ደርቤ መኩሪያ",
-    "summary": "አዲስ አበባ፣ ሕዳር 30፣ 2019 (ኤፍ ኤም ሲ) የቀድሞ ታጣቂዎች የመለሱት የጦር መሳሪያ መወገድ መንግሥት ለሰላምና ልማት ያለውን ቁርጠኝነት ያሳያል አሉ የብሔራዊ ተሐድሶ ኮሚሽን ምክትል ዋና ኮሚሽነር ብ/ጄነራል ደርቤ መኩሪያ። የዓለም አቀፍ ተቋማት ተወካዮች፣ የኤምባሲዎች ኃላፊዎች፣ የተራድኦ ድርጅት ተወካዮች እና የባለአደራ አስተዳደሩ አመራሮች በተገኙበት ወደ ተሃድሶ ማዕከላት የገቡ የቀድሞ ታጣቂዎች የመ",
+    "title": "የአስፓልት ሬንጅ ግዢ ክፍያ ያልፈጸሙት እነ ግርማ ገላው ከ156 ሚሊየን ብር በላይ እንዲከፍሉ ተወሰነ",
+    "summary": "አዲስ አበባ፣ ታህሣሥ 1፣ 2019 (ኤፍ ኤም ሲ) በዱባይ ከሚገኘው ዳኒዳን ትሬዲንግ የአስፓልት ሬንጅ ግዢ በመፈጸም ክፍያ ያልፈጸሙት አቶ ግርማ ገላውን (ባማኦኮን ሪልስቴት) ጨምሮ ሶስት ተከሳሾች ከ156 ሚሊየን ብር በላይ እንዲከፍሉ ፍርድ ቤቱ ወሰነ። የፌዴራሉ ከፍተኛ ፍርድ ቤት 2ኛ የንግድና ኢንቨስትመንት ችሎት መዝገብ እንደሚያስረዳው፤ ከ10 ዓመታት በፊት ከሳሽ በዱባይ የሚገኘው ዳኒዳን ትሬዲንግ ከ2 ነ",
     "source": "Fana Media",
-    "publishedAt": "Wed, 09 Dec 2026 09:10:26 +0000"
+    "publishedAt": "Thu, 10 Dec 2026 13:30:03 +0000"
   },
   {
-    "title": "ጠቅላይ ሚኒስትር ዐቢይ (ዶ/ር) በሞዛምቢክ የጀግኖች መታሰቢያ ሐውልት የአበባ ጉንጉን አኖሩ",
-    "summary": "አዲስ አበባ፣ ሕዳር 30፣ 2019 (ኤፍ ኤም ሲ) ጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር) በሞዛምቢክ የጀግኖች መታሰቢያ ሐውልት የአበባ ጉንጉን አኑረዋል። የጠቅላይ ሚኒስትር ጽህፈት ቤት መረጃ እንዳመለከተው፤ ጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር) ለሞዛምቢክ ነፃነት እና ሉዓላዊነት በተደረገው ትግል መስዋዕትነት ለከፈሉ ዜጎች በሞዛምቢክ የጀግኖች መታሰቢያ ሐውልት ተገኝተው የአበባ ጉንጉን ዛሬ ጠዋት አኑረዋ",
+    "title": "የምክክሩ ፍሬ በተግባር እንዲገለጥ ብልሹ አሠራርን ማስወገድ የሁሉም ኃላፊነት ነው – የዲላ ከተማ ነዋሪዎች",
+    "summary": "አዲስ አበባ፣ ታህሣሥ 1፣ 2019 (ኤፍ ኤም ሲ) በሕዝባዊ ተሳትፎ የተካሄደው ሀገራዊ ምክክር ወደ ትግበራ ምዕራፍ በተሸጋገረበት ወቅት፣ የምክክሩ ውጤት በተግባር እንዲገለጥ ሙስናን መከላከልና መልካም አስተዳደርን ማስፈን ይገባል አሉ የዲላ ከተማ ነዋሪዎች። ነዋሪዎቹ ከፋና ሚዲያ ኮርፖሬሽን ጋር ባደረጉት ቆይታ እንዳሉት፤ በሀገራዊ ምክክሩ የተነሱ የዜጎች ሀሳቦችና ምክረ ሀሳቦች በሕገ መንግሥት ማሻሻያው ውስጥ ",
     "source": "Fana Media",
-    "publishedAt": "Wed, 09 Dec 2026 08:36:55 +0000"
+    "publishedAt": "Thu, 10 Dec 2026 13:10:41 +0000"
+  },
+  {
+    "title": "ከጂኦግራፊ እስር ቤት ወደ ቀጣናዊ የንግድ ድልድይ",
+    "summary": "አዲስ አበባ፣ ታህሣሥ 1፣ 2019 (ኤፍ ኤም ሲ) በዘመናዊው የዓለም ኢኮኖሚ ውስጥ የአንድ ሀገር ዕድገትና ብልጽግና የሚለካው ባለው የተፈጥሮ ሀብት ወይም በሕዝብ ብዛት ብቻ አይደለም። ይልቁንም ያንን ሀብትና ምርት ምን ያህል በፍጥነት፣ በቅልጥፍና እና በአነስተኛ ወጪ ወደ ዓለም ገበያ ማድረስ ይችላል በሚለው ቁልፍ መለኪያ ጭምር ነው። የሎጂስቲክስ ዘርፍ የዘመናዊ ኢኮኖሚ የደም ሥር ነው። ልክ በሰው […] Th",
+    "source": "Fana Media",
+    "publishedAt": "Thu, 10 Dec 2026 12:06:24 +0000"
+  },
+  {
+    "title": "በመረጃ ላይ የተመሠረተ የግብርና ሽግግርን ለማፋጠን የሚያስችል ወሳኝ ምዕራፍ ላይ ደርሰናል – አቶ አዲሱ አረጋ",
+    "summary": "አዲስ አበባ፣ ታህሣሥ 1፣ 2019 (ኤፍ ኤም ሲ) በመረጃ ላይ የተመሠረተ የግብርና ሽግግርን ለማፋጠን የሚያስችል ወሳኝ ምዕራፍ ላይ ደርሰናል አሉ የግብርና ሚኒስትር አዲሱ አረጋ። ሚኒስትሩ ይህንን የገለጹት የሁለተኛው ሀገር አቀፍ የግብርና ቆጠራ ውጤት ይፋ በተደረገበት መርሐ ግብር ላይ ነው። አቶ አዲሱ በመድረኩ ባደረጉት ንግግር ፥ የመደመር መንግሥት የግብርናውን ዘርፍ በማዘመን ምርትና ምርታማነትን የማሳደግ",
+    "source": "Fana Media",
+    "publishedAt": "Thu, 10 Dec 2026 11:47:05 +0000"
   }
 ];
