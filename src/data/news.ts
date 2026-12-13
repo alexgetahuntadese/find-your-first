@@ -3,6 +3,42 @@ export type NewsItem = { title: string; summary: string; source: string; publish
 
 export const latestNews: NewsItem[] = [
   {
+    "title": "Public Dialogues in Ethiopia’s Tigray Region Put Peace, Recovery and Governance to the Test",
+    "summary": "Addis Ababa, December 12, 2026 (FMC) – A series of public dialogues held over the past few days in Ethiopia’s northern Tigray Region brought residents and caretaker administration officials together to examine pressing challenges facing the region, placing pea",
+    "source": "FBC English",
+    "publishedAt": "Sun, 13 Dec 2026 01:05:16 +0000"
+  },
+  {
+    "title": "Ethiopian Aviation University Graduates 1,718 Professionals from 19 Countries, Strengthening Global Aviation Workforce",
+    "summary": "Addis Ababa, December 12, 2026 (FMC) – Ethiopian Aviation University has graduated 1,718 aviation professionals representing 19 countries, including Ethiopia, marking another contribution by the institution to developing skilled human resources for the global ",
+    "source": "FBC English",
+    "publishedAt": "Sat, 12 Dec 2026 15:04:38 +0000"
+  },
+  {
+    "title": "Beyond Infrastructure: How Smart Transport Can Shape Addis Ababa’s Future as a Smart City",
+    "summary": "Addis Ababa, December 12, 2026 (FMC) – As Addis Ababa expands its urban landscape and economic activities, the challenge of managing the growing movement of people, vehicles and goods is becoming increasingly central to its development ambitions. Addressing th",
+    "source": "FBC English",
+    "publishedAt": "Sat, 12 Dec 2026 14:36:25 +0000"
+  },
+  {
+    "title": "What Do China’s USD 39 Million Debt Waiver and COP32 Support Agreements Mean for Ethiopia?",
+    "summary": "Addis Ababa, December 12, 2026 (FMC) – Ethiopia and China have signed two agreements covering the waiver of approximately USD 39 million in Ethiopian debt and Chinese in-kind support for the country’s preparations to host the 32nd UN Climate Change Conference ",
+    "source": "FBC English",
+    "publishedAt": "Sat, 12 Dec 2026 13:31:12 +0000"
+  },
+  {
+    "title": "Ethiopia’s Arba Minch University, China’s Yellow River Conservancy Technical University Complete Joint Water Engineering Training",
+    "summary": "Addis Ababa, December 12, 2026 (FMC) – Yellow River Conservancy Technical University of China dispatched key teachers Zhang Yakun and Niu Chaojie, specializing in Water Conservancy Engineering, to Arba Minch University in Ethiopia to deliver the 2026 joint tal",
+    "source": "FBC English",
+    "publishedAt": "Sat, 12 Dec 2026 12:46:44 +0000"
+  },
+  {
+    "title": "Addis Ababa Steps Up Hospitality Infrastructure Preparations Ahead of COP32",
+    "summary": "Addis Ababa, December 12, 2026 (FMC) – As Ethiopia prepares to welcome the international community for the 32nd United Nations Climate Change Conference (COP32), Addis Ababa is intensifying efforts to expand and improve the facilities needed to accommodate del",
+    "source": "FBC English",
+    "publishedAt": "Sat, 12 Dec 2026 11:36:01 +0000"
+  },
+  {
     "title": "Ethiopia Harvests Crops from 9.5 Million Hectares, Projects 72 Million Tonnes from Meher Season",
     "summary": "Addis Ababa, December 11, 2026 (FMC) – Ethiopia has harvested mature crops from 9.5 million hectares of farmland under the current Meher agricultural season, with the Ministry of Agriculture projecting a total output of 720 million quintals (72 million metric ",
     "source": "FBC English",
@@ -37,41 +73,5 @@ export const latestNews: NewsItem[] = [
     "summary": "ለ30 ዓመታት የቴክኒክና ሙያ ትምህርትና ሥልጠና ሲሰጥ የቆየው ደብረ ብርሃን ፖሊቴክኒክ ኮሌጅ በክህሎት ልማት ዘርፍ በሀገር አቀፍ ደረጃ አንደኛ በመውጣት ዕውቅናና ሽልማት አግኝቷል። ኮሌጁ ከሕዳር 30 እስከ ታኅሣሥ 2 ቀን 2019 ዓ.ም በዓድዋ ድል መታሰቢያ ሲካሄድ በቆየው 4ኛው አህጉር አቀፍ የሥራ ዕድል ፈጠራ ፎረም ላይ ነው ዕውቅናውን ያገኘው። የኮሌጁ ዲን አቶ ባሻዬ በየነ እንደገለጹት፤ ኮሌጁ […] T",
     "source": "Fana Media",
     "publishedAt": "Fri, 11 Dec 2026 18:22:44 +0000"
-  },
-  {
-    "title": "ከመኸር እርሻ እስካሁን 9 ነጥብ 5 ሚሊየን ሔክታር መሬት ላይ የደረሰ ሰብል ተሰብስቧል – ግብርና ሚኒስቴር",
-    "summary": "አዲስ አበባ፣ ታኅሣሥ 2፣ 2019 (ኤፍ ኤም ሲ) በሀገር አቀፍ ደረጃ እስካሁን ከመኸር እርሻ እስካሁን 9 ነጥብ 5 ሚሊየን ሔክታር መሬት ላይ የደረሰ ሰብል ተሰብስቧል አሉ የግብርና ሚኒስቴር የሰብል ልማት መሪ ሥራ አስፈፃሚ ተሾመ ገለቱ። ከፋና ሚዲያ ኮርፖሬሽን ጋር ቆይታ ያደረጉት አቶ ተሾመ ገለቱ እንደተናገሩት፤ የምርት ብክነትን ለመቀነስ የደረሱ ሰብሎችን በኮምባይነር እየተሰበሰበ ይገኛል ብለዋል። ከ201",
-    "source": "Fana Media",
-    "publishedAt": "Fri, 11 Dec 2026 17:48:09 +0000"
-  },
-  {
-    "title": "ኮፕ 32 ለአዲስ አበባ",
-    "summary": "አዲስ አበባ፣ ታኅሣሥ 2፣ 2019 (ኤፍ ኤም ሲ) ዓለም አቀፍ ጉባኤዎችን ማስተናገድ የአንድን ከተማ የመሠረተ ልማት አቅም፣ የአገልግሎት ጥራት፣ የአደረጃጀት ብቃትና የዓለም አቀፍ ተደራሽነት የሚፈትን ትልቅ ኃላፊነት ነው። በተለይም እንደ ኮፕ 32 ያለ የተባበሩት መንግሥታት የአየር ንብረት ለውጥ ጉባኤን ማስተናገድ ከጉባኤው ቦታ ዝግጅት ባለፈ አጠቃላይ የአገልግሎትና የመሠረተ ልማት ደረጃ ማሳደግን ይጠይቃል። ",
-    "source": "Fana Media",
-    "publishedAt": "Fri, 11 Dec 2026 16:48:01 +0000"
-  },
-  {
-    "title": "ኢትዮጵያ እና ቻይና የዕዳ ስረዛ እና የኮፕ 32 ድጋፍ ስምምነቶችን ተፈራረሙ",
-    "summary": "አዲስ አበባ፣ ታህሣሥ 2፣ 2019 (ኤፍ ኤም ሲ) ኢትዮጵያ እና ቻይና የ39 ሚሊየን የአሜሪካ ዶላር የዕዳ ስረዛ እና የኮፕ 32 ድጋፍ ስምምነቶችን ተፈራርመዋል። ስምምነቱን የገንዘብ ሚኒስትር እና የኮፕ 32 ዋና ተደራዳሪ ፍጹም አሰፋ (ዶ/ር) እና በኢትዮጵያ የቻይና አምባሳደር ቼን ሃይ ተፈራርመውታል። በቻይና-አፍሪካ የትብብር ፎረም የቤጂንግ ጉባኤ ላይ በገባችው ቃል መሠረት፣ የቻይና መንግሥት የኢትዮጵያን ",
-    "source": "Fana Media",
-    "publishedAt": "Fri, 11 Dec 2026 15:19:26 +0000"
-  },
-  {
-    "title": "ዲፕሎማቶች በደቡብ ኢትዮጵያ ክልል የቱሪዝም ሀብቶችን እየጎበኙ ነው",
-    "summary": "አዲስ አበባ፣ ታህሣሥ 2፣ 2019 (ኤፍ ኤም ሲ) በኢትዮጵያ የሚገኙ ዲፕሎማቶች፣ አምባሳደሮችና የተለያዩ ዓለም አቀፍ ተቋማት አመራሮች በደቡብ ኢትዮጵያ ክልል የሚገኙ የተፈጥሮና ሰው ሠራሽ የቱሪዝም መስህቦችን እየጎበኙ ነው። በደቡብ ኢትዮጵያ ክልል በርካታ የተፈጥሮና ሰው ሠራሽ የቱሪዝም መስህቦች የሚገኙ ሲሆን፣ ሀብቶቹን የማልማትና የማስተዋወቅ ሥራዎችም እየተከናወኑ ይገኛሉ። በቱሪዝም ሚኒስቴር የቱሪዝም ፕሮ",
-    "source": "Fana Media",
-    "publishedAt": "Fri, 11 Dec 2026 14:23:54 +0000"
-  },
-  {
-    "title": "በሕገ ወጥ መንገድ ከውጭ ሀገር ገብቶ ለጥፋት ዓላማ ሊውል የነበረ የአልባሳት ትጥቅ ተወገደ",
-    "summary": "አዲስ አበባ፣ ታህሣሥ 2፣ 2019 (ኤፍ ኤም ሲ) ከወራት በፊት በትግራይ ልማት ማሕበር ስም ከውጭ ሀገር ገብቶ ከጂቡቲ መቐለ ደረቅ ወደብ ሲደርስ የማጣራት ስራ ሲከናወን በሕገ ወጥ መንገድ እንገባ የተረጋገጠው አልባሳት ተወገደ። በተደረገ የማጣራት ስራም ሕጋዊነት ያልተከተለ መሆኑን ተከትሎ አልባሳቱ ለሕገወጥ ዓላማ እንዳይውሉ ከፍተኛ ክትትልና ጥበቃ በመቐለ ጉምሩክ ቅርንጫፍ ጽ/ቤትና በአካባቢው ነዋሪ ጥበቃ ሲ",
-    "source": "Fana Media",
-    "publishedAt": "Fri, 11 Dec 2026 13:05:46 +0000"
-  },
-  {
-    "title": "Ethiopia Reaffirms Zero-Tolerance Stance on Corruption, Cites Institutional Reforms and Digitalization",
-    "summary": "Addis Ababa, December 11, 2026 (FMC) – Ethiopia’s government has reiterated its commitment to combating corruption through institutional reforms, digitalization and stronger accountability, identifying the practice as a major obstacle to national prosperity an",
-    "source": "FBC English",
-    "publishedAt": "Fri, 11 Dec 2026 10:54:42 +0000"
   }
 ];
