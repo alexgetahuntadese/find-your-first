@@ -9,6 +9,30 @@ export const latestNews: NewsItem[] = [
     "publishedAt": "Sun, 13 Dec 2026 01:05:16 +0000"
   },
   {
+    "title": "ቴክኖሎጂ መር ቱሪዝም",
+    "summary": "አዲስ አበባ፣ ታህሣሥ 3፣ 2019 (ኤፍ ኤም ሲ) የቱሪዝም ዘርፍ ዕድገትን ከፍ ለማድረግ ከተለመደው የማስተዋወቅና የአገልግሎት አሰጣጥ ስልቶች በመውጣት፣ ቴክኖሎጂን እንደ ዋና መሣሪያ መጠቀም የግድ የሚልበት ደረጃ ላይ ደርሷል። በዓለም አቀፍ ደረጃ ቱሪዝምን በማዘመን ረገድ ማኅበራዊ ሚዲያ፣ ቨርቹዋል ሪያሊቲ እና ሰው ሠራሽ አስተውሎት ጉልህ ሚና እየተጫወቱ ሲሆን፣ ኢትዮጵያም ይህንኑ አቅጣጫ በመከተል የዘርፉን",
+    "source": "Fana Media",
+    "publishedAt": "Sat, 12 Dec 2026 20:05:51 +0000"
+  },
+  {
+    "title": "ማንቼስተር ሲቲ እና ቼልሲ 3 ለ 3 አቻ ተለያዩ",
+    "summary": "አዲስ አበባ፣ ታህሣሥ 3፣ 2019 (ኤፍ ኤም ሲ) በእንግሊዝ ፕሪሚየር ሊግ 15ኛ ሳምንት ጨዋታ ማንቼስተር ሲቲ እና ቼልሲ 3 ለ 3 በሆነ ውጤት አቻ ተለያይተዋል። ምሽት 2:30 ላት በኤቲሃድ ስታዲየም በተካሄደው ጨዋታ የማንስቼተር ሲቲን ግቦች ኤርሊንግ ሃላንድ፣ ኢሊማን ንዲያዬ እና ሌቪ ኮልዊል (በራሱ መረብ ላይ) አስቆጥረዋል። እንዲሁም የለንደኑ ክለብ ቼልሲን ግቦች ሌቪ ኮልዊል፣ ሞርጋን ሮጀርስ […] Th",
+    "source": "Fana Media",
+    "publishedAt": "Sat, 12 Dec 2026 19:35:43 +0000"
+  },
+  {
+    "title": "ሊቨርፑል ከሊድስ ዩናይትድ ያለ ግብ አቻ ተለያየ",
+    "summary": "አዲስ አበባ፣ ታህሣሥ 3፣ 2019 (ኤፍ ኤም ሲ) በእንግሊዝ ፕሪሚየር ሊግ 15ኛ ሳምንት ጨዋታ ሊቨርፑል እና የሊድስ ዩናይትድ ያለ ምንም ግብ 0 ለ 0 በሆነ ውጤት ተጠናቅቋል። አመሻሽ 12 ሰዓት ላይ በአንፊልድ ስታዲየም በተካሄደው ጨዋታ ሁለቱም ቡድኖች ሙሉ የጨዋታ ደቂቃው የጨዋታ ጊዜ ግብ ማስቆጠር አልቻሉም። በተመሳሳይ ሰዓት በተካሄዱ ጨዋታዎች ብሬንት ፎርድ ፉልሃምን 2 ለ 0 […] The post ሊቨርፑ",
+    "source": "Fana Media",
+    "publishedAt": "Sat, 12 Dec 2026 17:03:52 +0000"
+  },
+  {
+    "title": "ባልተቋረጠ እድገት ውስጥ የሚገኘው ተኪ ምርት",
+    "summary": "አዲስ አበባ፣ ታህሣሥ 3፣ 2019 (ኤፍ ኤም ሲ) ከውጭ የሚገቡ ምርቶችን በሀገር ውስጥ ምርቶች ለመተካት ልዩ ጥረት እየተደረገ ከፍተኛ ውጤት እየተመዘገበ ይገኛል። ከዚህ ቀደም ከውጭ ይገቡ የነበሩ ምርቶችን በመለየት በሀገር ውስጥ እንዲመረቱ በማድረግ ጥሩ ውጤት ተመዝግቧል። አምራች ኢንዱስትሪ ዘርፉ ለውጭ ገበያ ከሚያመርተው ምርት በተጨማሪ ተኪ ምርቶች ላይ እንዲያተኩሩ በመደረጉ ዘርፉ የውጭ ምንዛሪ ወጪን በማ",
+    "source": "Fana Media",
+    "publishedAt": "Sat, 12 Dec 2026 15:19:27 +0000"
+  },
+  {
     "title": "Ethiopian Aviation University Graduates 1,718 Professionals from 19 Countries, Strengthening Global Aviation Workforce",
     "summary": "Addis Ababa, December 12, 2026 (FMC) – Ethiopian Aviation University has graduated 1,718 aviation professionals representing 19 countries, including Ethiopia, marking another contribution by the institution to developing skilled human resources for the global ",
     "source": "FBC English",
@@ -27,51 +51,27 @@ export const latestNews: NewsItem[] = [
     "publishedAt": "Sat, 12 Dec 2026 13:31:12 +0000"
   },
   {
+    "title": "የኦሞ ኩራዝ የስኳር ፋብሪካዎች ወሳኝ ሚና የሚጫወቱ ትልልቅ የልማት አቅሞች ናቸው – ተስፋዬ በልጅጌ (ዶ/ር)",
+    "summary": "አዲስ አበባ፣ ታህሣሥ 3፣ 2019 (ኤፍ ኤም ሲ) የኦሞ ኩራዝ ስኳር ፋብሪካዎች የግብርና፣ የኢንዱስትሪና የንግድ ዘርፎችን በማስተሳሰር ለኢኮኖሚያዊ ሽግግር ወሳኝ ሚና የሚጫወቱ ትልልቅ የልማት አቅሞች ናቸው አሉ የደቡብ ኢትዮጵያ ክልል ርዕሰ መስተዳድር ተስፋዬ በልጅጌ (ዶ/ር)። ርዕሰ መስተዳድሩ በደቡብ ኦሞ ዞን እያደረጉ የሚገኙትን ይፋዊ የሥራ ቆይታ በመቀጠል በሳላማጎ ወረዳ የሚገኙትን የኦሞ ኩራዝ ቁጥር ሁ",
+    "source": "Fana Media",
+    "publishedAt": "Sat, 12 Dec 2026 13:05:44 +0000"
+  },
+  {
     "title": "Ethiopia’s Arba Minch University, China’s Yellow River Conservancy Technical University Complete Joint Water Engineering Training",
     "summary": "Addis Ababa, December 12, 2026 (FMC) – Yellow River Conservancy Technical University of China dispatched key teachers Zhang Yakun and Niu Chaojie, specializing in Water Conservancy Engineering, to Arba Minch University in Ethiopia to deliver the 2026 joint tal",
     "source": "FBC English",
     "publishedAt": "Sat, 12 Dec 2026 12:46:44 +0000"
   },
   {
+    "title": "የቱሪዝም አቅምን ለብልፅግና",
+    "summary": "አዲስ አበባ፣ ታህሣሥ 3፣ 2019 (ኤፍ ኤም ሲ) ኢትዮጵያ በታሪክ፣ በባህል፣ በተፈጥሮ ሀብትና በዘመን ተሸጋሪ የሥልጣኔ ዐሻራዎች የበለፀገች ሀገር ናት። ከጥንት ሥልጣኔ ህያው ማሳያዎች ዓለምን እስከ የሚያስደምሙ የተፈጥሮ ገጽታዎች፣ ዘመናትን ከተሻገሩ ታሪካዊ ቅርሶች እስከ ልዩ ልዩ ባህላዊ እሴቶች ድረስ ያላት ሀብት ለቱሪዝም ዘርፍ ታላቅ መሠረትን ጥለዋል። ይህንን በታሪክና በተፈጥሮ የተጎናፀፈችውን ሀብት ወ",
+    "source": "Fana Media",
+    "publishedAt": "Sat, 12 Dec 2026 12:19:31 +0000"
+  },
+  {
     "title": "Addis Ababa Steps Up Hospitality Infrastructure Preparations Ahead of COP32",
     "summary": "Addis Ababa, December 12, 2026 (FMC) – As Ethiopia prepares to welcome the international community for the 32nd United Nations Climate Change Conference (COP32), Addis Ababa is intensifying efforts to expand and improve the facilities needed to accommodate del",
     "source": "FBC English",
     "publishedAt": "Sat, 12 Dec 2026 11:36:01 +0000"
-  },
-  {
-    "title": "Ethiopia Harvests Crops from 9.5 Million Hectares, Projects 72 Million Tonnes from Meher Season",
-    "summary": "Addis Ababa, December 11, 2026 (FMC) – Ethiopia has harvested mature crops from 9.5 million hectares of farmland under the current Meher agricultural season, with the Ministry of Agriculture projecting a total output of 720 million quintals (72 million metric ",
-    "source": "FBC English",
-    "publishedAt": "Sat, 12 Dec 2026 10:00:47 +0000"
-  },
-  {
-    "title": "የኢትዮጵያን ከፍታ የሚያፋጥኑት የትራንስፖርት አውታሮች",
-    "summary": "አዲስ አበባ፣ ታሕሣሥ 2፣ 2019 (ኤፍ ኤም ሲ) የትራንስፖርት ዘርፍ ሰዎችን ለማጓጓዝ፣ ምርቶችን ወደ ተገቢው ቦታ በተገቢው ወቅት ለማድረስ፣ የንግድ ልውውጦችን ለማካሄድና የዝውውር ሂደቶችን ለማፋጠን ሚናው ትልቅ ነው። በቀደሙት ጊዜያት ኢትዮጵያውያን በእግራቸው እንዲሁም እንደ ፈረስ፣ በቅሎ እና ግመል የመሳሰሉ የተለያዩ የጋማ ከብቶችን ተጠቅመው ረጅም ርቀት በሚጓዙ ነጋዴዎቻቸው የተለያዩ ነገሮችን ይገበያዩ ",
-    "source": "Fana Media",
-    "publishedAt": "Fri, 11 Dec 2026 20:27:45 +0000"
-  },
-  {
-    "title": "የኢትዮጵያ እግር ኳስ ፌዴሬሽን ጋቶች ፓኖምን ለ6 ወራት ከብሔራዊ ቡድን ጨዋታዎች አገደ",
-    "summary": "አዲስ አበባ፣ ታሕሳስ 2፣ 2019 (ኤፍ ኤም ሲ) የኢትዮጵያ እግር ኳስ ፌዴሬሽን የሥራ አስፈጻሚ ኮሚቴ በብሔራዊ ቡድኑ አምበል ጋቶች ፓኖም ላይ የስድስት ወራት እገዳ ሲጥል፣ በተጫዋቹ ከነዓን ማርክነህ ላይ ደግሞ የመጨረሻ ማስጠንቀቂያ ሰጥቷል። ኮሚቴው ውሳኔውን ያሳለፈው ኢትዮጵያ በአፍሪካ ዋንጫ ማጣሪያ የምድብ 4ኛ ጨዋታ ከሞዛምቢክ ጋር በባህር ዳር ኢንተርናሽናል ስታዲየም ከተጫወተች በኋላ በተፈጠረው ክስተት",
-    "source": "Fana Media",
-    "publishedAt": "Fri, 11 Dec 2026 19:49:40 +0000"
-  },
-  {
-    "title": "አዲስ አበባ በፀረ ሙስና ትግል ግምገማ አንደኛ ደረጃን ያዘች",
-    "summary": "አዲስ አበባ፣ ታሕሳስ 2፣ 2019 (ኤፍ ኤም ሲ) አዲስ አበባ በፌዴራል ደረጃ በተካሄደው የፀረ ሙስና ትግል አፈጻጸም ግምገማ፣ ባስመዘገበችው ውጤት አንደኛ ደረጃን ይዛለች አለ የከንቲባ ጽሕፈት ቤት። የተመዘገበው ውጤት በፀረ ሙስና ትግሉ የተጀመረው የለውጥ ጥረት አበረታች መሆኑን የሚያመለክት ቢሆንም፣ አሁንም በዘርፉ ብዙ የቤት ሥራዎች እንደሚቀሩ ጽሕፈት ቤቱ ገልጿል። የተጀመረውን ጥረት በማጠናከር፣ በተግባር",
-    "source": "Fana Media",
-    "publishedAt": "Fri, 11 Dec 2026 19:27:03 +0000"
-  },
-  {
-    "title": "በሕዝባዊ ተሳትፎ የሚጠናከረው የትግራይ ክልል ሰላምና መልሶ ግንባታ",
-    "summary": "አዲስ አበባ፣ ታሕሳስ 2፣ 2019 (ኤፍ ኤም ሲ) በትግራይ ክልል የፌደራል መንግሥት ባለአደራ አስተዳደር ከክልሉ ሕዝብ ጋር በመተባበር ሰላምና መረጋጋትን ለማረጋገጥ የሚያስችሉ ተግባራትን አጠናክሮ ቀጥሏል። ባለአደራ አስተዳደሩ ስራውን ከጀመረበት ጊዜ አንስቶ በህገወጡ ቡድን የጥፋት እንቅስቃሴ ምክንያት የተጎዱ መሰረተ ልማቶችን መልሶ መገንባትና ማህበራዊ አገልግሎቶችን ዳግም ማስጀመርን ጨምሮ የማህበረሰቡን ተስ",
-    "source": "Fana Media",
-    "publishedAt": "Fri, 11 Dec 2026 19:04:40 +0000"
-  },
-  {
-    "title": "ደብረ ብርሃን ፖሊቴክኒክ ኮሌጅ በክህሎት ልማት አንደኛ በመውጣት ተሸለመ",
-    "summary": "ለ30 ዓመታት የቴክኒክና ሙያ ትምህርትና ሥልጠና ሲሰጥ የቆየው ደብረ ብርሃን ፖሊቴክኒክ ኮሌጅ በክህሎት ልማት ዘርፍ በሀገር አቀፍ ደረጃ አንደኛ በመውጣት ዕውቅናና ሽልማት አግኝቷል። ኮሌጁ ከሕዳር 30 እስከ ታኅሣሥ 2 ቀን 2019 ዓ.ም በዓድዋ ድል መታሰቢያ ሲካሄድ በቆየው 4ኛው አህጉር አቀፍ የሥራ ዕድል ፈጠራ ፎረም ላይ ነው ዕውቅናውን ያገኘው። የኮሌጁ ዲን አቶ ባሻዬ በየነ እንደገለጹት፤ ኮሌጁ […] T",
-    "source": "Fana Media",
-    "publishedAt": "Fri, 11 Dec 2026 18:22:44 +0000"
   }
 ];
