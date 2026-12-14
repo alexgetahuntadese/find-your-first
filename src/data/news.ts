@@ -3,75 +3,75 @@ export type NewsItem = { title: string; summary: string; source: string; publish
 
 export const latestNews: NewsItem[] = [
   {
-    "title": "Public Dialogues in Ethiopia’s Tigray Region Put Peace, Recovery and Governance to the Test",
-    "summary": "Addis Ababa, December 12, 2026 (FMC) – A series of public dialogues held over the past few days in Ethiopia’s northern Tigray Region brought residents and caretaker administration officials together to examine pressing challenges facing the region, placing pea",
+    "title": "Ethiopia Recasts Constitutional Reform as a People-Driven Break from Cycles of Political Rupture: Government",
+    "summary": "Addis Ababa, December 13, 2026 (FMC) – Ethiopia’s constitutional reform marks a departure from a history of political ruptures and top-down constitutional changes, with the current process grounded in public consent and procedures established under the existin",
     "source": "FBC English",
-    "publishedAt": "Sun, 13 Dec 2026 01:05:16 +0000"
+    "publishedAt": "Mon, 14 Dec 2026 05:50:33 +0000"
   },
   {
-    "title": "ቴክኖሎጂ መር ቱሪዝም",
-    "summary": "አዲስ አበባ፣ ታህሣሥ 3፣ 2019 (ኤፍ ኤም ሲ) የቱሪዝም ዘርፍ ዕድገትን ከፍ ለማድረግ ከተለመደው የማስተዋወቅና የአገልግሎት አሰጣጥ ስልቶች በመውጣት፣ ቴክኖሎጂን እንደ ዋና መሣሪያ መጠቀም የግድ የሚልበት ደረጃ ላይ ደርሷል። በዓለም አቀፍ ደረጃ ቱሪዝምን በማዘመን ረገድ ማኅበራዊ ሚዲያ፣ ቨርቹዋል ሪያሊቲ እና ሰው ሠራሽ አስተውሎት ጉልህ ሚና እየተጫወቱ ሲሆን፣ ኢትዮጵያም ይህንኑ አቅጣጫ በመከተል የዘርፉን",
-    "source": "Fana Media",
-    "publishedAt": "Sat, 12 Dec 2026 20:05:51 +0000"
-  },
-  {
-    "title": "ማንቼስተር ሲቲ እና ቼልሲ 3 ለ 3 አቻ ተለያዩ",
-    "summary": "አዲስ አበባ፣ ታህሣሥ 3፣ 2019 (ኤፍ ኤም ሲ) በእንግሊዝ ፕሪሚየር ሊግ 15ኛ ሳምንት ጨዋታ ማንቼስተር ሲቲ እና ቼልሲ 3 ለ 3 በሆነ ውጤት አቻ ተለያይተዋል። ምሽት 2:30 ላት በኤቲሃድ ስታዲየም በተካሄደው ጨዋታ የማንስቼተር ሲቲን ግቦች ኤርሊንግ ሃላንድ፣ ኢሊማን ንዲያዬ እና ሌቪ ኮልዊል (በራሱ መረብ ላይ) አስቆጥረዋል። እንዲሁም የለንደኑ ክለብ ቼልሲን ግቦች ሌቪ ኮልዊል፣ ሞርጋን ሮጀርስ […] Th",
-    "source": "Fana Media",
-    "publishedAt": "Sat, 12 Dec 2026 19:35:43 +0000"
-  },
-  {
-    "title": "ሊቨርፑል ከሊድስ ዩናይትድ ያለ ግብ አቻ ተለያየ",
-    "summary": "አዲስ አበባ፣ ታህሣሥ 3፣ 2019 (ኤፍ ኤም ሲ) በእንግሊዝ ፕሪሚየር ሊግ 15ኛ ሳምንት ጨዋታ ሊቨርፑል እና የሊድስ ዩናይትድ ያለ ምንም ግብ 0 ለ 0 በሆነ ውጤት ተጠናቅቋል። አመሻሽ 12 ሰዓት ላይ በአንፊልድ ስታዲየም በተካሄደው ጨዋታ ሁለቱም ቡድኖች ሙሉ የጨዋታ ደቂቃው የጨዋታ ጊዜ ግብ ማስቆጠር አልቻሉም። በተመሳሳይ ሰዓት በተካሄዱ ጨዋታዎች ብሬንት ፎርድ ፉልሃምን 2 ለ 0 […] The post ሊቨርፑ",
-    "source": "Fana Media",
-    "publishedAt": "Sat, 12 Dec 2026 17:03:52 +0000"
-  },
-  {
-    "title": "ባልተቋረጠ እድገት ውስጥ የሚገኘው ተኪ ምርት",
-    "summary": "አዲስ አበባ፣ ታህሣሥ 3፣ 2019 (ኤፍ ኤም ሲ) ከውጭ የሚገቡ ምርቶችን በሀገር ውስጥ ምርቶች ለመተካት ልዩ ጥረት እየተደረገ ከፍተኛ ውጤት እየተመዘገበ ይገኛል። ከዚህ ቀደም ከውጭ ይገቡ የነበሩ ምርቶችን በመለየት በሀገር ውስጥ እንዲመረቱ በማድረግ ጥሩ ውጤት ተመዝግቧል። አምራች ኢንዱስትሪ ዘርፉ ለውጭ ገበያ ከሚያመርተው ምርት በተጨማሪ ተኪ ምርቶች ላይ እንዲያተኩሩ በመደረጉ ዘርፉ የውጭ ምንዛሪ ወጪን በማ",
-    "source": "Fana Media",
-    "publishedAt": "Sat, 12 Dec 2026 15:19:27 +0000"
-  },
-  {
-    "title": "Ethiopian Aviation University Graduates 1,718 Professionals from 19 Countries, Strengthening Global Aviation Workforce",
-    "summary": "Addis Ababa, December 12, 2026 (FMC) – Ethiopian Aviation University has graduated 1,718 aviation professionals representing 19 countries, including Ethiopia, marking another contribution by the institution to developing skilled human resources for the global ",
+    "title": "Addis Ababa Mayor Pledges Workspace, Machinery Financing and Credit Support to Turn Youth into Entrepreneurs",
+    "summary": "Addis Ababa, December 13, 2026 (FMC) – Addis Ababa Mayor Adanech Abiebie has pledged to facilitate workspaces, machinery lease financing and credit options to help young people transition from job seekers to entrepreneurs. The Mayor made the pledge following t",
     "source": "FBC English",
-    "publishedAt": "Sat, 12 Dec 2026 15:04:38 +0000"
+    "publishedAt": "Mon, 14 Dec 2026 05:48:53 +0000"
   },
   {
-    "title": "Beyond Infrastructure: How Smart Transport Can Shape Addis Ababa’s Future as a Smart City",
-    "summary": "Addis Ababa, December 12, 2026 (FMC) – As Addis Ababa expands its urban landscape and economic activities, the challenge of managing the growing movement of people, vehicles and goods is becoming increasingly central to its development ambitions. Addressing th",
+    "title": "Young Ethiopians Say Amendment to Controversial Article 39 of 1995 Constitution Strengthens Multinational Unity",
+    "summary": "Addis Ababa, December 14, 2026 (FMC) – Young Ethiopians have welcomed the amendment to the controversial Article 39 of the 1995 Constitution, saying the revision strengthens unity among the country’s diverse communities and could contribute to accelerating nat",
     "source": "FBC English",
-    "publishedAt": "Sat, 12 Dec 2026 14:36:25 +0000"
+    "publishedAt": "Mon, 14 Dec 2026 05:45:51 +0000"
   },
   {
-    "title": "What Do China’s USD 39 Million Debt Waiver and COP32 Support Agreements Mean for Ethiopia?",
-    "summary": "Addis Ababa, December 12, 2026 (FMC) – Ethiopia and China have signed two agreements covering the waiver of approximately USD 39 million in Ethiopian debt and Chinese in-kind support for the country’s preparations to host the 32nd UN Climate Change Conference ",
+    "title": "Ethiopia’s Evolving Federal Map: Bringing Regional and City Administrations into Constitutional Alignment",
+    "summary": "Addis Ababa, December 14, 2026 (FMC) — Ethiopia’s federal structure has continued to evolve since the adoption of the 1995 Constitution. Regional arrangements have changed, new regional states have emerged, and the relationship between the capital city and the",
     "source": "FBC English",
-    "publishedAt": "Sat, 12 Dec 2026 13:31:12 +0000"
+    "publishedAt": "Mon, 14 Dec 2026 05:43:05 +0000"
   },
   {
-    "title": "የኦሞ ኩራዝ የስኳር ፋብሪካዎች ወሳኝ ሚና የሚጫወቱ ትልልቅ የልማት አቅሞች ናቸው – ተስፋዬ በልጅጌ (ዶ/ር)",
-    "summary": "አዲስ አበባ፣ ታህሣሥ 3፣ 2019 (ኤፍ ኤም ሲ) የኦሞ ኩራዝ ስኳር ፋብሪካዎች የግብርና፣ የኢንዱስትሪና የንግድ ዘርፎችን በማስተሳሰር ለኢኮኖሚያዊ ሽግግር ወሳኝ ሚና የሚጫወቱ ትልልቅ የልማት አቅሞች ናቸው አሉ የደቡብ ኢትዮጵያ ክልል ርዕሰ መስተዳድር ተስፋዬ በልጅጌ (ዶ/ር)። ርዕሰ መስተዳድሩ በደቡብ ኦሞ ዞን እያደረጉ የሚገኙትን ይፋዊ የሥራ ቆይታ በመቀጠል በሳላማጎ ወረዳ የሚገኙትን የኦሞ ኩራዝ ቁጥር ሁ",
+    "title": "ተፈጥሮን ከሰው ልጅ ጥበብ ያዋሃደችው የአፍሪካዋ ስዊዘርላንድ",
+    "summary": "አዲስ አበባ፣ ታህሳስ 4፣ 2019 (ኤፍ ኤም ሲ) ከአዲስ አበባ በቅርብ ርቀት ላይ የምትገኝ ተፈጥሮን፣ ታሪክና ባሕልን በአንድነት አጣምራ የያዘች የበርካቶች ዐይን ማረፊያ ናት – ወንጪ፡፡ ተፈጥሮ ከሰው ልጅ መንፈሳዊም ሥጋዊም ነገር ጋር በእጅጉ የተቆራኘች ናት፤ በተፈጥሮ ሀብት በታደለ አካባቢ የሚኖር ማህበረሰብ ከሚያገኛቸው ጠቀሜታዎች መካከል የመንፈስ መረጋጋት፣ የማሰብና የማሰላሰል አቅም መጨመርን ያካትታል",
     "source": "Fana Media",
-    "publishedAt": "Sat, 12 Dec 2026 13:05:44 +0000"
+    "publishedAt": "Sun, 13 Dec 2026 18:00:01 +0000"
   },
   {
-    "title": "Ethiopia’s Arba Minch University, China’s Yellow River Conservancy Technical University Complete Joint Water Engineering Training",
-    "summary": "Addis Ababa, December 12, 2026 (FMC) – Yellow River Conservancy Technical University of China dispatched key teachers Zhang Yakun and Niu Chaojie, specializing in Water Conservancy Engineering, to Arba Minch University in Ethiopia to deliver the 2026 joint tal",
-    "source": "FBC English",
-    "publishedAt": "Sat, 12 Dec 2026 12:46:44 +0000"
-  },
-  {
-    "title": "የቱሪዝም አቅምን ለብልፅግና",
-    "summary": "አዲስ አበባ፣ ታህሣሥ 3፣ 2019 (ኤፍ ኤም ሲ) ኢትዮጵያ በታሪክ፣ በባህል፣ በተፈጥሮ ሀብትና በዘመን ተሸጋሪ የሥልጣኔ ዐሻራዎች የበለፀገች ሀገር ናት። ከጥንት ሥልጣኔ ህያው ማሳያዎች ዓለምን እስከ የሚያስደምሙ የተፈጥሮ ገጽታዎች፣ ዘመናትን ከተሻገሩ ታሪካዊ ቅርሶች እስከ ልዩ ልዩ ባህላዊ እሴቶች ድረስ ያላት ሀብት ለቱሪዝም ዘርፍ ታላቅ መሠረትን ጥለዋል። ይህንን በታሪክና በተፈጥሮ የተጎናፀፈችውን ሀብት ወ",
+    "title": "የከረዩ ኦሮሞ የገዳ ሥልጣን ርክክብ ሥነ-ሥርዓት ከነገ ጀምሮ ይከናወናል",
+    "summary": "አዲስ አበባ፣ ታሕሳስ 4፣ 2019 (ኤፍ ኤም ሲ) የከረዩ ኦሮሞ ማህበረሰብ የገዳ ሥልጣን ርክክብ ሥነ-ሥርዓት ከነገ ጀምሮ በፈንታሌ ወረዳ ጡንጡጣ ቀበሌ ይከናወናል፡፡ በጥንታዊውና በዓለም አቀፍ ደረጃ ዕውቅና ባለው የገዳ ሥርዓት መሠረት ከነገ ጀምሮ በሚካሄደው ደማቅ ሥነ-ሥርዓት ላይ በስልጣን ላይ የነበሩ አባ ገዳ ሥልጣናቸውን ለአዲሱ አባ ገዳ የሚያስረክቡ ይሆናል፡፡ ሂደቱ የማኅበረሰቡን የዘመናት የአስተዳደር",
     "source": "Fana Media",
-    "publishedAt": "Sat, 12 Dec 2026 12:19:31 +0000"
+    "publishedAt": "Sun, 13 Dec 2026 17:24:24 +0000"
   },
   {
-    "title": "Addis Ababa Steps Up Hospitality Infrastructure Preparations Ahead of COP32",
-    "summary": "Addis Ababa, December 12, 2026 (FMC) – As Ethiopia prepares to welcome the international community for the 32nd United Nations Climate Change Conference (COP32), Addis Ababa is intensifying efforts to expand and improve the facilities needed to accommodate del",
-    "source": "FBC English",
-    "publishedAt": "Sat, 12 Dec 2026 11:36:01 +0000"
+    "title": "የመሬት ሥሪት ትርክትን በመቀየር ኢኮኖሚያዊ ፋይዳውን ያጠናከረው የሕገ መንግሥት ማሻሻያ",
+    "summary": "አዲስ አበባ፣ ታህሳስ 4፣ 2019 (ኤፍ ኤም ሲ) ዘርፈ ብዙ ፋይዳ ያለው መሬት በኢትዮጵያ ፖለቲካዊ፣ ማሕበራዊና ኢኮኖሚያዊ አጀንዳ ነው፡፡ የአንድ ቤተሠብ መኖሪያ፣ የአንድ ገበሬ እርሻ፣ የአንድ ነጋዴ ድርጅት፤ የአንድ ሀገር ዳር ድንበር ጭምር የሚገለጽበት ነው መሬት፡፡ በኢትዮጵያ ታሪክ የመሬት ባለቤትነት ጉዳይ ጥያቄን ሲያስነሳ ቆይቷል፤ በንጉሡ ዘመን የነበረውን የደረጃ መከፋፈልና የገበሬው የተገባውን ጥቅም",
+    "source": "Fana Media",
+    "publishedAt": "Sun, 13 Dec 2026 16:31:17 +0000"
+  },
+  {
+    "title": "ኢትዮጵያ የሰው ሰራሽ አስተውሎት ዘርፍ ተሞክሮዋን ለአፍሪካ ሀገራት እያቀረበች ነው",
+    "summary": "አዲስ አበባ፣ ታሕሳስ 4፣ 2019 (ኤፍ ኤም ሲ) ኢትዮጵያ በሰው ሰራሽ አስተውሎት ቴክኖሎጂ ያስመዘገበችውን ስኬት ለአፍሪካ ሀገራት በተሞክሮነት እያቀረበች ነው አሉ የኢትዮጵያ አርቲፊሻል ኢንተለጀንስ ኢንስቲትዩት ዋና ዳይሬክተር ወርቁ ጋቸና (ዶ/ር)፡፡ የመደመር መንግሥት ለዘርፉ በሰጠው ትኩረት የሰው ኃይል አቅምን ከመገንባት የቴክኖሎጂ መሠረተ ልማቶችን እስከማጠናከር ድረስ ሰፋፊ ተግባራት ተከናውነዋል ብለዋ",
+    "source": "Fana Media",
+    "publishedAt": "Sun, 13 Dec 2026 15:06:18 +0000"
+  },
+  {
+    "title": "በማይጨው ከተማ ሕዝባዊ የውይይት መድረክ ተካሄደ",
+    "summary": "‎አዲስ አበባ፣ ታሕሳስ 4፣ 2019 (ኤፍ ኤም ሲ) የትግራይ ክልል ባለአደራ አስተዳደር በማይጨው ከተማ ሕዝባዊ የውይይት መድረክ አካሂዷል፡፡ በመድረኩ ላይ የክልሉ ባለአደራ አስተዳደር የኢኮኖሚና የመልሶ ግንባታ ጉዳዮች ዋና አስፈጻሚ ቴድሮስ አረጋይ (ዶ/ር) እና የደቡብ ትግራይ ዞን አስተዳዳሪ አቶ ተዘራ ጌታሁን ከከተማዋ ነዋሪዎች ጋር ተወያይተዋል፡፡ የሃይማኖት መሪዎች፣ የሀገር ሽማግሌዎችን ጨምሮ ‎በውይይት",
+    "source": "Fana Media",
+    "publishedAt": "Sun, 13 Dec 2026 13:59:14 +0000"
+  },
+  {
+    "title": "ቂም ይዞ አዲስ ዓመት የለም – “ድሽታ ግና”",
+    "summary": "አዲስ አበባ፣ ታሕሳስ 4፣ 2019 (ኤፍ ኤም ሲ) በየዓመቱ የታሕሳስ ወር ሲብት፤ የአሪ ብሔረሰብ ፈጣሪውን የሚያመሰግንበትን የዘመን መለወጫ በዓል “ድሽታ ግና” በልዩ ልዩ ባህላዊ ክዋኔዎች ያክብራል፡፡ የአሪ ብሔረሰብ የጨረቃን ዑደት የተከተለ አቆጣጠር የሚከተል ሲሆን፤ የታሕሳስ ወርን የሚወክለውን የዓመቱ የመጀመሪያው ወር ደግሞ “ሎንጋ” በማለት ይጠሩታል፡፡ ድሽታ ግና ከዘመን መለወጥ ባለፈ ከሥነ-ምህዳር ጥበ",
+    "source": "Fana Media",
+    "publishedAt": "Sun, 13 Dec 2026 13:53:37 +0000"
+  },
+  {
+    "title": "የቴክኒክና ሙያ ማሰልጠኛዎች ለኢንዱስትሪ ልማት",
+    "summary": "አዲስ አበባ፣ ታሕሳስ 4፣ 2019 (ኤፍ ኤም ሲ) የቴክኒክና ሙያ ትምህርትና ሥልጠና ተቋማት የሥራ እድል ከመፍጠር ባለፈ የኢትዮጵያን የኢንዱስትሪ ሽግግር የሚያፋጥኑ ስትራቴጂያዊ የልማት መሠረቶች ናቸው። በንድፈ ሐሳብና በኢንዱስትሪዎች ተጨባጭ የቴክኒክ ፍላጎት መካከል ያለውን ክፍተት ለመሙላት፣ በተግባርና በብቃት ላይ የተመሠረተ ሥልጠና አይተኬ ሚና አለው። የሥራና ክህሎት ሚኒስቴር በ2018 ዓ.ም ያስጀመረው ",
+    "source": "Fana Media",
+    "publishedAt": "Sun, 13 Dec 2026 12:47:49 +0000"
+  },
+  {
+    "title": "ሹሩባና ታሪክ ፡ የአፍሪካ የፀጉር ጥበብ ዐሻራ",
+    "summary": "አዲስ አበባ፣ ታኅሣሥ 4፣ 2019 (ኤፍ ኤም ሲ) በአፍሪካዊቷ ሃገር በናይጄሪያ መዲና አቡጃ ለሁለተኛ ጊዜ የአፍሪካ ፀጉር አሰራር ባህል እና ውበት ፌስቲቫል በደማቅ ሁኔታ ተካሂዷል። ፌስቲቫሉ አፍሪካውያን በተፈጥሮ ፀጉራቸው ላይ ያላቸውን ኩራት፣ የውበት ጥበብ እና ባህላዊ ቅርስ ወደ ላቀ የፈጠራ ደረጃ ያሸጋገሩበት አህጉራዊ መድረክ ሆኖ አልፏል። በአፍሪካ የፀጉር ጉባኤ አስተባባሪነት የተሰናዳው ይህ ፌስቲቫል ",
+    "source": "Fana Media",
+    "publishedAt": "Sun, 13 Dec 2026 10:15:24 +0000"
   }
 ];
