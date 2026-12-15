@@ -3,6 +3,12 @@ export type NewsItem = { title: string; summary: string; source: string; publish
 
 export const latestNews: NewsItem[] = [
   {
+    "title": "Ethiopia Entering New Era of Harnessing National Wealth for Development – Deputy PM Temesgen",
+    "summary": "Addis Ababa, December 14, 2026 (FMC) – Ethiopia is entering a new phase of harnessing its national wealth and transforming its resources into drivers of economic growth and national prosperity, Deputy Prime Minister Temesgen Tiruneh said. In a recent social me",
+    "source": "FBC English",
+    "publishedAt": "Tue, 15 Dec 2026 04:26:13 +0000"
+  },
+  {
     "title": "Ethiopia Recasts Constitutional Reform as a People-Driven Break from Cycles of Political Rupture: Government",
     "summary": "Addis Ababa, December 13, 2026 (FMC) – Ethiopia’s constitutional reform marks a departure from a history of political ruptures and top-down constitutional changes, with the current process grounded in public consent and procedures established under the existin",
     "source": "FBC English",
@@ -67,11 +73,5 @@ export const latestNews: NewsItem[] = [
     "summary": "አዲስ አበባ፣ ታሕሳስ 4፣ 2019 (ኤፍ ኤም ሲ) የቴክኒክና ሙያ ትምህርትና ሥልጠና ተቋማት የሥራ እድል ከመፍጠር ባለፈ የኢትዮጵያን የኢንዱስትሪ ሽግግር የሚያፋጥኑ ስትራቴጂያዊ የልማት መሠረቶች ናቸው። በንድፈ ሐሳብና በኢንዱስትሪዎች ተጨባጭ የቴክኒክ ፍላጎት መካከል ያለውን ክፍተት ለመሙላት፣ በተግባርና በብቃት ላይ የተመሠረተ ሥልጠና አይተኬ ሚና አለው። የሥራና ክህሎት ሚኒስቴር በ2018 ዓ.ም ያስጀመረው ",
     "source": "Fana Media",
     "publishedAt": "Sun, 13 Dec 2026 12:47:49 +0000"
-  },
-  {
-    "title": "ሹሩባና ታሪክ ፡ የአፍሪካ የፀጉር ጥበብ ዐሻራ",
-    "summary": "አዲስ አበባ፣ ታኅሣሥ 4፣ 2019 (ኤፍ ኤም ሲ) በአፍሪካዊቷ ሃገር በናይጄሪያ መዲና አቡጃ ለሁለተኛ ጊዜ የአፍሪካ ፀጉር አሰራር ባህል እና ውበት ፌስቲቫል በደማቅ ሁኔታ ተካሂዷል። ፌስቲቫሉ አፍሪካውያን በተፈጥሮ ፀጉራቸው ላይ ያላቸውን ኩራት፣ የውበት ጥበብ እና ባህላዊ ቅርስ ወደ ላቀ የፈጠራ ደረጃ ያሸጋገሩበት አህጉራዊ መድረክ ሆኖ አልፏል። በአፍሪካ የፀጉር ጉባኤ አስተባባሪነት የተሰናዳው ይህ ፌስቲቫል ",
-    "source": "Fana Media",
-    "publishedAt": "Sun, 13 Dec 2026 10:15:24 +0000"
   }
 ];
