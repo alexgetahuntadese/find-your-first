@@ -3,75 +3,75 @@ export type NewsItem = { title: string; summary: string; source: string; publish
 
 export const latestNews: NewsItem[] = [
   {
+    "title": "🇪🇹⚽🏆 STATEMENT: Ethiopia Rejects Reports of Withdrawal from 2028 Africa Cup of Nations Hosting Bid",
+    "summary": "Addis Ababa, December 15, 2026 (FMC) – The Ethiopian Football Federation (EFF) has categorically dismissed reports that Ethiopia intends to withdraw its bid to host the 2028 Africa Cup of Nations (AFCON), reaffirming the country’s commitment to the hosting pro",
+    "source": "FBC English",
+    "publishedAt": "Tue, 15 Dec 2026 15:27:05 +0000"
+  },
+  {
+    "title": "🇪🇹🇮🇹 Ethiopia and Italy Deepen Defence Cooperation Through Security Sector Reform Dialogue",
+    "summary": "Addis Ababa, December 15, 2026 (FMC) – Ethiopia and Italy are strengthening institutional ties in the defence sector, with a renewed focus on military capacity building, professional development and security sector reform, Brigadier General Tilahun Demissie, C",
+    "source": "FBC English",
+    "publishedAt": "Tue, 15 Dec 2026 15:03:34 +0000"
+  },
+  {
+    "title": "PM Abiy Spotlights Technology-Driven Agricultural Transformation at Bole Lemi Industrial Park",
+    "summary": "Addis Ababa, December 15, 2026 (FMC) – Prime Minister Abiy Ahmed (PhD) has highlighted the role of advanced technology and international investment in transforming Ethiopia’s agricultural production following a visit to Africa Farming Industries at Bole Lemi I",
+    "source": "FBC English",
+    "publishedAt": "Tue, 15 Dec 2026 07:45:58 +0000"
+  },
+  {
     "title": "Ethiopia Entering New Era of Harnessing National Wealth for Development – Deputy PM Temesgen",
     "summary": "Addis Ababa, December 14, 2026 (FMC) – Ethiopia is entering a new phase of harnessing its national wealth and transforming its resources into drivers of economic growth and national prosperity, Deputy Prime Minister Temesgen Tiruneh said. In a recent social me",
     "source": "FBC English",
     "publishedAt": "Tue, 15 Dec 2026 04:26:13 +0000"
   },
   {
-    "title": "Ethiopia Recasts Constitutional Reform as a People-Driven Break from Cycles of Political Rupture: Government",
-    "summary": "Addis Ababa, December 13, 2026 (FMC) – Ethiopia’s constitutional reform marks a departure from a history of political ruptures and top-down constitutional changes, with the current process grounded in public consent and procedures established under the existin",
-    "source": "FBC English",
-    "publishedAt": "Mon, 14 Dec 2026 05:50:33 +0000"
-  },
-  {
-    "title": "Addis Ababa Mayor Pledges Workspace, Machinery Financing and Credit Support to Turn Youth into Entrepreneurs",
-    "summary": "Addis Ababa, December 13, 2026 (FMC) – Addis Ababa Mayor Adanech Abiebie has pledged to facilitate workspaces, machinery lease financing and credit options to help young people transition from job seekers to entrepreneurs. The Mayor made the pledge following t",
-    "source": "FBC English",
-    "publishedAt": "Mon, 14 Dec 2026 05:48:53 +0000"
-  },
-  {
-    "title": "Young Ethiopians Say Amendment to Controversial Article 39 of 1995 Constitution Strengthens Multinational Unity",
-    "summary": "Addis Ababa, December 14, 2026 (FMC) – Young Ethiopians have welcomed the amendment to the controversial Article 39 of the 1995 Constitution, saying the revision strengthens unity among the country’s diverse communities and could contribute to accelerating nat",
-    "source": "FBC English",
-    "publishedAt": "Mon, 14 Dec 2026 05:45:51 +0000"
-  },
-  {
-    "title": "Ethiopia’s Evolving Federal Map: Bringing Regional and City Administrations into Constitutional Alignment",
-    "summary": "Addis Ababa, December 14, 2026 (FMC) — Ethiopia’s federal structure has continued to evolve since the adoption of the 1995 Constitution. Regional arrangements have changed, new regional states have emerged, and the relationship between the capital city and the",
-    "source": "FBC English",
-    "publishedAt": "Mon, 14 Dec 2026 05:43:05 +0000"
-  },
-  {
-    "title": "ተፈጥሮን ከሰው ልጅ ጥበብ ያዋሃደችው የአፍሪካዋ ስዊዘርላንድ",
-    "summary": "አዲስ አበባ፣ ታህሳስ 4፣ 2019 (ኤፍ ኤም ሲ) ከአዲስ አበባ በቅርብ ርቀት ላይ የምትገኝ ተፈጥሮን፣ ታሪክና ባሕልን በአንድነት አጣምራ የያዘች የበርካቶች ዐይን ማረፊያ ናት – ወንጪ፡፡ ተፈጥሮ ከሰው ልጅ መንፈሳዊም ሥጋዊም ነገር ጋር በእጅጉ የተቆራኘች ናት፤ በተፈጥሮ ሀብት በታደለ አካባቢ የሚኖር ማህበረሰብ ከሚያገኛቸው ጠቀሜታዎች መካከል የመንፈስ መረጋጋት፣ የማሰብና የማሰላሰል አቅም መጨመርን ያካትታል",
+    "title": "አፍሪካን ከዓለም ጋር ያስተሳሰረው የአህጉሪቱ ኩራት – የኢትዮጵያ አየር መንገድ",
+    "summary": "አዲስ አበባ፣ ታሕሣሥ 5፣ 2019 (ኤፍ ኤም ሲ) ለስምንት አስርት ዓመታት ገደማ የአፍሪካን ሰማይ በብቃት እየቀዘፈ የሚገኘው የኢትዮጵያ አየር መንገድ ለኢትዮጵያውያን ብቻ ሳይሆን ለመላው አፍሪካውያን የአብሮነት፣ የብቃትና የስኬት ተምሳሌት ሆኖ ዘመናትን ተሻግሯል። በፓን-አፍሪካኒዝም መንፈስ የተቃኘው ይህ አንጋፋ ተቋም ዛሬ ላይ ከአህጉሪቱ አልፎ በዓለም አቀፍ የአቪዬሽን ኢንዱስትሪ ውስጥ ስማቸው በግንባር ቀደ",
     "source": "Fana Media",
-    "publishedAt": "Sun, 13 Dec 2026 18:00:01 +0000"
+    "publishedAt": "Mon, 14 Dec 2026 17:34:47 +0000"
   },
   {
-    "title": "የከረዩ ኦሮሞ የገዳ ሥልጣን ርክክብ ሥነ-ሥርዓት ከነገ ጀምሮ ይከናወናል",
-    "summary": "አዲስ አበባ፣ ታሕሳስ 4፣ 2019 (ኤፍ ኤም ሲ) የከረዩ ኦሮሞ ማህበረሰብ የገዳ ሥልጣን ርክክብ ሥነ-ሥርዓት ከነገ ጀምሮ በፈንታሌ ወረዳ ጡንጡጣ ቀበሌ ይከናወናል፡፡ በጥንታዊውና በዓለም አቀፍ ደረጃ ዕውቅና ባለው የገዳ ሥርዓት መሠረት ከነገ ጀምሮ በሚካሄደው ደማቅ ሥነ-ሥርዓት ላይ በስልጣን ላይ የነበሩ አባ ገዳ ሥልጣናቸውን ለአዲሱ አባ ገዳ የሚያስረክቡ ይሆናል፡፡ ሂደቱ የማኅበረሰቡን የዘመናት የአስተዳደር",
+    "title": "ፌደራል መንግሥት የተላከ 170 ተሳቢ የሰብዓዊ ድጋፍ በትግራይ ክልል ባሉ ወረዳዎች እየቀረበ ነው",
+    "summary": "አዲስ አበባ፣ ታህሣሥ 5፣ 2019 (ኤፍ ኤም ሲ) ከፌደራል መንግሥት የተላከ 170 ተሳቢ የሰብዓዊ ድጋፍ በትግራይ ክልል ባሉ ወረዳዎች እየቀረበ ነው አለ የክልሉ አደጋ ስጋት አመራር ኮሚሽን፡፡ የኮሚሽኑ ኮሚሽነር ጌታቸው መኮንን (ዶ/ር) እንዳሉት፤በመንገድ ላይ ያሉትን ሳይጨምር እስከ ዛሬ ድረስ ከፌደራል መንግሥት የመጣ 170 ተሳቢ የሰብዓዊ ድጋፍ በትግራይ ክልል ባሉ 27 ወረዳዎች እየቀረበ ነው። WFP እና",
     "source": "Fana Media",
-    "publishedAt": "Sun, 13 Dec 2026 17:24:24 +0000"
+    "publishedAt": "Mon, 14 Dec 2026 16:59:12 +0000"
   },
   {
-    "title": "የመሬት ሥሪት ትርክትን በመቀየር ኢኮኖሚያዊ ፋይዳውን ያጠናከረው የሕገ መንግሥት ማሻሻያ",
-    "summary": "አዲስ አበባ፣ ታህሳስ 4፣ 2019 (ኤፍ ኤም ሲ) ዘርፈ ብዙ ፋይዳ ያለው መሬት በኢትዮጵያ ፖለቲካዊ፣ ማሕበራዊና ኢኮኖሚያዊ አጀንዳ ነው፡፡ የአንድ ቤተሠብ መኖሪያ፣ የአንድ ገበሬ እርሻ፣ የአንድ ነጋዴ ድርጅት፤ የአንድ ሀገር ዳር ድንበር ጭምር የሚገለጽበት ነው መሬት፡፡ በኢትዮጵያ ታሪክ የመሬት ባለቤትነት ጉዳይ ጥያቄን ሲያስነሳ ቆይቷል፤ በንጉሡ ዘመን የነበረውን የደረጃ መከፋፈልና የገበሬው የተገባውን ጥቅም",
+    "title": "የልዩ ዘመቻዎች ዕዝ በተሰማራበት የግዳጅ ቀጣና ሁሉ ተልዕኮውን በሚገባ እየተወጣ ነው",
+    "summary": "አዲስ አበባ፣ ታሕሣሥ 5፣ 2019 (ኤፍ ኤም ሲ) የልዩ ዘመቻዎች ዕዝ በተሰማራበት የግዳጅ ቀጣና ሁሉ ተልዕኮውን በሚገባ እየተወጣ ነው አሉ የልዩ ዘመቻዎች ዕዝ ማሠልጠኛ ማዕከል አዛዥ ብርጋዲየር ጄኔራል ቦጃ አጋ፡፡ የልዩ ዘመቻዎች ዕዝ ማሠልጠኛ ማዕከል የቀይ ባህር ኮርስ ሰልጣኞችን ሥልጠና ዛሬ አስጀምሯል። ሥልጠናውን ያስጀመሩት የልዩ ዘመቻዎች ዕዝ ማሠልጠኛ ማዕከል አዛዥ ብርጋዲየር ጄኔራል ቦጃ አጋ ኢትዮጵ",
     "source": "Fana Media",
-    "publishedAt": "Sun, 13 Dec 2026 16:31:17 +0000"
+    "publishedAt": "Mon, 14 Dec 2026 16:23:36 +0000"
   },
   {
-    "title": "ኢትዮጵያ የሰው ሰራሽ አስተውሎት ዘርፍ ተሞክሮዋን ለአፍሪካ ሀገራት እያቀረበች ነው",
-    "summary": "አዲስ አበባ፣ ታሕሳስ 4፣ 2019 (ኤፍ ኤም ሲ) ኢትዮጵያ በሰው ሰራሽ አስተውሎት ቴክኖሎጂ ያስመዘገበችውን ስኬት ለአፍሪካ ሀገራት በተሞክሮነት እያቀረበች ነው አሉ የኢትዮጵያ አርቲፊሻል ኢንተለጀንስ ኢንስቲትዩት ዋና ዳይሬክተር ወርቁ ጋቸና (ዶ/ር)፡፡ የመደመር መንግሥት ለዘርፉ በሰጠው ትኩረት የሰው ኃይል አቅምን ከመገንባት የቴክኖሎጂ መሠረተ ልማቶችን እስከማጠናከር ድረስ ሰፋፊ ተግባራት ተከናውነዋል ብለዋ",
+    "title": "የሥልጣኔ ማሳያው የከረዩ ኦሮሞ ገዳ ሥርዓትና የባሊ ሥልጣን ርክክብ",
+    "summary": "አዲስ አበባ፣ ታህሣሥ 5፣ 2019 (ኤፍ ኤም ሲ) ባሕሉና የዕለት ተዕለት አኗኗሩ ከተፈጥሮ የተቆራኘው፣ በአርብቶ አደርነት በሚኖረው የከረዩ ኦሮሞ ጠንካራ የማህበረሰብ ትሥሥርን ጠብቆ በማቆየት ይታወቃል። በገዳ ሥርዓት የሚተዳደረው የከረዩ ኦሮሞ የጎባና የቡታ ሥነ-ሥርዓቶች በስልጣን ላይ ያለው የገዳ ትውልድ ለቀጣዩ ተረካቢ ትውልድ ሥልጣን ለማስረከብ ዝግጅት የሚያደርግበትና ባህላዊ ትውፊቱን የሚያድስበት ነው። ",
     "source": "Fana Media",
-    "publishedAt": "Sun, 13 Dec 2026 15:06:18 +0000"
+    "publishedAt": "Mon, 14 Dec 2026 15:37:55 +0000"
   },
   {
-    "title": "በማይጨው ከተማ ሕዝባዊ የውይይት መድረክ ተካሄደ",
-    "summary": "‎አዲስ አበባ፣ ታሕሳስ 4፣ 2019 (ኤፍ ኤም ሲ) የትግራይ ክልል ባለአደራ አስተዳደር በማይጨው ከተማ ሕዝባዊ የውይይት መድረክ አካሂዷል፡፡ በመድረኩ ላይ የክልሉ ባለአደራ አስተዳደር የኢኮኖሚና የመልሶ ግንባታ ጉዳዮች ዋና አስፈጻሚ ቴድሮስ አረጋይ (ዶ/ር) እና የደቡብ ትግራይ ዞን አስተዳዳሪ አቶ ተዘራ ጌታሁን ከከተማዋ ነዋሪዎች ጋር ተወያይተዋል፡፡ የሃይማኖት መሪዎች፣ የሀገር ሽማግሌዎችን ጨምሮ ‎በውይይት",
+    "title": "አርቲስት ዮናስ ጌታቸው ከዚህ ዓለም በሞት ተለየ",
+    "summary": "አዲስ አበባ፣ ታሕሣሥ 5፣ 2019 (ኤፍ ኤም ሲ) አርቲስት ዮናስ ጌታቸው ባጋጠመው ድንገተኛ ሕመም በዛሬው ዕለት ከዚህ ዓለም በሞት ተለይቷል። በበርካታ የአማርኛ ፊልሞች፣ የመድረክ ቴአትሮችና ተከታታይ ድራማዎች ላይ በተጫወታቸው ገጸ-ባሕርያት የሚታወቀው አርቲስት ዮናስ ጌታቸው ዛሬ ሕይወቱ አልፏል። አርቲስቱ ባጋጠመው ድንገተኛ ሕመም ምክንያት ዛሬ ረፋድ 5:00 ሰዓት አካባቢ ሕይወቱ ማለፉን ከወዳጆቹ ያገኘነው",
     "source": "Fana Media",
-    "publishedAt": "Sun, 13 Dec 2026 13:59:14 +0000"
+    "publishedAt": "Mon, 14 Dec 2026 14:27:57 +0000"
   },
   {
-    "title": "ቂም ይዞ አዲስ ዓመት የለም – “ድሽታ ግና”",
-    "summary": "አዲስ አበባ፣ ታሕሳስ 4፣ 2019 (ኤፍ ኤም ሲ) በየዓመቱ የታሕሳስ ወር ሲብት፤ የአሪ ብሔረሰብ ፈጣሪውን የሚያመሰግንበትን የዘመን መለወጫ በዓል “ድሽታ ግና” በልዩ ልዩ ባህላዊ ክዋኔዎች ያክብራል፡፡ የአሪ ብሔረሰብ የጨረቃን ዑደት የተከተለ አቆጣጠር የሚከተል ሲሆን፤ የታሕሳስ ወርን የሚወክለውን የዓመቱ የመጀመሪያው ወር ደግሞ “ሎንጋ” በማለት ይጠሩታል፡፡ ድሽታ ግና ከዘመን መለወጥ ባለፈ ከሥነ-ምህዳር ጥበ",
+    "title": "የተፈጥሮ ሀብትን በመጠበቅ ለዘላቂ የቱሪዝም ልማት የማዋል ጥረት ተጠናክሮ ይቀጥላል – ወ/ሮ ዓለሚቱ ኡሞድ",
+    "summary": "አዲስ አበባ፣ ታሕሣሥ 5፣ 2019 (ኤፍ ኤም ሲ) በጋምቤላ ክልል ያለውን እምቅ የተፈጥሮ ሀብት በመጠበቅ ለዘላቂ የቱሪዝም ልማት ለማዋል የተጀመረው ጥረት ተጠናክሮ ይቀጥላል አሉ የክልሉ ርዕሰ መስተዳድር ዓለሚቱ ኡሞድ፡፡ 39ኛው ዓለም አቀፍ የቱሪዝም ቀን በክልል ደረጃ በጋምቤላ ከተማ እየተከበረ ይገኛል። ርዕሰ መስተዳድሯ በወቅቱ እንዳሉት፥ የመደመር መንግሥት ለቱሪዝም ልማት በሰጠው ልዩ ትኩረት ዘርፉ ከፍተኛ",
     "source": "Fana Media",
-    "publishedAt": "Sun, 13 Dec 2026 13:53:37 +0000"
+    "publishedAt": "Mon, 14 Dec 2026 11:20:28 +0000"
   },
   {
-    "title": "የቴክኒክና ሙያ ማሰልጠኛዎች ለኢንዱስትሪ ልማት",
-    "summary": "አዲስ አበባ፣ ታሕሳስ 4፣ 2019 (ኤፍ ኤም ሲ) የቴክኒክና ሙያ ትምህርትና ሥልጠና ተቋማት የሥራ እድል ከመፍጠር ባለፈ የኢትዮጵያን የኢንዱስትሪ ሽግግር የሚያፋጥኑ ስትራቴጂያዊ የልማት መሠረቶች ናቸው። በንድፈ ሐሳብና በኢንዱስትሪዎች ተጨባጭ የቴክኒክ ፍላጎት መካከል ያለውን ክፍተት ለመሙላት፣ በተግባርና በብቃት ላይ የተመሠረተ ሥልጠና አይተኬ ሚና አለው። የሥራና ክህሎት ሚኒስቴር በ2018 ዓ.ም ያስጀመረው ",
+    "title": "ሜታ በዋትስአፕ፣ ፌስቡክ እና ኢንስታግራም ላይ አጋጥሞ የነበረው የአገልግሎት መቋረጥ መፈታቱን አስታወቀ",
+    "summary": "አዲስ አበባ፣ ታሕሣሥ 5፣ 2019 (ኤፍ ኤም ሲ) ሜታ ዋትስአፕ፣ ፌስቡክ እና ኢንስታግራምን ጨምሮ በተለያዩ መተግበሪያ አጋጥሞ የነበረው የአገልግሎት መቋረጥ ችግር መፈታቱን አስታውቋል። ኩባንያው ይህንን ያለው አንዳንድ ተጠቃሚዎች አገልግሎቶቹን ለማግኘት መቸገራቸውን ካመነ ከሰዓታት በኋላ ነው። የኩባንያው የሁኔታ መከታተያ ድረ-ገጽ ከፍተኛ መስተጓጎል ታይቶባቸው የነበሩ አካባቢዎች አሁን ላይ ችግሩ እንደተፈታላ",
     "source": "Fana Media",
-    "publishedAt": "Sun, 13 Dec 2026 12:47:49 +0000"
+    "publishedAt": "Mon, 14 Dec 2026 11:09:14 +0000"
+  },
+  {
+    "title": "ዘመናዊነትን ከማህበራዊ ኃላፊነት ጋር ያጣመረችው አዲስ አበባ",
+    "summary": "አዲስ አበባ፣ ታህሣሥ 5፣ 2019 (ኤፍ ኤም ሲ) አዲስ አበባ የከተማዋን ሁለንተናዊ እድገት፣ ዓለም አቀፋዊ ተወዳዳሪነትና የዜጎችን የኑሮ ደረጃ የሚያሻሽሉ ዘርፈ ብዙ ስራዎችን እየሰራች ትገኛለች፡፡ ከዓለም አቀፍ መድረኮች አንስቶ እስከ ዘመናዊ የትራንስፖርት መሠረተ ልማት ፍተሻ እንዲሁም የዜጎችን ክብር እስከሚያስጠብቁ ሰብዓዊ ድጋፎች ድረስ መዲናዋ በፈጣን የለውጥ ምዕራፍ ላይ እንደምትገኝ የሚያመላክቱ ተጨባጭ",
+    "source": "Fana Media",
+    "publishedAt": "Mon, 14 Dec 2026 10:57:21 +0000"
   }
 ];
