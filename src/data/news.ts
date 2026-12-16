@@ -3,75 +3,75 @@ export type NewsItem = { title: string; summary: string; source: string; publish
 
 export const latestNews: NewsItem[] = [
   {
-    "title": "🇪🇹⚽🏆 STATEMENT: Ethiopia Rejects Reports of Withdrawal from 2028 Africa Cup of Nations Hosting Bid",
-    "summary": "Addis Ababa, December 15, 2026 (FMC) – The Ethiopian Football Federation (EFF) has categorically dismissed reports that Ethiopia intends to withdraw its bid to host the 2028 Africa Cup of Nations (AFCON), reaffirming the country’s commitment to the hosting pro",
+    "title": "Ethiopia’s Ruling Prosperity Party Proposes Joint Leadership Training Initiative with African Political Institution",
+    "summary": "Addis Ababa, December 16, 2026 (FMC) – Ethiopia’s ruling Prosperity Party has proposed closer institutional cooperation between the Mwalimu Julius Nyerere Leadership School and Ethiopia’s Africa Leadership Excellence Academy (AFLEX) to advance joint leadership",
     "source": "FBC English",
-    "publishedAt": "Tue, 15 Dec 2026 15:27:05 +0000"
+    "publishedAt": "Wed, 16 Dec 2026 11:05:23 +0000"
   },
   {
-    "title": "🇪🇹🇮🇹 Ethiopia and Italy Deepen Defence Cooperation Through Security Sector Reform Dialogue",
-    "summary": "Addis Ababa, December 15, 2026 (FMC) – Ethiopia and Italy are strengthening institutional ties in the defence sector, with a renewed focus on military capacity building, professional development and security sector reform, Brigadier General Tilahun Demissie, C",
+    "title": "From 1.5 Billion Voices to COP32: Ethiopia Poised to Turn Global Climate Call into Action",
+    "summary": "Addis Ababa, December 16, 2026 (FMC) – As climate pressures intensify across the globe, a growing international campaign calling for 1.5 billion voices to defend the 1.5°C climate target is drawing attention to Ethiopia’s upcoming role as host of COP32, placin",
     "source": "FBC English",
-    "publishedAt": "Tue, 15 Dec 2026 15:03:34 +0000"
+    "publishedAt": "Wed, 16 Dec 2026 10:48:24 +0000"
   },
   {
-    "title": "PM Abiy Spotlights Technology-Driven Agricultural Transformation at Bole Lemi Industrial Park",
-    "summary": "Addis Ababa, December 15, 2026 (FMC) – Prime Minister Abiy Ahmed (PhD) has highlighted the role of advanced technology and international investment in transforming Ethiopia’s agricultural production following a visit to Africa Farming Industries at Bole Lemi I",
+    "title": "Ethiopia’s Agricultural Transformation Advancing Towards Year-Round Production – Deputy PM",
+    "summary": "Addis Ababa, December 16, 2026(FMC) – Ethiopia is making progress in shifting its agricultural sector from dependence on seasonal rainfall towards year-round production through expanding irrigation, mechanization and improved farming systems, Deputy Prime Mini",
     "source": "FBC English",
-    "publishedAt": "Tue, 15 Dec 2026 07:45:58 +0000"
+    "publishedAt": "Wed, 16 Dec 2026 10:05:37 +0000"
   },
   {
-    "title": "Ethiopia Entering New Era of Harnessing National Wealth for Development – Deputy PM Temesgen",
-    "summary": "Addis Ababa, December 14, 2026 (FMC) – Ethiopia is entering a new phase of harnessing its national wealth and transforming its resources into drivers of economic growth and national prosperity, Deputy Prime Minister Temesgen Tiruneh said. In a recent social me",
+    "title": "BRICS Strategic Resource Reserve Initiative Could Open New Opportunities for Ethiopia and Africa",
+    "summary": "Addis Ababa, December 15, 2026 – (FMC) A proposal to establish joint strategic resource reserves among BRICS and Shanghai Cooperation Organisation (SCO) member states could create new opportunities for Ethiopia and Africa to strengthen food security, improve e",
     "source": "FBC English",
-    "publishedAt": "Tue, 15 Dec 2026 04:26:13 +0000"
+    "publishedAt": "Wed, 16 Dec 2026 09:50:27 +0000"
   },
   {
-    "title": "አፍሪካን ከዓለም ጋር ያስተሳሰረው የአህጉሪቱ ኩራት – የኢትዮጵያ አየር መንገድ",
-    "summary": "አዲስ አበባ፣ ታሕሣሥ 5፣ 2019 (ኤፍ ኤም ሲ) ለስምንት አስርት ዓመታት ገደማ የአፍሪካን ሰማይ በብቃት እየቀዘፈ የሚገኘው የኢትዮጵያ አየር መንገድ ለኢትዮጵያውያን ብቻ ሳይሆን ለመላው አፍሪካውያን የአብሮነት፣ የብቃትና የስኬት ተምሳሌት ሆኖ ዘመናትን ተሻግሯል። በፓን-አፍሪካኒዝም መንፈስ የተቃኘው ይህ አንጋፋ ተቋም ዛሬ ላይ ከአህጉሪቱ አልፎ በዓለም አቀፍ የአቪዬሽን ኢንዱስትሪ ውስጥ ስማቸው በግንባር ቀደ",
-    "source": "Fana Media",
-    "publishedAt": "Mon, 14 Dec 2026 17:34:47 +0000"
+    "title": "Ethio telecom Launches International Virtual Prepaid Card and ‘Pay Local’ Digital Payment Service",
+    "summary": "Addis Ababa, December 16, 2026 (FMC) – Ethio telecom has launched an international virtual prepaid card and a digital payment service known as Mastercard Pay Local, in partnership with Mastercard and Dashen Bank, expanding digital payment options for traveller",
+    "source": "FBC English",
+    "publishedAt": "Wed, 16 Dec 2026 09:43:40 +0000"
   },
   {
-    "title": "ፌደራል መንግሥት የተላከ 170 ተሳቢ የሰብዓዊ ድጋፍ በትግራይ ክልል ባሉ ወረዳዎች እየቀረበ ነው",
-    "summary": "አዲስ አበባ፣ ታህሣሥ 5፣ 2019 (ኤፍ ኤም ሲ) ከፌደራል መንግሥት የተላከ 170 ተሳቢ የሰብዓዊ ድጋፍ በትግራይ ክልል ባሉ ወረዳዎች እየቀረበ ነው አለ የክልሉ አደጋ ስጋት አመራር ኮሚሽን፡፡ የኮሚሽኑ ኮሚሽነር ጌታቸው መኮንን (ዶ/ር) እንዳሉት፤በመንገድ ላይ ያሉትን ሳይጨምር እስከ ዛሬ ድረስ ከፌደራል መንግሥት የመጣ 170 ተሳቢ የሰብዓዊ ድጋፍ በትግራይ ክልል ባሉ 27 ወረዳዎች እየቀረበ ነው። WFP እና",
-    "source": "Fana Media",
-    "publishedAt": "Mon, 14 Dec 2026 16:59:12 +0000"
+    "title": "Special Operations Command Reaffirms Mission to Safeguard Ethiopia’s National Interests",
+    "summary": "Addis Ababa, December 16, 2026 (FMC) – Ethiopia’s Special Operations Command is carrying out its assigned missions across all areas of deployment, with a focus on maintaining national peace, safeguarding national interests and supporting the country’s developm",
+    "source": "FBC English",
+    "publishedAt": "Wed, 16 Dec 2026 09:34:40 +0000"
   },
   {
-    "title": "የልዩ ዘመቻዎች ዕዝ በተሰማራበት የግዳጅ ቀጣና ሁሉ ተልዕኮውን በሚገባ እየተወጣ ነው",
-    "summary": "አዲስ አበባ፣ ታሕሣሥ 5፣ 2019 (ኤፍ ኤም ሲ) የልዩ ዘመቻዎች ዕዝ በተሰማራበት የግዳጅ ቀጣና ሁሉ ተልዕኮውን በሚገባ እየተወጣ ነው አሉ የልዩ ዘመቻዎች ዕዝ ማሠልጠኛ ማዕከል አዛዥ ብርጋዲየር ጄኔራል ቦጃ አጋ፡፡ የልዩ ዘመቻዎች ዕዝ ማሠልጠኛ ማዕከል የቀይ ባህር ኮርስ ሰልጣኞችን ሥልጠና ዛሬ አስጀምሯል። ሥልጠናውን ያስጀመሩት የልዩ ዘመቻዎች ዕዝ ማሠልጠኛ ማዕከል አዛዥ ብርጋዲየር ጄኔራል ቦጃ አጋ ኢትዮጵ",
-    "source": "Fana Media",
-    "publishedAt": "Mon, 14 Dec 2026 16:23:36 +0000"
+    "title": "PM Abiy Entrusts Young Ethiopians with Bridging Technology and Traditional Professions",
+    "summary": "Addis Ababa, December 16, 2026 (FMC) – The growing use of artificial intelligence and automated systems in agriculture is changing not only how food is produced but also the skills required of those working in the sector, Prime Minister Abiy Ahmed (PhD) has sa",
+    "source": "FBC English",
+    "publishedAt": "Wed, 16 Dec 2026 09:15:11 +0000"
   },
   {
-    "title": "የሥልጣኔ ማሳያው የከረዩ ኦሮሞ ገዳ ሥርዓትና የባሊ ሥልጣን ርክክብ",
-    "summary": "አዲስ አበባ፣ ታህሣሥ 5፣ 2019 (ኤፍ ኤም ሲ) ባሕሉና የዕለት ተዕለት አኗኗሩ ከተፈጥሮ የተቆራኘው፣ በአርብቶ አደርነት በሚኖረው የከረዩ ኦሮሞ ጠንካራ የማህበረሰብ ትሥሥርን ጠብቆ በማቆየት ይታወቃል። በገዳ ሥርዓት የሚተዳደረው የከረዩ ኦሮሞ የጎባና የቡታ ሥነ-ሥርዓቶች በስልጣን ላይ ያለው የገዳ ትውልድ ለቀጣዩ ተረካቢ ትውልድ ሥልጣን ለማስረከብ ዝግጅት የሚያደርግበትና ባህላዊ ትውፊቱን የሚያድስበት ነው። ",
-    "source": "Fana Media",
-    "publishedAt": "Mon, 14 Dec 2026 15:37:55 +0000"
+    "title": "How Is Drone Technology Transforming Ethiopia’s Mineral Exploration?",
+    "summary": "Addis Ababa, December 16, 2026 (FMC) – Prime Minister Abiy Ahmed (PhD) has highlighted the role of drone technology in accelerating mineral exploration in Ethiopia, explaining how aerial surveys and data collection are helping identify the locations and scale ",
+    "source": "FBC English",
+    "publishedAt": "Wed, 16 Dec 2026 09:09:06 +0000"
   },
   {
-    "title": "አርቲስት ዮናስ ጌታቸው ከዚህ ዓለም በሞት ተለየ",
-    "summary": "አዲስ አበባ፣ ታሕሣሥ 5፣ 2019 (ኤፍ ኤም ሲ) አርቲስት ዮናስ ጌታቸው ባጋጠመው ድንገተኛ ሕመም በዛሬው ዕለት ከዚህ ዓለም በሞት ተለይቷል። በበርካታ የአማርኛ ፊልሞች፣ የመድረክ ቴአትሮችና ተከታታይ ድራማዎች ላይ በተጫወታቸው ገጸ-ባሕርያት የሚታወቀው አርቲስት ዮናስ ጌታቸው ዛሬ ሕይወቱ አልፏል። አርቲስቱ ባጋጠመው ድንገተኛ ሕመም ምክንያት ዛሬ ረፋድ 5:00 ሰዓት አካባቢ ሕይወቱ ማለፉን ከወዳጆቹ ያገኘነው",
+    "title": "ኦፕን ኤአይ ኮምፒውተርን በድምጽ መቆጣጠር የሚያስችል መተግበሪያ ይፋ አደረገ",
+    "summary": "አዲስ አበባ፣ ታህሳስ 7፣ 2019 (ኤፍ ኤም ሲ) ኦፕን ኤአይ ተጠቃሚዎች የኮምፒውተራቸውን ተግባራት በድምፅ ትዕዛዝ እንዲያከናውኑ የሚያስችል “Skydive” የተሰኘ አዲስ የሰው ሠራሽ አስተውሎት (AI) መተግበሪያ ይፋ አድርጓል። መተግበሪያው ኢሜይሎችን መክፈት፣ የቀጠሮ ሰዓቶችን ማስተካከል እና የ3D ሞዴሎችን መንደፍ የመሳሰሉ ሥራዎችን ሲያከናውን የሚያሳይ ተንቀሳቃሽ ምስልም አብሮ ተለቋል። ኩባንያው እንዳስ",
     "source": "Fana Media",
-    "publishedAt": "Mon, 14 Dec 2026 14:27:57 +0000"
+    "publishedAt": "Wed, 16 Dec 2026 08:54:38 +0000"
   },
   {
-    "title": "የተፈጥሮ ሀብትን በመጠበቅ ለዘላቂ የቱሪዝም ልማት የማዋል ጥረት ተጠናክሮ ይቀጥላል – ወ/ሮ ዓለሚቱ ኡሞድ",
-    "summary": "አዲስ አበባ፣ ታሕሣሥ 5፣ 2019 (ኤፍ ኤም ሲ) በጋምቤላ ክልል ያለውን እምቅ የተፈጥሮ ሀብት በመጠበቅ ለዘላቂ የቱሪዝም ልማት ለማዋል የተጀመረው ጥረት ተጠናክሮ ይቀጥላል አሉ የክልሉ ርዕሰ መስተዳድር ዓለሚቱ ኡሞድ፡፡ 39ኛው ዓለም አቀፍ የቱሪዝም ቀን በክልል ደረጃ በጋምቤላ ከተማ እየተከበረ ይገኛል። ርዕሰ መስተዳድሯ በወቅቱ እንዳሉት፥ የመደመር መንግሥት ለቱሪዝም ልማት በሰጠው ልዩ ትኩረት ዘርፉ ከፍተኛ",
-    "source": "Fana Media",
-    "publishedAt": "Mon, 14 Dec 2026 11:20:28 +0000"
+    "title": "PM Abiy Sees Precision Farming as Key to Expanding Ethiopia’s Food Production",
+    "summary": "Addis Ababa, December 16, 2026 (FMC) – Prime Minister Abiy Ahmed (PhD) has emphasized the potential of precision farming to expand Ethiopia’s food production, highlighting the need to increase agricultural output while making more efficient use of limited land",
+    "source": "FBC English",
+    "publishedAt": "Wed, 16 Dec 2026 08:53:39 +0000"
   },
   {
-    "title": "ሜታ በዋትስአፕ፣ ፌስቡክ እና ኢንስታግራም ላይ አጋጥሞ የነበረው የአገልግሎት መቋረጥ መፈታቱን አስታወቀ",
-    "summary": "አዲስ አበባ፣ ታሕሣሥ 5፣ 2019 (ኤፍ ኤም ሲ) ሜታ ዋትስአፕ፣ ፌስቡክ እና ኢንስታግራምን ጨምሮ በተለያዩ መተግበሪያ አጋጥሞ የነበረው የአገልግሎት መቋረጥ ችግር መፈታቱን አስታውቋል። ኩባንያው ይህንን ያለው አንዳንድ ተጠቃሚዎች አገልግሎቶቹን ለማግኘት መቸገራቸውን ካመነ ከሰዓታት በኋላ ነው። የኩባንያው የሁኔታ መከታተያ ድረ-ገጽ ከፍተኛ መስተጓጎል ታይቶባቸው የነበሩ አካባቢዎች አሁን ላይ ችግሩ እንደተፈታላ",
-    "source": "Fana Media",
-    "publishedAt": "Mon, 14 Dec 2026 11:09:14 +0000"
+    "title": "Ethiopia to Begin Construction of Electricity Substations in Nine Towns in January",
+    "summary": "Addis Ababa, December 16, 2026 (FMC) – Ethiopia will begin construction of electricity substations in nine towns in January 2027, in a major infrastructure initiative aimed at improving power supply and strengthening electricity distribution capacity in the to",
+    "source": "FBC English",
+    "publishedAt": "Wed, 16 Dec 2026 08:45:17 +0000"
   },
   {
-    "title": "ዘመናዊነትን ከማህበራዊ ኃላፊነት ጋር ያጣመረችው አዲስ አበባ",
-    "summary": "አዲስ አበባ፣ ታህሣሥ 5፣ 2019 (ኤፍ ኤም ሲ) አዲስ አበባ የከተማዋን ሁለንተናዊ እድገት፣ ዓለም አቀፋዊ ተወዳዳሪነትና የዜጎችን የኑሮ ደረጃ የሚያሻሽሉ ዘርፈ ብዙ ስራዎችን እየሰራች ትገኛለች፡፡ ከዓለም አቀፍ መድረኮች አንስቶ እስከ ዘመናዊ የትራንስፖርት መሠረተ ልማት ፍተሻ እንዲሁም የዜጎችን ክብር እስከሚያስጠብቁ ሰብዓዊ ድጋፎች ድረስ መዲናዋ በፈጣን የለውጥ ምዕራፍ ላይ እንደምትገኝ የሚያመላክቱ ተጨባጭ",
+    "title": "ፔንታጎን ለሰው ሰራሽ አስተውሎት ልማት ተጨማሪ 50 ቢሊዮን ዶላር ጠየቀ",
+    "summary": "አዲስ አበባ፣ ታህሳስ 7፣ 2019 (ኤፍ ኤም ሲ) የአሜሪካው የመከላከያ ሚኒስቴር ፔንታጎን የሰው ሰራሽ አስተውሎት የኮምፒውቲንግ አቅሙን ለማስፋፋት ተጨማሪ 50 ቢሊዮን ዶላር በጀት መጠየቁ ተሰማ፡፡ የቀረበው ተጨማሪ የገንዘብ ጥያቄ በዋናነት ሰው ሰራሽ አስተውሎትን በወታደራዊ ዘመቻዎች፣ በመረጃ ማሰባሰብና ትንተና ስራዎች ውስጥ ለማካተት የሚያስፈልገውን የኮምፒውቲንግ አቅም ለማሳደግ እንደሆነ ነው የተገለጸው፡፡",
     "source": "Fana Media",
-    "publishedAt": "Mon, 14 Dec 2026 10:57:21 +0000"
+    "publishedAt": "Wed, 16 Dec 2026 08:26:30 +0000"
   }
 ];
