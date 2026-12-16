@@ -3,6 +3,54 @@ export type NewsItem = { title: string; summary: string; source: string; publish
 
 export const latestNews: NewsItem[] = [
   {
+    "title": "🇪🇹🇷🇺 Ethiopia and Russia Review Cooperation on Nuclear Energy Development and Capacity Building",
+    "summary": "Addis Ababa, December 16, 2026 (FMC) – Ethiopia and Russia have reviewed progress in their bilateral cooperation on nuclear energy development, with a focus on skills training, public awareness and the assessment and enhancement of nuclear infrastructure. The ",
+    "source": "FBC English",
+    "publishedAt": "Wed, 16 Dec 2026 17:25:26 +0000"
+  },
+  {
+    "title": "AI Can Boost Agricultural Productivity and Cut Costs: Agricultural Researcher",
+    "summary": "Addis Ababa, December 16, 2026 (FMC) – Artificial intelligence is creating new opportunities to increase agricultural productivity by improving the management of production resources, supporting advanced cultivation methods and reducing operational costs, Ethi",
+    "source": "FBC English",
+    "publishedAt": "Wed, 16 Dec 2026 14:53:59 +0000"
+  },
+  {
+    "title": "Ethiopia Targets More Than 4.45 Million Hectares for Dry-Season Irrigated Wheat Production",
+    "summary": "Addis Ababa, December 16, 2026 (FMC) – Ethiopia is targeting the cultivation of more than 4.45 million hectares of land under its current dry-season irrigated wheat production campaign, as the country expands efforts to increase agricultural output beyond the ",
+    "source": "FBC English",
+    "publishedAt": "Wed, 16 Dec 2026 14:30:24 +0000"
+  },
+  {
+    "title": "Mekelle Mayor Pledges Closer Oversight to Keep Urban Corridor Project on Schedule",
+    "summary": "Addis Ababa, December 16, 2026 (FMC) – Mekelle City Mayor Shishay Amare (PhD) has pledged intensified monitoring and administrative support to ensure the city’s ongoing urban corridor development project is completed on schedule, as Mekelle joins Ethiopia’s wi",
+    "source": "FBC English",
+    "publishedAt": "Wed, 16 Dec 2026 14:23:59 +0000"
+  },
+  {
+    "title": "Ethiopia’s Constitutional Amendment Strengthens Legality and National Unity: Political Science Researcher",
+    "summary": "Addis Ababa, December 16, 2026 (FMC) — Ethiopia’s constitutional amendment has strengthened the legal foundations of governance and national unity by building on existing constitutional principles while correcting provisions that no longer reflect the country’",
+    "source": "FBC English",
+    "publishedAt": "Wed, 16 Dec 2026 14:16:40 +0000"
+  },
+  {
+    "title": "Who Leads Ethiopia Tomorrow? Constitutional Reform and the Question of Generational Succession",
+    "summary": "Addis Ababa, December 16, 2026 (FMC) — No constitutional order can determine in advance who will lead a country decades from now. It can, however, establish the rules under which leadership changes, define the institutions that remain in place through politica",
+    "source": "FBC English",
+    "publishedAt": "Wed, 16 Dec 2026 14:10:47 +0000"
+  },
+  {
+    "title": "Land, Ownership and Economic Development: Examining the Changes to Ethiopia’s Constitutional Property Framework",
+    "summary": "Addis Ababa, December 16, 2026 (FMC) — Land is more than an economic asset in Ethiopia. It is central to the livelihoods of rural communities, the country’s agricultural production, the expansion of investment and the relationship between citizens and the stat",
+    "source": "FBC English",
+    "publishedAt": "Wed, 16 Dec 2026 14:02:59 +0000"
+  },
+  {
+    "title": "Ethiopia and Algeria Explore Opportunities for Military Cooperation Through Institutional Engagement",
+    "summary": "Addis Ababa, December 16, 2026 (FMC) – Ethiopia and Algeria are looking to strengthen their military ties through institutional engagement and the exchange of professional experiences. This effort builds on their long-standing relationship, which is rooted in ",
+    "source": "FBC English",
+    "publishedAt": "Wed, 16 Dec 2026 13:40:29 +0000"
+  },
+  {
     "title": "Ethiopia’s Ruling Prosperity Party Proposes Joint Leadership Training Initiative with African Political Institution",
     "summary": "Addis Ababa, December 16, 2026 (FMC) – Ethiopia’s ruling Prosperity Party has proposed closer institutional cooperation between the Mwalimu Julius Nyerere Leadership School and Ethiopia’s Africa Leadership Excellence Academy (AFLEX) to advance joint leadership",
     "source": "FBC English",
@@ -15,58 +63,10 @@ export const latestNews: NewsItem[] = [
     "publishedAt": "Wed, 16 Dec 2026 10:48:24 +0000"
   },
   {
-    "title": "Ethiopia’s Agricultural Transformation Advancing Towards Year-Round Production – Deputy PM",
-    "summary": "Addis Ababa, December 16, 2026(FMC) – Ethiopia is making progress in shifting its agricultural sector from dependence on seasonal rainfall towards year-round production through expanding irrigation, mechanization and improved farming systems, Deputy Prime Mini",
-    "source": "FBC English",
-    "publishedAt": "Wed, 16 Dec 2026 10:05:37 +0000"
-  },
-  {
-    "title": "BRICS Strategic Resource Reserve Initiative Could Open New Opportunities for Ethiopia and Africa",
-    "summary": "Addis Ababa, December 15, 2026 – (FMC) A proposal to establish joint strategic resource reserves among BRICS and Shanghai Cooperation Organisation (SCO) member states could create new opportunities for Ethiopia and Africa to strengthen food security, improve e",
-    "source": "FBC English",
-    "publishedAt": "Wed, 16 Dec 2026 09:50:27 +0000"
-  },
-  {
-    "title": "Ethio telecom Launches International Virtual Prepaid Card and ‘Pay Local’ Digital Payment Service",
-    "summary": "Addis Ababa, December 16, 2026 (FMC) – Ethio telecom has launched an international virtual prepaid card and a digital payment service known as Mastercard Pay Local, in partnership with Mastercard and Dashen Bank, expanding digital payment options for traveller",
-    "source": "FBC English",
-    "publishedAt": "Wed, 16 Dec 2026 09:43:40 +0000"
-  },
-  {
-    "title": "Special Operations Command Reaffirms Mission to Safeguard Ethiopia’s National Interests",
-    "summary": "Addis Ababa, December 16, 2026 (FMC) – Ethiopia’s Special Operations Command is carrying out its assigned missions across all areas of deployment, with a focus on maintaining national peace, safeguarding national interests and supporting the country’s developm",
-    "source": "FBC English",
-    "publishedAt": "Wed, 16 Dec 2026 09:34:40 +0000"
-  },
-  {
-    "title": "PM Abiy Entrusts Young Ethiopians with Bridging Technology and Traditional Professions",
-    "summary": "Addis Ababa, December 16, 2026 (FMC) – The growing use of artificial intelligence and automated systems in agriculture is changing not only how food is produced but also the skills required of those working in the sector, Prime Minister Abiy Ahmed (PhD) has sa",
-    "source": "FBC English",
-    "publishedAt": "Wed, 16 Dec 2026 09:15:11 +0000"
-  },
-  {
-    "title": "How Is Drone Technology Transforming Ethiopia’s Mineral Exploration?",
-    "summary": "Addis Ababa, December 16, 2026 (FMC) – Prime Minister Abiy Ahmed (PhD) has highlighted the role of drone technology in accelerating mineral exploration in Ethiopia, explaining how aerial surveys and data collection are helping identify the locations and scale ",
-    "source": "FBC English",
-    "publishedAt": "Wed, 16 Dec 2026 09:09:06 +0000"
-  },
-  {
     "title": "ኦፕን ኤአይ ኮምፒውተርን በድምጽ መቆጣጠር የሚያስችል መተግበሪያ ይፋ አደረገ",
     "summary": "አዲስ አበባ፣ ታህሳስ 7፣ 2019 (ኤፍ ኤም ሲ) ኦፕን ኤአይ ተጠቃሚዎች የኮምፒውተራቸውን ተግባራት በድምፅ ትዕዛዝ እንዲያከናውኑ የሚያስችል “Skydive” የተሰኘ አዲስ የሰው ሠራሽ አስተውሎት (AI) መተግበሪያ ይፋ አድርጓል። መተግበሪያው ኢሜይሎችን መክፈት፣ የቀጠሮ ሰዓቶችን ማስተካከል እና የ3D ሞዴሎችን መንደፍ የመሳሰሉ ሥራዎችን ሲያከናውን የሚያሳይ ተንቀሳቃሽ ምስልም አብሮ ተለቋል። ኩባንያው እንዳስ",
     "source": "Fana Media",
     "publishedAt": "Wed, 16 Dec 2026 08:54:38 +0000"
-  },
-  {
-    "title": "PM Abiy Sees Precision Farming as Key to Expanding Ethiopia’s Food Production",
-    "summary": "Addis Ababa, December 16, 2026 (FMC) – Prime Minister Abiy Ahmed (PhD) has emphasized the potential of precision farming to expand Ethiopia’s food production, highlighting the need to increase agricultural output while making more efficient use of limited land",
-    "source": "FBC English",
-    "publishedAt": "Wed, 16 Dec 2026 08:53:39 +0000"
-  },
-  {
-    "title": "Ethiopia to Begin Construction of Electricity Substations in Nine Towns in January",
-    "summary": "Addis Ababa, December 16, 2026 (FMC) – Ethiopia will begin construction of electricity substations in nine towns in January 2027, in a major infrastructure initiative aimed at improving power supply and strengthening electricity distribution capacity in the to",
-    "source": "FBC English",
-    "publishedAt": "Wed, 16 Dec 2026 08:45:17 +0000"
   },
   {
     "title": "ፔንታጎን ለሰው ሰራሽ አስተውሎት ልማት ተጨማሪ 50 ቢሊዮን ዶላር ጠየቀ",
