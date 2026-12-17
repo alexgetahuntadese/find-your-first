@@ -3,6 +3,30 @@ export type NewsItem = { title: string; summary: string; source: string; publish
 
 export const latestNews: NewsItem[] = [
   {
+    "title": "የተሻገረ ገጠር፤ ለበለፀገች ሀገር",
+    "summary": "አዲስ አበባ፣ ታህሳስ 7፣ 2019 (ኤፍ ኤም ሲ) የአንዲት ሀገር ዕድገት መለኪያ በዋና ከተማዋና በውስጧ በተገነቡ መሠረተ ልማቶች ብቻ የሚወሰን አይደለም፤ ይልቁንም አብዛኛውን የሀገሪቱን ክፍል በሚሸፍነው የገጠሩ መንደር ነዋሪ አርሶ አደር ቤት ውስጥ በሚታየው ብርሃንና በተለወጠው ሕይወት ጭምር እንጂ። ቀደም ባሉት ጊዜያት ገጠር ሲባል በበሬ ትከሻ የሚታረስ መሬት፣ ከእጅ ወደ አፍ የሆነ ኑሮ እንዲሁም ከመሠረተ",
+    "source": "Fana Media",
+    "publishedAt": "Thu, 17 Dec 2026 06:17:24 +0000"
+  },
+  {
+    "title": "ለኮፕ32 ጉባኤ የኢትዮጵያ ዝግጁነት",
+    "summary": "አዲስ አበባ፣ ታህሳስ 8፣ 2019 (ኤፍ ኤም ሲ) ኢትዮጵያ በአረንጓዴ ልማት ሥራዎቿ ለአየር ንብረት እያበረከተችው ያለው አስተዋፅኦ ከፍተኛ ነው፡፡ ባለፉት 8 ዓመታት ብቻ ከ56 ቢሊየን በላይ ችግኞችን የተከለችበትን የአረንጓዴ ዐሻራ መርሐ ግብር ጨምሮ በርካታ ተጨባጭ ተግባራትን አከናውናለች፡፡ ይህም በአንድ በኩል የአየር ንብረት ለውጥ ተጽዕኖን በመቋቋም ረገድ ከፍተኛ አስተዋጽኦ እያበረከተ ሲሆን፤ በሌላ በኩ",
+    "source": "Fana Media",
+    "publishedAt": "Thu, 17 Dec 2026 06:14:32 +0000"
+  },
+  {
+    "title": "ለጨርቃ ጨርቅ ፋብሪካዎች ግብዓት የሚሆነው የጥጥ ልማት ፕሮጀክት ጥሩ ጅማሮ ላይ ይገኛል – ጠቅላይ ሚኒስትር ዐቢይ (ዶ/ር)",
+    "summary": "አዲስ አበባ፣ ታሕሣሥ 8፣ 2019 (ኤፍ ኤም ሲ) በኢንዱስትሪ ፓርኮቻችን ለገነባናቸው የጨርቃ ጨርቅ ማምረቻ ፋብሪካዎች ግብዓት የሚሆነው የጥጥ ልማት ፕሮጀክት ጥሩ ጅማሮ ላይ ይገኛል አሉ ጠቅላይ ሚኒስትር ዐቢይ (ዶ/ር)። ጠቅላይ ሚኒስትሩ በማህበራዊ ትስስር ገጻቸው ባስተላለፉት መልዕክት፤ ሐብታችንን ወደ ብሔራዊ አቅም በመለወጥ ስራችን፤ ‎በምግብ ራሳችንን የመቻልን ያህል፣ የምንለብሰውንም በሀገር ውስጥ ማምረ",
+    "source": "Fana Media",
+    "publishedAt": "Thu, 17 Dec 2026 05:46:58 +0000"
+  },
+  {
+    "title": "የምርጫ ስርዓቱ ማሻሻያ ዴሞክራሲ እና ስልጡን የፖለቲካ ባህል እንዲልቅ ያደርጋል – አቶ ኦርዲን በድሪ",
+    "summary": "አዲስ አበባ፣ ታሕሣሥ 8፣ 2019 (ኤፍ ኤም ሲ) በሕገ መንግሥቱ ማሻሻያ የምርጫ ስርዓቱ ላይ የተደረገው ማሻሻያ በሀገራችን የዴሞክራሲ ስርዓት እና ስልጡን የፖለቲካ ባህል እንዲልቅ የሚያደርግ ነው አሉ የሀረሪ ክልል ርዕሰ መስተዳድር ኦርዲን በድሪ። አቶ ኦርዲን በድሪ የሕገ መንግሥት ማሻሻያን በተመለከተ በሰጡት መግለጫ፤ የምርጫ ስርዓቱ ላይ የተደረገው ማሻሻያ ከአብላጫ ድምፅ ባሻገር ተመጣጣኝ ውክልናንም ተግባ",
+    "source": "Fana Media",
+    "publishedAt": "Thu, 17 Dec 2026 05:40:05 +0000"
+  },
+  {
     "title": "🇪🇹🇷🇺 Ethiopia and Russia Review Cooperation on Nuclear Energy Development and Capacity Building",
     "summary": "Addis Ababa, December 16, 2026 (FMC) – Ethiopia and Russia have reviewed progress in their bilateral cooperation on nuclear energy development, with a focus on skills training, public awareness and the assessment and enhancement of nuclear infrastructure. The ",
     "source": "FBC English",
@@ -45,33 +69,9 @@ export const latestNews: NewsItem[] = [
     "publishedAt": "Wed, 16 Dec 2026 14:02:59 +0000"
   },
   {
-    "title": "Ethiopia and Algeria Explore Opportunities for Military Cooperation Through Institutional Engagement",
-    "summary": "Addis Ababa, December 16, 2026 (FMC) – Ethiopia and Algeria are looking to strengthen their military ties through institutional engagement and the exchange of professional experiences. This effort builds on their long-standing relationship, which is rooted in ",
-    "source": "FBC English",
-    "publishedAt": "Wed, 16 Dec 2026 13:40:29 +0000"
-  },
-  {
-    "title": "Ethiopia’s Ruling Prosperity Party Proposes Joint Leadership Training Initiative with African Political Institution",
-    "summary": "Addis Ababa, December 16, 2026 (FMC) – Ethiopia’s ruling Prosperity Party has proposed closer institutional cooperation between the Mwalimu Julius Nyerere Leadership School and Ethiopia’s Africa Leadership Excellence Academy (AFLEX) to advance joint leadership",
-    "source": "FBC English",
-    "publishedAt": "Wed, 16 Dec 2026 11:05:23 +0000"
-  },
-  {
-    "title": "From 1.5 Billion Voices to COP32: Ethiopia Poised to Turn Global Climate Call into Action",
-    "summary": "Addis Ababa, December 16, 2026 (FMC) – As climate pressures intensify across the globe, a growing international campaign calling for 1.5 billion voices to defend the 1.5°C climate target is drawing attention to Ethiopia’s upcoming role as host of COP32, placin",
-    "source": "FBC English",
-    "publishedAt": "Wed, 16 Dec 2026 10:48:24 +0000"
-  },
-  {
-    "title": "ኦፕን ኤአይ ኮምፒውተርን በድምጽ መቆጣጠር የሚያስችል መተግበሪያ ይፋ አደረገ",
-    "summary": "አዲስ አበባ፣ ታህሳስ 7፣ 2019 (ኤፍ ኤም ሲ) ኦፕን ኤአይ ተጠቃሚዎች የኮምፒውተራቸውን ተግባራት በድምፅ ትዕዛዝ እንዲያከናውኑ የሚያስችል “Skydive” የተሰኘ አዲስ የሰው ሠራሽ አስተውሎት (AI) መተግበሪያ ይፋ አድርጓል። መተግበሪያው ኢሜይሎችን መክፈት፣ የቀጠሮ ሰዓቶችን ማስተካከል እና የ3D ሞዴሎችን መንደፍ የመሳሰሉ ሥራዎችን ሲያከናውን የሚያሳይ ተንቀሳቃሽ ምስልም አብሮ ተለቋል። ኩባንያው እንዳስ",
+    "title": "ኢትዮጵያ በስንዴ ምርት ያስመዘገበችው ውጤት አፍሪካ ዜጎቿን በራሷ አቅም መመገብ እንደምትችል ማሳያ ነው",
+    "summary": "አዲስ አበባ፣ ታሕሳስ 7፣ 2019 (ኤፍ ኤም ሲ) ኢትዮጵያ በስንዴ ምርት ያስመዘገበችው ውጤት አፍሪካ ዜጎቿን በራሷ አቅም መመገብ እንደምትችል ማሳያ ነው አሉ የብሔራዊ ስትራቴጂ ሚኒስትር በረከት ፍስሐጽዮን፡፡ የአፍሪካ ኅብረት የእርስ በርስ መገማገሚያ መድረክ ልዑካን ቡድን በኦሮሚያ፣ በአማራ፣ በሲዳማ፣ በደቡብ ምዕራብ ኢትዮጵያ እና በሶማሌ ክልሎች እንዲሁም በአዲስ አበባ ከተማ አስተዳደር የመስክ ምልከታ አድ",
     "source": "Fana Media",
-    "publishedAt": "Wed, 16 Dec 2026 08:54:38 +0000"
-  },
-  {
-    "title": "ፔንታጎን ለሰው ሰራሽ አስተውሎት ልማት ተጨማሪ 50 ቢሊዮን ዶላር ጠየቀ",
-    "summary": "አዲስ አበባ፣ ታህሳስ 7፣ 2019 (ኤፍ ኤም ሲ) የአሜሪካው የመከላከያ ሚኒስቴር ፔንታጎን የሰው ሰራሽ አስተውሎት የኮምፒውቲንግ አቅሙን ለማስፋፋት ተጨማሪ 50 ቢሊዮን ዶላር በጀት መጠየቁ ተሰማ፡፡ የቀረበው ተጨማሪ የገንዘብ ጥያቄ በዋናነት ሰው ሰራሽ አስተውሎትን በወታደራዊ ዘመቻዎች፣ በመረጃ ማሰባሰብና ትንተና ስራዎች ውስጥ ለማካተት የሚያስፈልገውን የኮምፒውቲንግ አቅም ለማሳደግ እንደሆነ ነው የተገለጸው፡፡",
-    "source": "Fana Media",
-    "publishedAt": "Wed, 16 Dec 2026 08:26:30 +0000"
+    "publishedAt": "Wed, 16 Dec 2026 13:45:29 +0000"
   }
 ];
