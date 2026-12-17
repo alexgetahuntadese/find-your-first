@@ -3,6 +3,60 @@ export type NewsItem = { title: string; summary: string; source: string; publish
 
 export const latestNews: NewsItem[] = [
   {
+    "title": "Tigray Caretaker Administration Making Progress in Restoring Government Institutions – Aregawi Berhe",
+    "summary": "Addis Ababa, December 17, 2026 (FMC) – The Tigray Regional State caretaker administration is making encouraging efforts to restore damaged government institutions, promote peace and sustain development activities, according to Aregawi Berhe (Ph.D.), Chairman o",
+    "source": "FBC English",
+    "publishedAt": "Thu, 17 Dec 2026 14:50:53 +0000"
+  },
+  {
+    "title": "Amhara Regional President Says Constitutional Amendment Addresses Longstanding Public Demands",
+    "summary": "Addis Ababa, December 17, 2026 (FMC) – Amhara Regional State President Arega Kebede has described Ethiopia’s constitutional amendment as an outcome of broad public participation that addresses longstanding demands and seeks to strengthen national unity, peace ",
+    "source": "FBC English",
+    "publishedAt": "Thu, 17 Dec 2026 14:23:43 +0000"
+  },
+  {
+    "title": "Ethiopia and UK Explore Closer Parliamentary Cooperation, with Focus on Healthcare",
+    "summary": "Addis Ababa, December 17, 2026(FMC) – Ethiopia and the United Kingdom have discussed ways to strengthen parliamentary cooperation, particularly in healthcare, social development and other areas of shared interest. The discussions brought together the Standing ",
+    "source": "FBC English",
+    "publishedAt": "Thu, 17 Dec 2026 13:24:08 +0000"
+  },
+  {
+    "title": "Ethiopia Explores Expanded Strawberry Exports to UK, European Markets",
+    "summary": "Addis Ababa, December 17, 2026(FMC) – Ethiopia is exploring opportunities to expand exports of locally grown strawberries to the United Kingdom and wider European markets through improved air-cargo transportation and logistical cooperation with Ethiopian Airli",
+    "source": "FBC English",
+    "publishedAt": "Thu, 17 Dec 2026 13:13:21 +0000"
+  },
+  {
+    "title": "Ethiopia Establishes National Technical Team to Strengthen Transboundary Water Diplomacy",
+    "summary": "Addis Ababa, December 17, 2026 (FMC) – Ethiopia has established a National Technical Team under the Ministry of Water and Energy to safeguard its legal rights and national interests in transboundary water resources, promote equitable and reasonable water use, ",
+    "source": "FBC English",
+    "publishedAt": "Thu, 17 Dec 2026 12:39:14 +0000"
+  },
+  {
+    "title": "Ethiopia Advances AI Ambitions to Strengthen Digital Sovereignty, Position Africa for Technological Leadership",
+    "summary": "Addis Ababa, December 17, 2026 (FMC) – Ethiopia is advancing its artificial intelligence (AI) capabilities as part of its broader Digital Ethiopia 2030 strategy, seeking to accelerate national development, strengthen data sovereignty and contribute to Africa’s",
+    "source": "FBC English",
+    "publishedAt": "Thu, 17 Dec 2026 12:16:00 +0000"
+  },
+  {
+    "title": "NEDAMCO AFRICA Eyes New Investment Opportunities in Ethiopia Through US Tech Partnerships",
+    "summary": "Addis Ababa, December 17, 2026(FMC) – NEDAMCO AFRICA is exploring opportunities to expand its investment engagement in Ethiopia through potential partnerships with major US technology companies, seeking to channel technology-driven collaboration into impactful",
+    "source": "FBC English",
+    "publishedAt": "Thu, 17 Dec 2026 12:01:46 +0000"
+  },
+  {
+    "title": "Ethiopia Aims to Boost Climate action, Tourism as it Hosts COP32",
+    "summary": "Addis Ababa, December 17, 2026 (FMC) – Ethiopia hopes to use its role as host of the 32nd session of the United Nations Climate Change Conference (COP32) to further promote environmental collaboration and attract foreign investment. Building on its own environ",
+    "source": "FBC English",
+    "publishedAt": "Thu, 17 Dec 2026 11:50:41 +0000"
+  },
+  {
+    "title": "Ethiopia Seeks to Strengthen National Sovereignty Through Domestic Production – PM Abiy",
+    "summary": "Addis Ababa, December 17, 2026 (FMC) – Prime Minister Abiy Ahmed has underscored Ethiopia’s ambition to strengthen national sovereignty by expanding domestic production in the clothing, food and pharmaceutical sectors, emphasizing the importance of producing l",
+    "source": "FBC English",
+    "publishedAt": "Thu, 17 Dec 2026 11:40:18 +0000"
+  },
+  {
     "title": "የተሻገረ ገጠር፤ ለበለፀገች ሀገር",
     "summary": "አዲስ አበባ፣ ታህሳስ 7፣ 2019 (ኤፍ ኤም ሲ) የአንዲት ሀገር ዕድገት መለኪያ በዋና ከተማዋና በውስጧ በተገነቡ መሠረተ ልማቶች ብቻ የሚወሰን አይደለም፤ ይልቁንም አብዛኛውን የሀገሪቱን ክፍል በሚሸፍነው የገጠሩ መንደር ነዋሪ አርሶ አደር ቤት ውስጥ በሚታየው ብርሃንና በተለወጠው ሕይወት ጭምር እንጂ። ቀደም ባሉት ጊዜያት ገጠር ሲባል በበሬ ትከሻ የሚታረስ መሬት፣ ከእጅ ወደ አፍ የሆነ ኑሮ እንዲሁም ከመሠረተ",
     "source": "Fana Media",
@@ -19,59 +73,5 @@ export const latestNews: NewsItem[] = [
     "summary": "አዲስ አበባ፣ ታሕሣሥ 8፣ 2019 (ኤፍ ኤም ሲ) በኢንዱስትሪ ፓርኮቻችን ለገነባናቸው የጨርቃ ጨርቅ ማምረቻ ፋብሪካዎች ግብዓት የሚሆነው የጥጥ ልማት ፕሮጀክት ጥሩ ጅማሮ ላይ ይገኛል አሉ ጠቅላይ ሚኒስትር ዐቢይ (ዶ/ር)። ጠቅላይ ሚኒስትሩ በማህበራዊ ትስስር ገጻቸው ባስተላለፉት መልዕክት፤ ሐብታችንን ወደ ብሔራዊ አቅም በመለወጥ ስራችን፤ ‎በምግብ ራሳችንን የመቻልን ያህል፣ የምንለብሰውንም በሀገር ውስጥ ማምረ",
     "source": "Fana Media",
     "publishedAt": "Thu, 17 Dec 2026 05:46:58 +0000"
-  },
-  {
-    "title": "የምርጫ ስርዓቱ ማሻሻያ ዴሞክራሲ እና ስልጡን የፖለቲካ ባህል እንዲልቅ ያደርጋል – አቶ ኦርዲን በድሪ",
-    "summary": "አዲስ አበባ፣ ታሕሣሥ 8፣ 2019 (ኤፍ ኤም ሲ) በሕገ መንግሥቱ ማሻሻያ የምርጫ ስርዓቱ ላይ የተደረገው ማሻሻያ በሀገራችን የዴሞክራሲ ስርዓት እና ስልጡን የፖለቲካ ባህል እንዲልቅ የሚያደርግ ነው አሉ የሀረሪ ክልል ርዕሰ መስተዳድር ኦርዲን በድሪ። አቶ ኦርዲን በድሪ የሕገ መንግሥት ማሻሻያን በተመለከተ በሰጡት መግለጫ፤ የምርጫ ስርዓቱ ላይ የተደረገው ማሻሻያ ከአብላጫ ድምፅ ባሻገር ተመጣጣኝ ውክልናንም ተግባ",
-    "source": "Fana Media",
-    "publishedAt": "Thu, 17 Dec 2026 05:40:05 +0000"
-  },
-  {
-    "title": "🇪🇹🇷🇺 Ethiopia and Russia Review Cooperation on Nuclear Energy Development and Capacity Building",
-    "summary": "Addis Ababa, December 16, 2026 (FMC) – Ethiopia and Russia have reviewed progress in their bilateral cooperation on nuclear energy development, with a focus on skills training, public awareness and the assessment and enhancement of nuclear infrastructure. The ",
-    "source": "FBC English",
-    "publishedAt": "Wed, 16 Dec 2026 17:25:26 +0000"
-  },
-  {
-    "title": "AI Can Boost Agricultural Productivity and Cut Costs: Agricultural Researcher",
-    "summary": "Addis Ababa, December 16, 2026 (FMC) – Artificial intelligence is creating new opportunities to increase agricultural productivity by improving the management of production resources, supporting advanced cultivation methods and reducing operational costs, Ethi",
-    "source": "FBC English",
-    "publishedAt": "Wed, 16 Dec 2026 14:53:59 +0000"
-  },
-  {
-    "title": "Ethiopia Targets More Than 4.45 Million Hectares for Dry-Season Irrigated Wheat Production",
-    "summary": "Addis Ababa, December 16, 2026 (FMC) – Ethiopia is targeting the cultivation of more than 4.45 million hectares of land under its current dry-season irrigated wheat production campaign, as the country expands efforts to increase agricultural output beyond the ",
-    "source": "FBC English",
-    "publishedAt": "Wed, 16 Dec 2026 14:30:24 +0000"
-  },
-  {
-    "title": "Mekelle Mayor Pledges Closer Oversight to Keep Urban Corridor Project on Schedule",
-    "summary": "Addis Ababa, December 16, 2026 (FMC) – Mekelle City Mayor Shishay Amare (PhD) has pledged intensified monitoring and administrative support to ensure the city’s ongoing urban corridor development project is completed on schedule, as Mekelle joins Ethiopia’s wi",
-    "source": "FBC English",
-    "publishedAt": "Wed, 16 Dec 2026 14:23:59 +0000"
-  },
-  {
-    "title": "Ethiopia’s Constitutional Amendment Strengthens Legality and National Unity: Political Science Researcher",
-    "summary": "Addis Ababa, December 16, 2026 (FMC) — Ethiopia’s constitutional amendment has strengthened the legal foundations of governance and national unity by building on existing constitutional principles while correcting provisions that no longer reflect the country’",
-    "source": "FBC English",
-    "publishedAt": "Wed, 16 Dec 2026 14:16:40 +0000"
-  },
-  {
-    "title": "Who Leads Ethiopia Tomorrow? Constitutional Reform and the Question of Generational Succession",
-    "summary": "Addis Ababa, December 16, 2026 (FMC) — No constitutional order can determine in advance who will lead a country decades from now. It can, however, establish the rules under which leadership changes, define the institutions that remain in place through politica",
-    "source": "FBC English",
-    "publishedAt": "Wed, 16 Dec 2026 14:10:47 +0000"
-  },
-  {
-    "title": "Land, Ownership and Economic Development: Examining the Changes to Ethiopia’s Constitutional Property Framework",
-    "summary": "Addis Ababa, December 16, 2026 (FMC) — Land is more than an economic asset in Ethiopia. It is central to the livelihoods of rural communities, the country’s agricultural production, the expansion of investment and the relationship between citizens and the stat",
-    "source": "FBC English",
-    "publishedAt": "Wed, 16 Dec 2026 14:02:59 +0000"
-  },
-  {
-    "title": "ኢትዮጵያ በስንዴ ምርት ያስመዘገበችው ውጤት አፍሪካ ዜጎቿን በራሷ አቅም መመገብ እንደምትችል ማሳያ ነው",
-    "summary": "አዲስ አበባ፣ ታሕሳስ 7፣ 2019 (ኤፍ ኤም ሲ) ኢትዮጵያ በስንዴ ምርት ያስመዘገበችው ውጤት አፍሪካ ዜጎቿን በራሷ አቅም መመገብ እንደምትችል ማሳያ ነው አሉ የብሔራዊ ስትራቴጂ ሚኒስትር በረከት ፍስሐጽዮን፡፡ የአፍሪካ ኅብረት የእርስ በርስ መገማገሚያ መድረክ ልዑካን ቡድን በኦሮሚያ፣ በአማራ፣ በሲዳማ፣ በደቡብ ምዕራብ ኢትዮጵያ እና በሶማሌ ክልሎች እንዲሁም በአዲስ አበባ ከተማ አስተዳደር የመስክ ምልከታ አድ",
-    "source": "Fana Media",
-    "publishedAt": "Wed, 16 Dec 2026 13:45:29 +0000"
   }
 ];
