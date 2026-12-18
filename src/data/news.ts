@@ -3,6 +3,30 @@ export type NewsItem = { title: string; summary: string; source: string; publish
 
 export const latestNews: NewsItem[] = [
   {
+    "title": "የሀዋሳ ከተማ የኮሪደር እና የሐይቅ ዳርቻ ልማት ፕሮጀክቶች በፍጥነትና በጥራት እየተከናወኑ ነው – መሳይ ኃይሉ (ዶ/ር)",
+    "summary": "አዲስ አበባ፣ ታህሣሥ 8፣ 2019 (ኤፍ ኤም ሲ) የሀዋሳ ከተማ የኮሪደር እና የሐይቅ ዳርቻ ልማት ፕሮጀክቶች በፍጥነትና በጥራት እየተከናወኑ ነው አሉ የሲዳማ ክልል ርዕሰ መስተዳድር መሳይ ኃይሉ (ዶ/ር)። ርዕሰ መስተዳድሩ በሀዋሳ ከተማ እየተከናወኑ ያሉ 5ኛው ዙር የኮሪደር ልማትና የሐይቅ ዳርቻ ልማት ፕሮጀክቶችን ጉብኝት አድርገዋል፡፡ መሳይ ኃይሉ (ዶ/ር) በወቅቱ ፕሮጀክቶቹ በተሻለ ጥራትና ፍጥነት እየተከ",
+    "source": "Fana Media",
+    "publishedAt": "Thu, 17 Dec 2026 17:58:25 +0000"
+  },
+  {
+    "title": "ለአበበች ጎበና ሆስፒታል የ6 ሚሊየን ብር የሕክምና መሣሪያዎች ድጋፍ ተደረገ",
+    "summary": "አዲስ አበባ፣ ታህሣሥ 8 ፣ 2019 (ኤፍ ኤም ሲ) ኢንጄንደር ሄልዝ ከአዲስ አበባ ከተማ አስተዳደር ጤና ቢሮ ጋር በመተባበር ለአበበች ጎበና እናቶችና ሕፃናት ሆስፒታል 6 ሚሊዮን ብር የሚያወጡ የሕክምና መሣሪያዎችን ድጋፍ አድርጓል። ድጋፉ ያለጊዜያቸው የሚወለዱና ዝቅተኛ ክብደት ያላቸው ሕፃናትን ሕይወት ለመታደግ የሚሰጠውን የካንጋሮ እናት እንክብካቤ (iKMC) አገልግሎት ለማጠናከር ያለመ ነው። ከተበረከቱት ",
+    "source": "Fana Media",
+    "publishedAt": "Thu, 17 Dec 2026 17:23:34 +0000"
+  },
+  {
+    "title": "የአዲስ አበባ የልማት እመርታ በዜጎች ኑሮ ተጨባጭ ለውጥ እየተገለጠ ነው",
+    "summary": "አዲስ አበባ፣ ታህሣሥ 8 ፣ 2019 (ኤፍ ኤም ሲ) በመዲናዋ እየተመዘገበ ያለው የከተማ ልማት ለውጥ ከዘመናዊ ሕንፃዎች፣ ከአረንጓዴ ስፍራዎች፣ ከተሻሻሉ መንገዶችና ከውብ አካባቢዎች ባሻገር፣ በዜጎች ኑሮ ላይ በሚፈጥረው ተጨባጭ ለውጥ እየተገለጠ ነው አለ የአዲስ አበባ ከተማ አስተዳደር ከንቲባ ጽህፈት ቤት። ጽ/ቤቱ በቅርቡ የተካሄደውን የመኖሪያ ቤት ርክክብ ተግባር በማጣቀስ እንደገለጸው፣ የከተማዋ የልማት ጉዞ",
+    "source": "Fana Media",
+    "publishedAt": "Thu, 17 Dec 2026 16:53:04 +0000"
+  },
+  {
+    "title": "የግብርና ሽግግር፤ ለኢንዱስትሪ ዕድገትና ለሀገራዊ ብልጽግና",
+    "summary": "አዲስ አበባ፣ ታህሣሥ 8 ፣ 2019 (ኤፍ ኤም ሲ) ግብርና ለብዙ ሺህ ዘመናት የኢትዮጵያ ህዝቦች የሕይወት መሠረት፣ የባህል መገለጫ እና የአያሌ ዜጎች መተዳደሪያ ሆኖ አገልግሏል በማገልገል ላይም ይገኛል። ሆኖም ጥሬ ምርትን በማምረትና በዝናብ ጥገኝነት ላይ ብቻ የተመሠረተው ልማዳዊ አካሄድ፣ የሀገሪቱን ሰፊ የተፈጥሮ ጸጋና የሰው ኃይልን በሚገባው ልክ ሊጠቀም የሚያስችል አቅምን አልገነባም። በመደመር መንግሥት ",
+    "source": "Fana Media",
+    "publishedAt": "Thu, 17 Dec 2026 16:22:38 +0000"
+  },
+  {
     "title": "Tigray Caretaker Administration Making Progress in Restoring Government Institutions – Aregawi Berhe",
     "summary": "Addis Ababa, December 17, 2026 (FMC) – The Tigray Regional State caretaker administration is making encouraging efforts to restore damaged government institutions, promote peace and sustain development activities, according to Aregawi Berhe (Ph.D.), Chairman o",
     "source": "FBC English",
@@ -15,63 +39,39 @@ export const latestNews: NewsItem[] = [
     "publishedAt": "Thu, 17 Dec 2026 14:23:43 +0000"
   },
   {
+    "title": "የሕገ መንግሥት ማሻሻያው የሕዝብን የቆዩ ጥያቄዎች የመለሰና አንድነትን የሚያጠናክር ነው – አቶ አረጋ ከበደ",
+    "summary": "አዲስ አበባ፣ ታህሣሥ 8፣ 2019 (ኤፍ ኤም ሲ) የሕገ መንግሥት ማሻሻያው ሰፊ የሕዝብ ተሳትፎ የተደረገበት፣ የቆዩ ጥያቄዎችን የሚመልስ እንዲሁም የኢትዮጵያን አንድነት፣ ሰላምና ዲሞክራሲ የሚያጎለብት መሆኑን የአማራ ክልል ርዕሰ መስተዳድር አረጋ ከበደ ገለጹ። ርዕሰ መስተዳድሩ እንደተናገሩት፤ በሀገር አቀፍ ደረጃ የተካሄደው የምክክር ሂደት የቆዩ ታሪካዊ፣ ፖለቲካዊና ማኅበራዊ ጥያቄዎች በምክክር ቀርበው በሰላማ",
+    "source": "Fana Media",
+    "publishedAt": "Thu, 17 Dec 2026 14:07:31 +0000"
+  },
+  {
+    "title": "የአፍሪካ ሀገራት ለጤና ደኅንነታቸው የሚያስፈልገውን ሀብት በራሳቸው አቅም ማሟላት አለባቸው- ጆን ድራማኒ ማሃማ",
+    "summary": "አዲስ አበባ፣ ታህሳስ 8፣ 2019 (ኤፍ ኤም ሲ) የአፍሪካ ሀገራት ለጤና ደኅንነታቸው የሚያስፈልገውን ሀብት በራሳቸው አቅም የማሟላት ኃላፊነት መውሰድ አለባቸው አሉ የጋናው ፕሬዚዳንት ጆን ድራማኒ ማሃማ፡፡ ይህንኑ አስመልክቶ በጋና ዋና ከተማ አክራ በተካሄደው ስብሰባ ላይ እንደገለጹት፣ የአፍሪካ ሀገራት ለጤና ደኅንነታቸው የሚያስፈልገውን የገንዘብ ሀብት በራሳቸው አቅም የማሟላት ኃላፊነት መውሰድ አለባቸው። ፕ",
+    "source": "Fana Media",
+    "publishedAt": "Thu, 17 Dec 2026 14:06:08 +0000"
+  },
+  {
+    "title": "የመቐለ ከተማ አስተዳደር የተሻሻለ የሥራ ዕቅድና በጀት አጸደቀ",
+    "summary": "አዲስ አበባ፣ ታህሣሥ 8፣ 2019 (ኤፍ ኤም ሲ) የመቐለ ከተማ አስተዳደር ወቅታዊውን ተጨባጭ ሁኔታ ከግምት ውስጥ በማስገባት የተሻሻለ የሥራ ዕቅድና በጀት በዛሬው ዕለት አጽድቋል። ይህ አዲስ የጸደቀው ዕቅድና በጀት የአስተዳደሩ መደበኛ ሥራዎች ያለምንም መስተጓጎል እንዲቀጥሉ የሚያስችል መሆኑ ተገልጿል። በዋናነትም በአስቸጋሪ ሁኔታ ውስጥ ለሚገኙ የሕብረተሰብ ክፍሎች አስፈላጊውን ድጋፍ ማድረግ እንዲሁም ቅድሚያ",
+    "source": "Fana Media",
+    "publishedAt": "Thu, 17 Dec 2026 13:52:12 +0000"
+  },
+  {
     "title": "Ethiopia and UK Explore Closer Parliamentary Cooperation, with Focus on Healthcare",
     "summary": "Addis Ababa, December 17, 2026(FMC) – Ethiopia and the United Kingdom have discussed ways to strengthen parliamentary cooperation, particularly in healthcare, social development and other areas of shared interest. The discussions brought together the Standing ",
     "source": "FBC English",
     "publishedAt": "Thu, 17 Dec 2026 13:24:08 +0000"
   },
   {
+    "title": "ከ265 ሺህ ሄክታር በላይ መሬት ላይ የአፈርና ውሃ ጥበቃ ሥራ ይከናወናል",
+    "summary": "አዲስ አበባ፣ ታህሣሥ 8፣ 2019 (ኤፍ ኤም ሲ) በ2019 ዓ.ም የበጋ ወቅት ከ265 ሺህ ሄክታር በላይ መሬት ላይ የአፈርና ውሃ ጥበቃ ሥራ ይከናወናል አለ የአማራ ክልል ግብርና ቢሮ። የክልሉ ግብርና ቢሮ የ2019 ዓም የተፈጥሮ ሐብት ልማት ጥበቃ እና አጠቃቀም የዞንና የወረዳ አመራሮች እና ባለሙያዎች በተገኙበት በኮምቦልቻ ከተማ የንቅናቄ መድረክ አካሂዷል። የክልሉ ግብርና ቢሮ ኃላፊ መስፍን […] The p",
+    "source": "Fana Media",
+    "publishedAt": "Thu, 17 Dec 2026 13:17:39 +0000"
+  },
+  {
     "title": "Ethiopia Explores Expanded Strawberry Exports to UK, European Markets",
     "summary": "Addis Ababa, December 17, 2026(FMC) – Ethiopia is exploring opportunities to expand exports of locally grown strawberries to the United Kingdom and wider European markets through improved air-cargo transportation and logistical cooperation with Ethiopian Airli",
     "source": "FBC English",
     "publishedAt": "Thu, 17 Dec 2026 13:13:21 +0000"
-  },
-  {
-    "title": "Ethiopia Establishes National Technical Team to Strengthen Transboundary Water Diplomacy",
-    "summary": "Addis Ababa, December 17, 2026 (FMC) – Ethiopia has established a National Technical Team under the Ministry of Water and Energy to safeguard its legal rights and national interests in transboundary water resources, promote equitable and reasonable water use, ",
-    "source": "FBC English",
-    "publishedAt": "Thu, 17 Dec 2026 12:39:14 +0000"
-  },
-  {
-    "title": "Ethiopia Advances AI Ambitions to Strengthen Digital Sovereignty, Position Africa for Technological Leadership",
-    "summary": "Addis Ababa, December 17, 2026 (FMC) – Ethiopia is advancing its artificial intelligence (AI) capabilities as part of its broader Digital Ethiopia 2030 strategy, seeking to accelerate national development, strengthen data sovereignty and contribute to Africa’s",
-    "source": "FBC English",
-    "publishedAt": "Thu, 17 Dec 2026 12:16:00 +0000"
-  },
-  {
-    "title": "NEDAMCO AFRICA Eyes New Investment Opportunities in Ethiopia Through US Tech Partnerships",
-    "summary": "Addis Ababa, December 17, 2026(FMC) – NEDAMCO AFRICA is exploring opportunities to expand its investment engagement in Ethiopia through potential partnerships with major US technology companies, seeking to channel technology-driven collaboration into impactful",
-    "source": "FBC English",
-    "publishedAt": "Thu, 17 Dec 2026 12:01:46 +0000"
-  },
-  {
-    "title": "Ethiopia Aims to Boost Climate action, Tourism as it Hosts COP32",
-    "summary": "Addis Ababa, December 17, 2026 (FMC) – Ethiopia hopes to use its role as host of the 32nd session of the United Nations Climate Change Conference (COP32) to further promote environmental collaboration and attract foreign investment. Building on its own environ",
-    "source": "FBC English",
-    "publishedAt": "Thu, 17 Dec 2026 11:50:41 +0000"
-  },
-  {
-    "title": "Ethiopia Seeks to Strengthen National Sovereignty Through Domestic Production – PM Abiy",
-    "summary": "Addis Ababa, December 17, 2026 (FMC) – Prime Minister Abiy Ahmed has underscored Ethiopia’s ambition to strengthen national sovereignty by expanding domestic production in the clothing, food and pharmaceutical sectors, emphasizing the importance of producing l",
-    "source": "FBC English",
-    "publishedAt": "Thu, 17 Dec 2026 11:40:18 +0000"
-  },
-  {
-    "title": "የተሻገረ ገጠር፤ ለበለፀገች ሀገር",
-    "summary": "አዲስ አበባ፣ ታህሳስ 7፣ 2019 (ኤፍ ኤም ሲ) የአንዲት ሀገር ዕድገት መለኪያ በዋና ከተማዋና በውስጧ በተገነቡ መሠረተ ልማቶች ብቻ የሚወሰን አይደለም፤ ይልቁንም አብዛኛውን የሀገሪቱን ክፍል በሚሸፍነው የገጠሩ መንደር ነዋሪ አርሶ አደር ቤት ውስጥ በሚታየው ብርሃንና በተለወጠው ሕይወት ጭምር እንጂ። ቀደም ባሉት ጊዜያት ገጠር ሲባል በበሬ ትከሻ የሚታረስ መሬት፣ ከእጅ ወደ አፍ የሆነ ኑሮ እንዲሁም ከመሠረተ",
-    "source": "Fana Media",
-    "publishedAt": "Thu, 17 Dec 2026 06:17:24 +0000"
-  },
-  {
-    "title": "ለኮፕ32 ጉባኤ የኢትዮጵያ ዝግጁነት",
-    "summary": "አዲስ አበባ፣ ታህሳስ 8፣ 2019 (ኤፍ ኤም ሲ) ኢትዮጵያ በአረንጓዴ ልማት ሥራዎቿ ለአየር ንብረት እያበረከተችው ያለው አስተዋፅኦ ከፍተኛ ነው፡፡ ባለፉት 8 ዓመታት ብቻ ከ56 ቢሊየን በላይ ችግኞችን የተከለችበትን የአረንጓዴ ዐሻራ መርሐ ግብር ጨምሮ በርካታ ተጨባጭ ተግባራትን አከናውናለች፡፡ ይህም በአንድ በኩል የአየር ንብረት ለውጥ ተጽዕኖን በመቋቋም ረገድ ከፍተኛ አስተዋጽኦ እያበረከተ ሲሆን፤ በሌላ በኩ",
-    "source": "Fana Media",
-    "publishedAt": "Thu, 17 Dec 2026 06:14:32 +0000"
-  },
-  {
-    "title": "ለጨርቃ ጨርቅ ፋብሪካዎች ግብዓት የሚሆነው የጥጥ ልማት ፕሮጀክት ጥሩ ጅማሮ ላይ ይገኛል – ጠቅላይ ሚኒስትር ዐቢይ (ዶ/ር)",
-    "summary": "አዲስ አበባ፣ ታሕሣሥ 8፣ 2019 (ኤፍ ኤም ሲ) በኢንዱስትሪ ፓርኮቻችን ለገነባናቸው የጨርቃ ጨርቅ ማምረቻ ፋብሪካዎች ግብዓት የሚሆነው የጥጥ ልማት ፕሮጀክት ጥሩ ጅማሮ ላይ ይገኛል አሉ ጠቅላይ ሚኒስትር ዐቢይ (ዶ/ር)። ጠቅላይ ሚኒስትሩ በማህበራዊ ትስስር ገጻቸው ባስተላለፉት መልዕክት፤ ሐብታችንን ወደ ብሔራዊ አቅም በመለወጥ ስራችን፤ ‎በምግብ ራሳችንን የመቻልን ያህል፣ የምንለብሰውንም በሀገር ውስጥ ማምረ",
-    "source": "Fana Media",
-    "publishedAt": "Thu, 17 Dec 2026 05:46:58 +0000"
   }
 ];
