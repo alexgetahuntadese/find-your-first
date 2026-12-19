@@ -3,6 +3,30 @@ export type NewsItem = { title: string; summary: string; source: string; publish
 
 export const latestNews: NewsItem[] = [
   {
+    "title": "3,200 Former Combatants Complete Rehabilitation Training and Rejoin Communities in Tigray",
+    "summary": "Addis Ababa, December 19. 2026 (FMC) – A total of 3,200 former combatants who completed the second round of rehabilitation training in Ethiopia’s Tigray Regional State have been reintegrated into their communities, the National Rehabilitation Commission has an",
+    "source": "FBC English",
+    "publishedAt": "Sat, 19 Dec 2026 16:55:44 +0000"
+  },
+  {
+    "title": "Mayor Adanech Abiebie Calls for Public Ownership in Implementing Constitutional Amendments",
+    "summary": "Addis Ababa, December 19, 2026(FMC) – Addis Ababa Mayor Adanech Abiebie has called for sustained public engagement and collective responsibility in implementing Ethiopia’s amended Constitution, emphasizing that citizens should be the principal owners and drive",
+    "source": "FBC English",
+    "publishedAt": "Sat, 19 Dec 2026 16:35:13 +0000"
+  },
+  {
+    "title": "Ethiopia Says GERD and Watershed Development Benefit Downstream Countries",
+    "summary": "Addis Ababa, December 19, 2026 (FMC) – Ethiopia’s water development initiatives, particularly the Grand Ethiopian Renaissance Dam (GERD) and large-scale watershed restoration, are generating benefits for downstream countries, Minister of Water and Energy Habta",
+    "source": "FBC English",
+    "publishedAt": "Sat, 19 Dec 2026 16:31:05 +0000"
+  },
+  {
+    "title": "Sidama Residents Say Constitutional Amendments Reflect Public Aspirations",
+    "summary": "Addis Ababa, December 19, 2026(FMC) – Residents of Sidama Regional State have described Ethiopia’s constitutional amendments as a positive step toward national unity, saying the revisions incorporate diverse public views and address longstanding demands. Speak",
+    "source": "FBC English",
+    "publishedAt": "Sat, 19 Dec 2026 16:25:47 +0000"
+  },
+  {
     "title": "ኢትዮጵያና ቻይና ያላቸውን ሁለንተናዊ ስትራቴጂካዊ አጋርነት ይበልጥ ለማጠናከር በሚያስችሉ ጉዳዮች ላይ ተወያዩ፡፡",
     "summary": "አዲስ አበባ፣ ታኅሣሥ 9፣ 2019 (ኤፍ ኤም ሲ) በኢትዮጵያና በቻይና መካከል ያለውን ሁለንተናዊ ስትራቴጂካዊ አጋርነት ይበልጥ ለማጠናከርና ተግባራዊ ትብብርን ለማሳደግ በሚያስችሉ ጉዳዮች ላይ ውይይት ተደርጓል። የፌዴሬሽን ምክር ቤት አፈ ጉባኤ ወ/ሮ ሙፈሪሃት ካሚል በኢትዮጵያ የቻይና አምባሳደር ክቡር አቶ ቼን ሃይን በጽሕፈት ቤታቸው ተቀብለው አነጋግረዋል። በውይይቱ ላይ የሁለቱ ሀገራት ግንኙነት ረጅም የወዳ",
     "source": "Fana Media",
@@ -49,29 +73,5 @@ export const latestNews: NewsItem[] = [
     "summary": "አዲስ አበባ፣ ታህሣሥ 9፣ 2019 (ኤፍ ኤም ሲ) ከቀዬው የተፈናቀለ ሰው ከሁሉ በላይ የሚሻው በሩን የሚከፍትበት ቁልፍ ነው። በሰሜኑ የኢትዮጵያ ክፍል ተፈጥሮ የነበረው ጦርነት በርካታ ወገኖችን ከቤታቸው አፈናቀለ። ዓመታት አለፉ፤ ልጆች በመጠለያ አደጉ፣ አዛውንት በተስፋ ሞቱ። ይህም ሆኖ ለጨካኙ ህገ ወጥ ቡድን ህወሃት የፖለቲካ ቁማር መጫወቻ ከመሆን ያለፈ ምኑም አልነበሩም። የሚያሳዝነው የዚህ ህዝብ ህመም ለ",
     "source": "Fana Media",
     "publishedAt": "Fri, 18 Dec 2026 08:59:57 +0000"
-  },
-  {
-    "title": "መመገብ፣ ማልበስና ማከም፤ የሉዓላዊነት ምሰሶዎች",
-    "summary": "አዲስ አበባ፣ ታህሣሥ 9፣ 2019 (ኤፍ ኤም ሲ) የዜጎችን መሠረታዊ ፍላጎቶች በራስ አቅም ማሟላት መቻል የሀገር ሉዓላዊነት መገለጫ ከሆኑ መመዘኛዎች መካከል ተጠቃሽ ነው። ሕዝቧን መመገብ፣ ማልበስና ማከም የምትችል ሀገር በኢኮኖሚያዊ ነፃነቷና በብሔራዊ ደህንነቷ ላይ ጠንካራ መሠረት ትጥላለች። ኢትዮጵያም ይህንኑ የልማት መርህ በመከተል በምግብ፣ በአልባሳትና በመድኃኒት ዘርፎች ያላትን ሀብትና አቅም ወደ ተጨባጭ",
-    "source": "Fana Media",
-    "publishedAt": "Fri, 18 Dec 2026 07:16:45 +0000"
-  },
-  {
-    "title": "የበጋ መስኖ ስንዴ፦ የኢትዮጵያ የግብርና ሽግግር ማሳያ",
-    "summary": "አዲስ አበባ፣ ታህሣሥ 9 ፣ 2019 (ኤፍ ኤም ሲ) ኢትዮጵያ ሰፊ የእርሻ መሬት፣ ለም አፈርና በቂ የውሃ ሀብት እያላት ለዘመናት በዝናብ ጥገኝነት ምክንያት የምግብ እህል ከውጭ ስታስገባ ቆይታለች። ይህንን ታሪካዊ ስብራት ለመጠገንና ከተረጂነት ወደ ምርታማነት ለመሸጋገር መንግሥትና ሕዝብ ከጀመሯቸው ግዙፍ ሀገራዊ ኢኒሼቲቮች መካከልየበጋ መስኖ ስንዴ ልማት ቀዳሚውን ሥፍራ ይይዛል። ኢትዮጵያ ቀደም ሲል ለስንዴ ግ",
-    "source": "Fana Media",
-    "publishedAt": "Fri, 18 Dec 2026 06:45:51 +0000"
-  },
-  {
-    "title": "Tigray Caretaker Administration Making Progress in Restoring Government Institutions – Aregawi Berhe",
-    "summary": "Addis Ababa, December 17, 2026 (FMC) – The Tigray Regional State caretaker administration is making encouraging efforts to restore damaged government institutions, promote peace and sustain development activities, according to Aregawi Berhe (Ph.D.), Chairman o",
-    "source": "FBC English",
-    "publishedAt": "Thu, 17 Dec 2026 14:50:53 +0000"
-  },
-  {
-    "title": "Amhara Regional President Says Constitutional Amendment Addresses Longstanding Public Demands",
-    "summary": "Addis Ababa, December 17, 2026 (FMC) – Amhara Regional State President Arega Kebede has described Ethiopia’s constitutional amendment as an outcome of broad public participation that addresses longstanding demands and seeks to strengthen national unity, peace ",
-    "source": "FBC English",
-    "publishedAt": "Thu, 17 Dec 2026 14:23:43 +0000"
   }
 ];
