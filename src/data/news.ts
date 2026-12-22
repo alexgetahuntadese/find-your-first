@@ -3,6 +3,42 @@ export type NewsItem = { title: string; summary: string; source: string; publish
 
 export const latestNews: NewsItem[] = [
   {
+    "title": "Ethiopia, US Discuss Implementation of $1.466 Billion Health Cooperation Agreement",
+    "summary": "Addis Ababa, December 22, 2026 (FMC) – Ethiopia and the United States have discussed next steps for implementing their five-year Health Memorandum of Understanding (MoU), signed in December 2025, with a total commitment of up to USD 1.466 billion. Finance Mini",
+    "source": "FBC English",
+    "publishedAt": "Tue, 22 Dec 2026 12:23:39 +0000"
+  },
+  {
+    "title": "Ethiopia Has Made Substantial Investments in Nile Basin Protection and Conservation",
+    "summary": "Addis Ababa, December 22, 2026 (FMC) – Ethiopia has made substantial investments in the protection and conservation of the Nile Basin, Minister of Water and Energy Habtamu Itefa (PhD) has said, calling for cooperation, equitable benefit-sharing and diplomacy i",
+    "source": "FBC English",
+    "publishedAt": "Tue, 22 Dec 2026 11:51:49 +0000"
+  },
+  {
+    "title": "Ethiopian PM Abiy Ahmed and President Hassan Sheikh Mohamud of Somalia Hold Bilateral Talks in Addis Ababa",
+    "summary": "Addis Ababa, December 22, 2026 (FMC) – Ethiopian Prime Minister Abiy Ahmed (PhD) received Somali President Hassan Sheikh Mohamud at the National Palace in Addis Ababa on Monday for a bilateral meeting focused on strengthening relations between the two neighbor",
+    "source": "FBC English",
+    "publishedAt": "Tue, 22 Dec 2026 11:38:41 +0000"
+  },
+  {
+    "title": "Ethiopia’s Development Momentum Offers New Opportunities for Intra-African Trade and Investment: PACCI President",
+    "summary": "Addis Ababa, December 22, 2026 (FMC) – Stronger trade relations among African countries are essential to unlocking the continent’s economic potential, enhancing its competitiveness and expanding market opportunities for businesses, the President of the Pan-Afr",
+    "source": "FBC English",
+    "publishedAt": "Tue, 22 Dec 2026 11:35:41 +0000"
+  },
+  {
+    "title": "Medemer Government Committed to Development That Harmonizes with Nature – Deputy PM",
+    "summary": "Addis Ababa, December 22, 2026 (FMC) – The Medemer Government is firmly committed to ensuring that all development initiatives are undertaken in harmony with the natural environment, Deputy Prime Minister Temesgen Tiruneh has said. In a message shared on his s",
+    "source": "FBC English",
+    "publishedAt": "Tue, 22 Dec 2026 11:33:00 +0000"
+  },
+  {
+    "title": "Ethiopia Shifts from Rain-Dependent Farming to Year-Round Agricultural Production",
+    "summary": "Addis Ababa, December 22, 2026 (FMC) – Ethiopia is accelerating its transition from rain-dependent agriculture to year-round agricultural production through the expansion of irrigation development, dam construction and increased private sector participation. F",
+    "source": "FBC English",
+    "publishedAt": "Tue, 22 Dec 2026 11:28:00 +0000"
+  },
+  {
     "title": "የመድኃኒት አቅርቦትን ለሁሉም የኅብረተሰብ ክፍል ለማድረስ የጋራ ርብርብ ማድረግ ይገባል – ዶ/ር መቅደስ ዳባ",
     "summary": "አዲስ አበባ፣ ታህሣሥ 12፣ 2019 (ኤፍ ኤም ሲ) የመድኃኒት አቅርቦትን ለሁሉም የኅብረተሰብ ክፍል ለማድረስ የጋራ ርብርብ ማድረግ ይገባል አሉ የጤና ሚኒስትር ዶ/ር መቅደስ ዳባ:: ዶ/ር መቅደስ ዳባ በመቐለ ተገኝተው የመድኃኒት ስርጭትን እና ተደራሽነትን በተመለከተ ከትግራይ ክልል የባለአደራ አስተዳደር የጤና ቢሮ ኃላፊ ጋር ውይይት አድርገዋል። በውይይታቸውም ፤በመቐለ ማዕከላዊ መጋዘን ብቻ ከ800 ሚሊየን ",
     "source": "Fana Media",
@@ -37,41 +73,5 @@ export const latestNews: NewsItem[] = [
     "summary": "አዲስ አበባ፣ ታህሣሥ 12፣ 2019 (ኤፍ ኤም ሲ) የመደመር መንግሥት እንደ ሀገር ሁለንተናዊ ሉዓላዊነትን ማስከበር ላይ ያተኩራል አሉ የማዕከላዊ ኢትዮጵያ ክልል ርዕሰ መስተዳድር የትምጌታ አስራት (ዶ/ር)፡፡ በማዕከላዊ ኢትዮጵያ ክልል ንግድና ገበያ ልማት ቢሮ ክልል አቀፍ የንግዱ ማህበረሰብ የምክክር መድረክ በቡታጅራ ከተማ ተካሂዷል፡፡ የትምጌታ አስራት (ዶ/ር) በዚሁ ወቅት እንዳሉት የመደመር መንግሥት ዋነ",
     "source": "Fana Media",
     "publishedAt": "Mon, 21 Dec 2026 10:47:43 +0000"
-  },
-  {
-    "title": "የሕዝብ ይሁንታ ለሀገር አንድነትና ለጋራ የወደፊት ጉዞ",
-    "summary": "አዲስ አበባ፣ ታህሣሥ 12፣ 2019 (ኤፍ ኤም ሲ) የሕገ መንግሥት ማሻሻያ ትርጉም የሚለካው በሕጋዊ ሂደቱ ብቻ ሳይሆን፣ የሕዝብን ድምፅ፣ ይሁንታና የጋራ ፍላጎት በውስጡ ማካተት ሲቻል ጭምር ነው። የሀገራዊ ምክክር ሂደት የመደመር መንግሥት ከፖለቲካዊ አቋም ወደ ተግባራዊ ሀገራዊ ለውጥ ያሸጋገረው አንዱ ቁልፍ ምዕራፍ ነው። ለረጅም ጊዜ የተከማቹ ታሪካዊ ቅሬታዎችን፣ የማንነት ጥያቄዎችን፣ የሥልጣን ክፍፍል አለመ",
-    "source": "Fana Media",
-    "publishedAt": "Mon, 21 Dec 2026 10:11:29 +0000"
-  },
-  {
-    "title": "በናይል ወንዝ ዙሪያ ውይይትና የጋራ ልማት እንጂ የግጭት አካሄድ አይጠቅምም – ሀብታሙ ኢተፋ (ዶ/ር)",
-    "summary": "አዲስ አበባ፣ ታህሣሥ 12፣ 2019 (ኤፍ ኤም ሲ) በናይል ወንዝ ውሃ አጠቃቀም ዙሪያ ውይይትና የጋራ ልማት እንጂ የግጭት አካሄድ አይጠቅምም አሉ የውሃና ኢነርጂ ሚኒስትር ሀብታሙ ኢተፋ (ዶ/ር)። በወቅታዊ ጉዳዮች ዙሪያ ከፋና ሚዲያ ኮርፖሬሽን ጋር ቆይታ ያደረጉት ሚኒስትሩ፤ በናይል ወንዝ ውሃ አጠቃቀም ዙሪያ ለረጅም ጊዜ የታየው የግብፅ የፖለቲካ አመራር አካሄድ ለኢትዮጵያ ጥቅምና መብት ፈተና ሆኖ ቆይቷል [",
-    "source": "Fana Media",
-    "publishedAt": "Mon, 21 Dec 2026 06:44:26 +0000"
-  },
-  {
-    "title": "ኢትዮጵያ በብሪክስ ፡ የጋራ ተጠቃሚነት ርዕይ",
-    "summary": "አዲስ አበባ፣ ታህሣሥ 12፣ 2019 (ኤፍ ኤም ሲ) ዓለም አቀፉ የጂኦፖለቲካ እና የኢኮኖሚ ሚዛን ከአንድ ወገን የኃይል አሰላለፍ ወደ ባለብዙ ዋልታ ትብብር በሚሸጋገርበት በዚህ ወቅት ብሪክስ ለታዳጊና በማደግ ላይ ለሚገኙ ሀገራት እንደ ቁልፍ የጋራ መድረክ እየተመለከተ ይገኛል። ኢትዮጵያ የዚህ ስብስብ አባል ሆና መቀላቀሏም በዓለም አቀፍ መድረኮች ያላትን ድምፅና ተሰሚነት የበለጠ ለማጠናከር ትልቅ ዕድል ፈጥሯል",
-    "source": "Fana Media",
-    "publishedAt": "Mon, 21 Dec 2026 06:41:17 +0000"
-  },
-  {
-    "title": "የበጎነት መንደር ፤ ለክብር የተደረገ ትብብር",
-    "summary": "አዲስ አበባ፣ ታህሣሥ 12፣ 2019 (ኤፍ ኤም ሲ) የሀገር ልማት የጋራ ተሳትፎና ኃላፊነትን የሚጠይቅ ሂደት እንደመሆኑ የዜጎች በልማት ሥራዎች በሀብት፣ በዕውቀት እንዲሁም በጉልበት ተሳታፊ መሆናቸው፣ የጋራ ብልፅግናን ማረጋገጥ ያስችላል። በኢትዮጵያ እየተካሄደ ያለው ሀገራዊ ለውጥና የልማት እንቅስቃሴም ይህንኑ የተቀናጀ አቅም የመገንባትን እሳቤ በተግባር እየገለጠ ይገኛል። የመደመር መንግሥት ፍልስፍና የሚያተኩ",
-    "source": "Fana Media",
-    "publishedAt": "Mon, 21 Dec 2026 06:38:24 +0000"
-  },
-  {
-    "title": "3,200 Former Combatants Complete Rehabilitation Training and Rejoin Communities in Tigray",
-    "summary": "Addis Ababa, December 19. 2026 (FMC) – A total of 3,200 former combatants who completed the second round of rehabilitation training in Ethiopia’s Tigray Regional State have been reintegrated into their communities, the National Rehabilitation Commission has an",
-    "source": "FBC English",
-    "publishedAt": "Sat, 19 Dec 2026 16:55:44 +0000"
-  },
-  {
-    "title": "Mayor Adanech Abiebie Calls for Public Ownership in Implementing Constitutional Amendments",
-    "summary": "Addis Ababa, December 19, 2026(FMC) – Addis Ababa Mayor Adanech Abiebie has called for sustained public engagement and collective responsibility in implementing Ethiopia’s amended Constitution, emphasizing that citizens should be the principal owners and drive",
-    "source": "FBC English",
-    "publishedAt": "Sat, 19 Dec 2026 16:35:13 +0000"
   }
 ];
