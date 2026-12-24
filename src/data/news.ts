@@ -3,6 +3,18 @@ export type NewsItem = { title: string; summary: string; source: string; publish
 
 export const latestNews: NewsItem[] = [
   {
+    "title": "RSF Elements Along Ethiopia-Sudan Border Told to Stay Clear of Ethiopian Borders – PM Abiy Ahmed",
+    "summary": "Addis Ababa, December 24, 2026 (FMC) — Ethiopian Prime Minister Abiy Ahmed (PhD) has stated that elements of the paramilitary Rapid Support Forces (RSF), one of the principal parties to the armed conflict with the Sudanese Armed Forces (SAF), have been told to",
+    "source": "FBC English",
+    "publishedAt": "Thu, 24 Dec 2026 17:55:58 +0000"
+  },
+  {
+    "title": "🇪🇹🇸🇩 PM Abiy Renews Offer to Host Inclusive Sudan Peace Dialogue, Reiterates Ethiopia’s Neutrality and Support for Sudan’s Sovereignty",
+    "summary": "Addis Ababa, December 24, 2026 (FMC) — Ethiopian Prime Minister Abiy Ahmed (PhD) has renewed Ethiopia’s offer to host an inclusive Sudanese dialogue aimed at ending the war, while reiterating Addis Ababa’s neutrality in the conflict and its commitment to Sudan",
+    "source": "FBC English",
+    "publishedAt": "Thu, 24 Dec 2026 16:49:35 +0000"
+  },
+  {
     "title": "በሲዳማ ክልል አርሶ አደሩ የተለያዩ ቴክኖሎጂዎችን ተጠቅሞ እንዲያለማ እየተደረገ ነው – መሳይ ኃይሉ (ዶ/ር)",
     "summary": "አዲስ አበባ፣ ታህሳስ 14፣ 2019 (ኤፍ ኤም ሲ) በሲዳማ ክልል አርሶ አደሩ ምርትና ምርታማነትን ማሳደግ እንዲችል የተለያዩ ቴክኖሎጂዎችን ተጠቅሞ እንዲያለማ እየተደረገ ነው አሉ የክልሉ ርዕሰ መስተዳድር መሳይ ኃይሉ (ዶ/ር)፡፡ በርዕሰ መስተዳድሩ የተመራ ከፍተኛ አመራሮችን ያካተተ ቡድን በሰሜናዊ እና ማዕከላዊ ሲዳማ ዞኖች በመኸር ወቅት የለማ ማሳ ተዘዋውረው ጉብኝት አድርገዋል ። ርዕሰ መስተዳደሩ በወቅቱ ",
     "source": "Fana Media",
@@ -61,17 +73,5 @@ export const latestNews: NewsItem[] = [
     "summary": "አዲስ አበባ፣ ታሕሣሥ 14፣ 2019 (ኤፍ ኤም ሲ) ዓለም መነሻውን ሲያስስ የሰው ዘር መገኛ ሆኖ ያገኛት ምድረ ቀደምት፤ የማይጠፋው እሳት ኤርታ ዓሌ እና የዳሎል ቀለማት የዓለም ሌላኛው መልክ ያደረጓት ድንቅ ሥፍራ — አፋር፡፡ አፋር ክልል እንደ ዳሎል ልዩ ልዩ ቀለማት የብዝኃ ባህልና ያልተነካ የተፈጥሮ ሀብት መገኛ ናት፤ ሀገር የሠሩና ዳር ድንበር ጠብቀው ሀገርን ያጸኑ ታታሪ […] The post የዳሎል ቀለ",
     "source": "Fana Media",
     "publishedAt": "Wed, 23 Dec 2026 10:50:24 +0000"
-  },
-  {
-    "title": "Ethiopia, US Discuss Implementation of $1.466 Billion Health Cooperation Agreement",
-    "summary": "Addis Ababa, December 22, 2026 (FMC) – Ethiopia and the United States have discussed next steps for implementing their five-year Health Memorandum of Understanding (MoU), signed in December 2025, with a total commitment of up to USD 1.466 billion. Finance Mini",
-    "source": "FBC English",
-    "publishedAt": "Tue, 22 Dec 2026 12:23:39 +0000"
-  },
-  {
-    "title": "Ethiopia Has Made Substantial Investments in Nile Basin Protection and Conservation",
-    "summary": "Addis Ababa, December 22, 2026 (FMC) – Ethiopia has made substantial investments in the protection and conservation of the Nile Basin, Minister of Water and Energy Habtamu Itefa (PhD) has said, calling for cooperation, equitable benefit-sharing and diplomacy i",
-    "source": "FBC English",
-    "publishedAt": "Tue, 22 Dec 2026 11:51:49 +0000"
   }
 ];
