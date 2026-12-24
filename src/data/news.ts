@@ -3,34 +3,64 @@ export type NewsItem = { title: string; summary: string; source: string; publish
 
 export const latestNews: NewsItem[] = [
   {
-    "title": "ኢትዮጵያ በአፍሪካ ቀንድ…",
-    "summary": "አዲስ አበባ፣ ታህሳስ 13 ፣ 2019 (ኤፍ ኤም ሲ) የአፍሪካ ቀንድ ጂኦግራፊያዊ ቅርበቱን እና የተፈጥሮ ሀብቱን ወደ ተጨባጭ ብልጽግና ለመቀየር፣ ከውጥረትና ከመነጠል ይልቅ የተቀናጀ ቀጣናዊ ትብብር ይፈልጋል። በዚህ ረገድ ኢትዮጵያ ቀጣናዊ ተጽዕኖዋን ለጋራ መግባባት ፣ ለዘላቂ ሰላምና ለኢኮኖሚያዊ ትስስር በማዋል የአፍሪካ ቀንድ የትብብር ማዕከል መሆኗን በተግባር እያረጋገጠች ትገኛለች። ኢትዮጵያ ከጎረቤት ሀገ",
+    "title": "በሲዳማ ክልል አርሶ አደሩ የተለያዩ ቴክኖሎጂዎችን ተጠቅሞ እንዲያለማ እየተደረገ ነው – መሳይ ኃይሉ (ዶ/ር)",
+    "summary": "አዲስ አበባ፣ ታህሳስ 14፣ 2019 (ኤፍ ኤም ሲ) በሲዳማ ክልል አርሶ አደሩ ምርትና ምርታማነትን ማሳደግ እንዲችል የተለያዩ ቴክኖሎጂዎችን ተጠቅሞ እንዲያለማ እየተደረገ ነው አሉ የክልሉ ርዕሰ መስተዳድር መሳይ ኃይሉ (ዶ/ር)፡፡ በርዕሰ መስተዳድሩ የተመራ ከፍተኛ አመራሮችን ያካተተ ቡድን በሰሜናዊ እና ማዕከላዊ ሲዳማ ዞኖች በመኸር ወቅት የለማ ማሳ ተዘዋውረው ጉብኝት አድርገዋል ። ርዕሰ መስተዳደሩ በወቅቱ ",
     "source": "Fana Media",
-    "publishedAt": "Tue, 22 Dec 2026 17:52:23 +0000"
+    "publishedAt": "Wed, 23 Dec 2026 16:28:31 +0000"
   },
   {
-    "title": "በክልሉ የተጀመሩ የኮሪደር ልማት ፕሮጀክቶች የመደመር መንግሥት እሳቤን መሰረት ባደረገ መልኩ ለማጠናቀቅ እየተሰራ ነው – አቶ ኦርዲን በድሪ",
-    "summary": "አዲስ አበባ፣ ታህሣሥ 13፣ 2019 (ኤፍ ኤም ሲ) በሀረሪ ክልል የተጀመሩ የኮሪደር ልማት ፕሮጀክቶች የመደመር መንግሥት እሳቤን መሰረት ባደረገ መልኩ ለማጠናቀቅ እየተሰራ ነው አሉ የክልሉ ርዕሰ መስተዳድር ኦርዲን በድሪ፡፡ አቶ ኦርዲን በድሪና ካቢኔያቸው በክልሉ እየተገነቡ የሚገኙ ፕሮጀክቶችን በጥራትና በአጭር ጊዜ ውስጥ ማጠናቀቅ በሚቻልባቸው ጉዳዮች ዙሪያ ውይይት አድርገዋል፡፡ ርዕሰ መስተዳድሩ በዚሁ ወቅት",
+    "title": "የአፋር ክልል ልዩ የግብርና አቅም – ቴምር",
+    "summary": "አዲስ አበባ፣ ታህሳስ 14፣ 2019 (ኤፍ ኤም ሲ) ከራሷ አልፈው ለሀገር የሚተርፉ ተቆጥረው የማያልቁ የበርካታ ውብ የተፈጥሮ ፀጋዎች ምድር ናት- አፋር የሰው ዘር መገኛዋ፣ የኢትዮጵያ ምድረ ቀደምትነት ላይ፣ የስልጣኔ መነሻነት ላይ ጥያቄ የሚያነሳ ቢኖር ምላሹ የአፋርን ምድር መጥቀስ ብቻውን በቂ ይሆናል፡፡ ጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር) እንዳሉት የአፋርን ሀብት መዘርዘር የባሕር አሸዋን እንደ መቁጠ",
     "source": "Fana Media",
-    "publishedAt": "Tue, 22 Dec 2026 17:48:11 +0000"
+    "publishedAt": "Wed, 23 Dec 2026 16:17:11 +0000"
   },
   {
-    "title": "ኢትዮጵያ የዓለም አቀፍ የአረንጓዴ ዲፕሎማሲ መናኸሪያ",
-    "summary": "አዲስ አበባ፣ ታህሣሥ 13፣ 2019 (ኤፍ ኤም ሲ) ባለፉት ጥቂት ዓመታት ኢትዮጵያ በአየር ንብረት ለውጥ መከላከል እና በአረንጓዴ ኢኮኖሚ ግንባታ ረገድ ያስመዘገበቻቸው ተጨባጭ ውጤቶች በዓለም አቀፍ መድረክ ትልቅ እውቅና እና አመኔታ አስገኝተውላታል። አዲስ አበባ የአፍሪካ ብቻ ሳትሆን የዓለም አቀፉ ማኅበረሰብ የአየር ንብረት ውይይቶች እና የመፍትሔ ሃሳቦች መናኸሪያ መሆኗን የሚያረጋግጡ ተከታታይ ታሪካዊ ጉባኤ",
+    "title": "ኢትዮጵያ ለኮፕ32 የምታደርገውን ዝግጅት አጠናክራ ቀጥላለች – ሰላም ኪዳኔ (ዶ/ር)",
+    "summary": "አዲስ አበባ፣ ታህሳስ 14፣ 2019 (ኤፍ ኤም ሲ) ኢትዮጵያ ለ32ኛው የተባበሩት መንግሥታት የአየር ንብረት ለውጥ ጉባኤ (COP 32) የምታደርገውን ዝግጅት አጠናክራ ቀጥላለች አሉ በCOP32 ምክትል ተደራዳሪ እና ከፍተኛ የስትራቴጂ አማካሪ ሰላም ኪዳኔ (ዶ/ር)። ከፍተኛ የስትራቴጂ አማካሪዋ ይህንን ያሉት የCOP32 ፕሬዚደንሲ የድርድር እና የይዘት ጉዳዮች ቡድን በዛሬው ዕለት የCOP31 ግምገማ እና የቀጣይ",
     "source": "Fana Media",
-    "publishedAt": "Tue, 22 Dec 2026 14:28:08 +0000"
+    "publishedAt": "Wed, 23 Dec 2026 15:21:55 +0000"
   },
   {
-    "title": "ሪቻርልሰን ትራብዞንስፖርን ለመቀላቀል ተስማማ",
-    "summary": "አዲስ አበባ፣ ታህሳስ 13፣2019 (ኤፍ ኤም ሲ) ብራዚላዊው የፊት መስመር ተጫዋች ሪቻርልሰን የቱርኩን ክለብ ትራብዞንስፖር ለመቀላቀል ተስማምቷል። የሰሜን ለንደኑ ክለብ ቶተንሃም ሆትስፐር ሪቻርልሰንን በ12 ሚልየን ዩሮ ለመሸጥ ከትራብዞንስፖር ጋር መስማማቱን ዘ አትሌቲክ ዘግቧል፡፡ ሪቻርልሰን በዚህ የውድድር ዓመት ለቶተንሃም ሆትስፐር ሁለት ጨዋታዎችን ብቻ ነው ማድረግ የቻለው፡፡ ተጫዋቹ በፈረንጆቹ 2022 ",
+    "title": "ኢትዮጵያ በኤአይ ዘርፍ ተገቢውን ጥቅም እንድታገኝ እንሰራለን – የኢትዮጵያ አምባሳደሮች",
+    "summary": "አዲስ አበባ፣ ታህሳስ 14፣ 2019 (ኤፍ ኤም ሲ) ኢትዮጵያ ከኤአይ ዘርፍ ዓለም አቀፍ ትብብሮች ላይ ተገቢውን ጥቅም እንድታገኝ እንሰራለን አሉ የኢትዮጵያ ኤምባሲ መሪዎች እና በቅርቡ የተሾሙ አዳዲስ አምባሳደሮች፡፡ በተለያዩ ሀገራት የሚገኙ የኢትዮጵያ ኤምባሲ መሪዎች እና በቅርቡ የተሾሙ አዳዲስ አምባሳደሮች የኢትዮጵያ አርቲፊሻል ኢንተለጀንስ ኢንስቲትዩት ተገኝተው ጉብኝት አድርገዋል። በጉብኝቱ ወቅት በተለያዩ",
     "source": "Fana Media",
-    "publishedAt": "Tue, 22 Dec 2026 12:45:33 +0000"
+    "publishedAt": "Wed, 23 Dec 2026 15:15:59 +0000"
   },
   {
-    "title": "ኢትዮጵያና አሜሪካ የጤና ትብብር የመግባቢያ ሰነድን ወደ ተግባር ለመቀየር በሚያስችሉ ቀጣይ እርምጃዎች ዙሪያ ተወያዩ",
-    "summary": "አዲስ አበባ፣ ታህሳስ 13፣2019 (ኤፍ ኤም ሲ) የገንዘብ ሚኒስትር ፍጹም አሰፋ (ዶ/ር) ከአሜሪካ የውጭ ዕርዳታ አማካሪ ጆናታን ሮስ እና የጤና ዕርዳታ ጽሕፈት ቤት ዳይሬክተር ፀደይ አለምሰገድ ጋር የጤና ትብብር የመግባቢያ ሰነድን ወደ ተግባር ለመቀየር በሚያስችሉ ጉዳዮች ዙሪያ ተወያይተዋል። ውይይቱ በ2025 የተፈረመውን የአምስት ዓመት የጤና ትብብር የመግባቢያ ሰነድ አፈጻጸም፣ የፋይናንስ አደረጃጀት፣ የተ",
+    "title": "ኮፕ 32 ኢትዮጵያ ላለባት ኃላፊነት ትልቅ ትርጉምና ፋይዳ አለው – ጌዲዮን ጢሞቴዎስ (ዶ/ር)",
+    "summary": "አዲስ አበባ፣ ታሕሣሥ 14፣ 2019 (ኤፍ ኤም ሲ) ኮፕ 32 ኢትዮጵያ ላለባት ኃላፊነት ትልቅ ትርጉምና ፋይዳ አለው አሉ የውጭ ጉዳይ ሚኒስትር ጌዲዮን ጢሞቴዎስ (ዶ/ር)፡፡ ጌዲዮን ጢሞቴዎስ (ዶ/ር) በኢትዮጵያ አስተናጋጅነት በሚካሄደው የኮፕ 32 ጉባኤ ግቦችን ይበልጥ ለማጥራት እንዲሁም በቱርኪዬ አንታሊያ የተካሄደውን የኮፕ 31 ውጤቶችና ተሳትፎ ለመገምገም እየተሰራ ነው ብለዋል፡፡ ባለፈው አንድ ዓመት የኮፕ",
     "source": "Fana Media",
-    "publishedAt": "Tue, 22 Dec 2026 12:33:24 +0000"
+    "publishedAt": "Wed, 23 Dec 2026 15:06:22 +0000"
+  },
+  {
+    "title": "የኮፕ32 ፕሬዝደንሲ የድርድርና የይዘት ጉዳዮች ቡድን የምክክር መድረክ እየተካሄደ ነው",
+    "summary": "አዲስ አበባ፣ ታህሣሥ 14፣ 2019 (ኤፍ ኤም ሲ) የ32ኛው የተባበሩት መንግሥታት የአየር ንብረት ለውጥ ጉባኤ (COP 32) ፕሬዝደንሲ የድርድር እና የይዘት ጉዳዮች ቡድን የኮፕ31 ግምገማን እና የቀጣይ አቅጣጫዎችን የተመለከተ የሦስት ቀን የምክክር መድረክ በዛሬው ዕለት ጀምሯል። መድረኩ የኮፕ31ን ውጤቶች እና ውሳኔዎች በዝርዝር ለመገምገም፣ የኮፕ32 የይዘት ጉዳዮች ስትራቴጂን ለማጥራት እንዲሁም በቀጣይ በ",
+    "source": "Fana Media",
+    "publishedAt": "Wed, 23 Dec 2026 14:43:15 +0000"
+  },
+  {
+    "title": "ውቅያኖስ ያረገዘች ምድር",
+    "summary": "አዲስ አበባ፣ ታሕሣሥ 14፣ 2019 (ኤፍ ኤም ሲ) ብዙ ስፍራዎች ታሪክን ያስተናግዳሉ፤ ጥቂቶች ግን የምድርን ቅርፊት ይሰነጥቃሉ። አፋር ከሁለቱም በላይ ናት። የሰው ልጅን ጥንታዊ ዱካ በአፈሯ የተሸከመች፣ የነገውን ውቅያኖስ በማህጸኗ የያዘች ምድር። ጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር) አፋርን “አዲስ ውቅያኖስ የሚወለድባት” ብለው የገለጹት ምስል፣ ከፖለቲካዊ ቋንቋ በላይ በምድር ሳይንስ ጠንካራ መሠረት አ",
+    "source": "Fana Media",
+    "publishedAt": "Wed, 23 Dec 2026 12:38:40 +0000"
+  },
+  {
+    "title": "የትናንት መዝገብ የነገ ድልድይ፡- አፋር",
+    "summary": "አዲስ አበባ፣ ታህሳስ 14፣ 2019 (ኤፍ ኤም ሲ) የሰው ልጅ የዝግመተ ለውጥ ታሪክ በማስረጃ የተመዘገበበት የጥንታዊ ሥልጣኔዎች ዐሻራ መገኛ የምድር ውስጣዊ ኃይል በግልጽ የሚታይበት ምድር አፋር፡፡ አፋር በዓለም የሰው ልጅ ታሪክና የሥነ ሕይወት ምርምር ውስጥ ልዩ ቦታ ያላት የሉሲ ቅሪተ አካል መገኛ በመሆን ዓለም የዝግመተ ለውጥ ታሪክን በአዲስ መንገድ እንዲረዳ ምክንያት ሆኗል፡፡ ከዚህ በተጨማሪ 4.4 […]",
+    "source": "Fana Media",
+    "publishedAt": "Wed, 23 Dec 2026 11:58:30 +0000"
+  },
+  {
+    "title": "በተለያዩ ሀገራት የሚገኙ የኢትዮጵያ አምባሳደሮች የቢሾፍቱ ዓለም አቀፍ አውሮፕላን ማረፊያ ፕሮጀክት ጎበኙ",
+    "summary": "አዲስ አበባ፣ ታሕሣሥ 14፣ 2019 (ኤፍ ኤም ሲ) በተለያዩ ሀገራት የሚገኙ የኢትዮጵያ ኤምባሲ መሪዎችና በቅርቡ የተሾሙ አዳዲስ አምባሳደሮች የቢሾፍቱ ዓለም አቀፍ አውሮፕላን ማረፊያ ፕሮጀክት ግንባታን ጎብኝተዋል። የፕሮጀክቱ ዋና ሥራ አስኪያጅ አብርሃም ተስፋዬ (ኢ/ር) ስለፕሮጀክቱ መነሻ ሀሳብና አሁን ስለሚገኝበት የግንባታ ደረጃ ለአምባሳደሮቹ ሰፊ ገለጻ ሰጥተዋል። የአውሮፕላን ማረፊያው የግንባታ እንቅስቃሴ",
+    "source": "Fana Media",
+    "publishedAt": "Wed, 23 Dec 2026 11:29:39 +0000"
+  },
+  {
+    "title": "የዳሎል ቀለማት ያደመቋት አፋር",
+    "summary": "አዲስ አበባ፣ ታሕሣሥ 14፣ 2019 (ኤፍ ኤም ሲ) ዓለም መነሻውን ሲያስስ የሰው ዘር መገኛ ሆኖ ያገኛት ምድረ ቀደምት፤ የማይጠፋው እሳት ኤርታ ዓሌ እና የዳሎል ቀለማት የዓለም ሌላኛው መልክ ያደረጓት ድንቅ ሥፍራ — አፋር፡፡ አፋር ክልል እንደ ዳሎል ልዩ ልዩ ቀለማት የብዝኃ ባህልና ያልተነካ የተፈጥሮ ሀብት መገኛ ናት፤ ሀገር የሠሩና ዳር ድንበር ጠብቀው ሀገርን ያጸኑ ታታሪ […] The post የዳሎል ቀለ",
+    "source": "Fana Media",
+    "publishedAt": "Wed, 23 Dec 2026 10:50:24 +0000"
   },
   {
     "title": "Ethiopia, US Discuss Implementation of $1.466 Billion Health Cooperation Agreement",
@@ -43,35 +73,5 @@ export const latestNews: NewsItem[] = [
     "summary": "Addis Ababa, December 22, 2026 (FMC) – Ethiopia has made substantial investments in the protection and conservation of the Nile Basin, Minister of Water and Energy Habtamu Itefa (PhD) has said, calling for cooperation, equitable benefit-sharing and diplomacy i",
     "source": "FBC English",
     "publishedAt": "Tue, 22 Dec 2026 11:51:49 +0000"
-  },
-  {
-    "title": "Ethiopian PM Abiy Ahmed and President Hassan Sheikh Mohamud of Somalia Hold Bilateral Talks in Addis Ababa",
-    "summary": "Addis Ababa, December 22, 2026 (FMC) – Ethiopian Prime Minister Abiy Ahmed (PhD) received Somali President Hassan Sheikh Mohamud at the National Palace in Addis Ababa on Monday for a bilateral meeting focused on strengthening relations between the two neighbor",
-    "source": "FBC English",
-    "publishedAt": "Tue, 22 Dec 2026 11:38:41 +0000"
-  },
-  {
-    "title": "Ethiopia’s Development Momentum Offers New Opportunities for Intra-African Trade and Investment: PACCI President",
-    "summary": "Addis Ababa, December 22, 2026 (FMC) – Stronger trade relations among African countries are essential to unlocking the continent’s economic potential, enhancing its competitiveness and expanding market opportunities for businesses, the President of the Pan-Afr",
-    "source": "FBC English",
-    "publishedAt": "Tue, 22 Dec 2026 11:35:41 +0000"
-  },
-  {
-    "title": "Medemer Government Committed to Development That Harmonizes with Nature – Deputy PM",
-    "summary": "Addis Ababa, December 22, 2026 (FMC) – The Medemer Government is firmly committed to ensuring that all development initiatives are undertaken in harmony with the natural environment, Deputy Prime Minister Temesgen Tiruneh has said. In a message shared on his s",
-    "source": "FBC English",
-    "publishedAt": "Tue, 22 Dec 2026 11:33:00 +0000"
-  },
-  {
-    "title": "የልወቅሽ ኢትዮጵያ ክላሲክስ የሩጫ ውድድር በይፋ ተጀመረ",
-    "summary": "አዲስ አበባ፣ ታህሳስ 13፣2019 (ኤፍ ኤም ሲ) የ2019 ዓ.ም የልወቅሽ ኢትዮጵያ ክላሲክስ ተከታታይ የሩጫ ውድድር ሽርሽር በሩጫ በሚል መሪ ቃል በዛሬው ዕለት በይፋ ተጀምሯል፡፡ የባህልና ቱሪዝም ሚኒስትር ሰላማዊት ካሳ በመርሐ ግብሩ ላይ እንደገለጹት ዓለም ኢትዮጵያን በሩጫ እንዳወቃት ሁሉ አሁንም ይበልጥ እንድትታወቅ አዲስ ዕድል እየተፈጠረ ነው ብለዋል። ውድድሩ ሀገርን ከማወቅና ከማስተዋወቅ ጋር በጥብቅ ",
-    "source": "Fana Media",
-    "publishedAt": "Tue, 22 Dec 2026 11:28:17 +0000"
-  },
-  {
-    "title": "Ethiopia Shifts from Rain-Dependent Farming to Year-Round Agricultural Production",
-    "summary": "Addis Ababa, December 22, 2026 (FMC) – Ethiopia is accelerating its transition from rain-dependent agriculture to year-round agricultural production through the expansion of irrigation development, dam construction and increased private sector participation. F",
-    "source": "FBC English",
-    "publishedAt": "Tue, 22 Dec 2026 11:28:00 +0000"
   }
 ];
