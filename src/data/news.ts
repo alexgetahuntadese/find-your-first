@@ -3,6 +3,36 @@ export type NewsItem = { title: string; summary: string; source: string; publish
 
 export const latestNews: NewsItem[] = [
   {
+    "title": "Harar Expands Adventure Tourism to Diversify Visitor Experiences",
+    "summary": "Addis Ababa, December 25, 2026 (FMC) – Harari Regional State is expanding adventure tourism attractions, including mountain hiking, camping, wildlife experiences and cultural performances, to diversify its tourism offerings and encourage visitors to stay longe",
+    "source": "FBC English",
+    "publishedAt": "Fri, 25 Dec 2026 14:43:51 +0000"
+  },
+  {
+    "title": "Lalibela Readies to Welcome Christmas Visitors, Highlights Wider Heritage Attractions",
+    "summary": "Addis Ababa, December 25, 2026 (FMC) – The historic Ethiopian town of Lalibela has completed preparations to welcome domestic and international visitors expected to attend the Ethiopian Christmas celebrations, the town administration said. Lalibela Mayor Fikre",
+    "source": "FBC English",
+    "publishedAt": "Fri, 25 Dec 2026 14:43:10 +0000"
+  },
+  {
+    "title": "IGAD Welcomes Ethiopia-Sudan Engagement, Urges Continued Efforts for Peace",
+    "summary": "Addis Ababa, December 25, 2026 (FMC) – The Intergovernmental Authority on Development (IGAD) welcomed Ethiopia’s statement on the situation in Sudan and the Sudanese authorities’ positive response, describing the developments as a constructive step toward stre",
+    "source": "FBC English",
+    "publishedAt": "Fri, 25 Dec 2026 14:39:46 +0000"
+  },
+  {
+    "title": "African Union Welcomes De-escalation between Ethiopia and Sudan",
+    "summary": "Addis Ababa, December 25, 2026 (FMC) – The African Union Commission welcomed signs of de-escalation in relations between Ethiopia and Sudan, following recent statements from both governments reaffirming their commitment to good-neighborly relations. In a state",
+    "source": "FBC English",
+    "publishedAt": "Fri, 25 Dec 2026 14:38:19 +0000"
+  },
+  {
+    "title": "Japan Provides Ethiopia JPY 405 Million Grant for Mine Clearance",
+    "summary": "Addis Ababa, December 2026 (FMC) – Ethiopia and Japan have signed a JPY 405 million (approximately USD 2.5 million) grant agreement to strengthen Ethiopia’s capacity to detect and clear landmines and unexploded ordnance (UXO), supporting civilian protection an",
+    "source": "FBC English",
+    "publishedAt": "Fri, 25 Dec 2026 14:33:27 +0000"
+  },
+  {
     "title": "PM Abiy Extends Christmas Greetings to Ethiopian Diaspora, Global Community",
     "summary": "Addis Ababa, December 25, 2026 (FMC) — Ethiopian Prime Minister Abiy Ahmed (PhD) has extended Christmas greetings to the Ethiopian Diaspora, international friends and partners, and communities celebrating the holiday around the world. In a message shared on hi",
     "source": "FBC English",
@@ -43,35 +73,5 @@ export const latestNews: NewsItem[] = [
     "summary": "አዲስ አበባ ታህሳስ 15፣ 2019 (ኤፍ ኤም ሲ) የተሻሻለው ህገ መንግሥት የዜጎችን እኩል ተሳታፊነትና ኅብረ ብሔራዊ አንድነት ያጠናክራል አሉ የሠመራ-ሎጊያ ከተማ ነዋሪዎች። የሕዝብ ተወካዮች ምክር ቤትና የፌዴሬሽን ምክር ቤት ባካሄዱት ልዩ የጋራ ስብሰባ በሀገራዊ ምክክሩ የቀረቡ ምክረ ሐሳቦችን መነሻ በማድረግ የሕገ መንግሥት ማሻሻያውን ማጽደቃቸው ይታወሳል። የሠመራ-ሎጊያ ከተማ ነዋሪዎች የሕገ መንግሥት ማሻ",
     "source": "Fana Media",
     "publishedAt": "Thu, 24 Dec 2026 13:28:42 +0000"
-  },
-  {
-    "title": "ጎንደር ከተማ ከሁለት ሚሊየን በላይ አንግዶችን ለመቀበል ተዘጋጅታለች – ከንቲባ ቻላቸው ዳኘው",
-    "summary": "አዲስ አበባ ታህሳስ 15፣ 2019 (ኤፍ ኤም ሲ) የጥሯ ሙሽራ ጎንደር በጥምቀት በዓል ከሁለት ሚሊየን በላይ አንግዶችን ለመቀበል ዝግጅቷን አጠናቃለች አሉ የጎንደር ከተማ ከንቲባ ቻላቸው ዳኘው። ጥር ወር የማህበረሰቡን እሴት በድምቀት የምናሳይበት ነው ያሉት ከንቲባው በዘንድሮው የጥምቀት በዓል ላይ ለመታደም የሚመጡ እንግዶች በተገቢው መንገድ ተስተናግደው እንዲመለሱ ሆቴሎች ዝግጅታቸውን ማጠናቀቃቸውን ገልጸዋል።",
-    "source": "Fana Media",
-    "publishedAt": "Thu, 24 Dec 2026 13:06:13 +0000"
-  },
-  {
-    "title": "በኦሮሚያ ክልል በበጋ መስኖ ስንዴ ልማት ከ3 ነጥብ 6 ሚሊየን ሄክታር በላይ መሬት በዘር ተሸፍኗል",
-    "summary": "አዲስ አበባ ታህሳስ 15፣ 2019 (ኤፍ ኤም ሲ) በኦሮሚያ ክልል እየተከናወነ ባለው የበጋ መስኖ ስንዴ ልማት የከርሰና ገጸ ምድር የውሃ ሀብትን በመጠቀም እስካሁን ከ3 ነጥብ 6 ሚሊየን ሄክታር በላይ መሬት በዘር ተሸፍኗል አለ የክልሉ ግብርና ቢሮ። የቢሮው ኃላፊ ተሾመ ቦጋለ እንደገለጹት፣ በክልሉ የመስኖ ስንዴ ኢንሼቲቭ መርሐ ግብር በአሁኑ ወቅት ስንዴን ከመሸመት ወደ ላኪነት በማሸጋገር ተጨባጭ […] The ",
-    "source": "Fana Media",
-    "publishedAt": "Thu, 24 Dec 2026 12:31:44 +0000"
-  },
-  {
-    "title": "የመስኖ ልማትን እንደ ዋነኛ የግብርና ሽግግር በመውሰድ የምግብ ዋስትናን ለማረጋገጥ እየተሰራ ነው – አቶ አዲሱ አረጋ",
-    "summary": "አዲስ አበባ ታህሳስ15፣ 2019 (ኤፍ ኤም ሲ) ‎የመስኖ ልማትን እንደ ዋነኛ የግብርና ሽግግር በመውሰድ የምግብ ዋስትናን ለማረጋገጥ እየተሰራ ነው አሉ የግብርና ሚኒስትር አዲሱ አረጋ። በሶማሌ ክልል በፋፈን ዞን ባቢሌ ወረዳ በ513 ሚሊዮን ብር የተገነቡ የመስኖ አውታሮች ለአገልግሎት በቅተዋል፡፡ አቶ አዲሱ አረጋ በሶማሌ ክልል ፋፈን ዞን ባቢሌ ወረዳ በተሳትፏዊ ግብርናና የአየር ንብረት ሽግግር ፕሮግራም የተ",
-    "source": "Fana Media",
-    "publishedAt": "Thu, 24 Dec 2026 12:17:08 +0000"
-  },
-  {
-    "title": "የትግራይ ክልልን መልሶ ማገገም የሚያፋጥኑ ተግባራት ተጠናክረው ይቀጥላሉ – አቶ ባይራጋብር ኣባይ",
-    "summary": "አዲስ አበባ፣ ታህሣሥ 15፣ 2019 (ኤፍ ኤም ሲ) የትግራይ ክልልን መልሶ ማገገም የሚያፋጥኑ ተግባራት ተጠናክረው ይቀጥላሉ አሉ የክልሉ ሠራተኛ፣ ማኅበራዊና መልሶ መቋቋም ቢሮ ኃላፊ ባይራጋብር ኣባይ። አቶ ባይራጋብር ይህንን ያሉት በደቡብ ምሥራቅ ዞን ሕንጣሎ ወረዳ በተካሄደ ሕዝባዊ የውይይት መድረክ ላይ ነው። ኃላፊው የሕዝቡን ታሪካዊ ትግልና ክብር በማንሳት፣ የመሬት አስተዳደር፣ የወሰን፣ የመልሶ ግንባታና ",
-    "source": "Fana Media",
-    "publishedAt": "Thu, 24 Dec 2026 11:53:58 +0000"
-  },
-  {
-    "title": "በትግራይ ክልል የወጣቶችን ተጠቃሚነት ለማረጋገጥ የሚከናወኑ ተግባራት ተጠናክረው ይቀጥላሉ",
-    "summary": "አዲስ አበባ፣ ታህሣሥ 15፣ 2019 (ኤፍ ኤም ሲ) የትግራይ ክልል ወጣቶችን ተሳትፎ እና ተጠቃሚነት ለማረጋገጥ እየተከናወኑ ያሉ ተግባራት ተጠናክረው ይቀጥላሉ አሉ የክልሉ ባለአደራ አስተዳደር የፖለቲካና ሕዝብ አደረጃጀት ዋና አስፈጻሚ ረዳኢ ሐለፎም። የወጣቶችን ተሳትፎና ተጠቃሚነትን ለማረጋገጥ ያለመ የምክክር መድረክ ዛሬ በመቐለ ከተማ ተካሄዷል። በመድረኩ አቶ ረዳኢ፤ ወጣቶች የዛሬና የነገ ትውልድ መሻገሪያ ",
-    "source": "Fana Media",
-    "publishedAt": "Thu, 24 Dec 2026 11:03:33 +0000"
   }
 ];
