@@ -3,6 +3,30 @@ export type NewsItem = { title: string; summary: string; source: string; publish
 
 export const latestNews: NewsItem[] = [
   {
+    "title": "Two Peoples, One Shared Destiny: Ethiopia’s Commitment to Sudan’s Sovereignty and Lasting Peace",
+    "summary": "Addis Ababa, December 26, 2026 (FMC) — When Prime Minister Abiy Ahmed travelled to Port Sudan on July 9, 2024, Ethiopia sent a message that reached far beyond the meeting room: even as war divided Sudan and threatened the stability of the wider region, its nei",
+    "source": "FBC English",
+    "publishedAt": "Sat, 26 Dec 2026 14:26:25 +0000"
+  },
+  {
+    "title": "“No Peace Next Door Without Peace at Home”: Ethiopia’s Commitment to Sudan and the Horn of Africa",
+    "summary": "Addis Ababa, December 26, 2026 (FMC) — A conflict does not have to cross a national border to affect the country next door. Sometimes its consequences arrive through displaced families, disrupted livelihoods, insecurity in border communities, interrupted econo",
+    "source": "FBC English",
+    "publishedAt": "Sat, 26 Dec 2026 12:04:18 +0000"
+  },
+  {
+    "title": "When Sudan Hurts, Ethiopia Feels It: The Heart of Ethiopia’s Neighbour First Diplomacy",
+    "summary": "Addis Ababa, December 26, 2026 (FMC) — “Sudan’s peace is our peace.” The recent declaration by Ethiopian Prime Minister Abiy Ahmed (PhD) captures the conviction behind Ethiopia’s Neighbour First diplomatic approach: the belief that the security, stability and ",
+    "source": "FBC English",
+    "publishedAt": "Sat, 26 Dec 2026 11:54:36 +0000"
+  },
+  {
+    "title": "Ethiopia Calls for Immediate Ceasefire in Eastern Sudan",
+    "summary": "Addis Ababa, December 26, 2026 (FMC) — Ethiopia has called for an immediate ceasefire and a negotiated resolution to the escalating conflict between the Sudanese Armed Forces (SAF) and the Rapid Support Forces (RSF) in eastern Sudan, warning that the fighting ",
+    "source": "FBC English",
+    "publishedAt": "Sat, 26 Dec 2026 11:14:47 +0000"
+  },
+  {
     "title": "Why Peace in Sudan Is a Strategic National Interest for Ethiopia",
     "summary": "Addis Ababa, December 26, 2029(FMC) – Sudan’s prolonged conflict is no longer solely a domestic crisis. Its implications extend across borders, affecting regional security, diplomatic relations, economic cooperation and the broader stability of the Horn of Afr",
     "source": "FBC English",
@@ -49,29 +73,5 @@ export const latestNews: NewsItem[] = [
     "summary": "አዲስ አበባ ታህሳስ 16፣ 2019 (ኤፍ ኤም ሲ) የመከላከያ ምርምርና ልማት ማዕከል በተለያዩ መመዘኛዎች ተመርጠው የፀደቁ የምርምር ፕሮጀክቶችን ይፋ በማድረግ የትግበራ ሥራቸውን አስጀምሯል። የኢፌዲሪ አየር ኃይል ዋና አዛዥና የመከላከያ ምርምርና ልማት ካውንስል ሰብሳቢ ሌተናል ጄኔራል ይልማ መርዳሳ፤ የምርምር ሥራዎች በጥናትና በሰነድ ደረጃ ብቻ ሳይቀሩ ወደ ተግባር በመግባት ተጨባጭ ውጤት ማስመዝገብ እንደሚገ",
     "source": "Fana Media",
     "publishedAt": "Fri, 25 Dec 2026 14:26:42 +0000"
-  },
-  {
-    "title": "ብልጽግና ፓርቲ በትግራይ ቅርንጫፍ ጽ/ቤት ከፈተ",
-    "summary": "አዲስ አበባ ታህሳስ 16፣ 2019 (ኤፍ ኤም ሲ) ብልጽግና ፓርቲ በትግራይ ክልል ቅርንጫፍ ጽ/ቤት ከፈተ፡፡ የብልጽግና ፓርቲ የትግራይ ቅርንጫፍ ጽ/ቤት ኃላፊ ብርሃነ ገብረጻዲቅ በዚሁ ወቅት እንዳሉት፤ አባላትና አመራሮች የድርጅቱን ዓላማና ርእይ በግልጽ በመረዳት ፍትሐዊ፣ ፈጣንና ጥራት ያለው አገልግሎት ሊሰጡ ይገባል፡፡ የሐሳብ ልዩነቶችን ወደ ግጭት መውሰድ ሳይሆን እንደ አማራጭ ሐሳብ በማየት ጥቅም ላይ ማዋ",
-    "source": "Fana Media",
-    "publishedAt": "Fri, 25 Dec 2026 13:30:32 +0000"
-  },
-  {
-    "title": "ኢትዮጵያና ጃፓን የፈንጂ ማምከን አቅምን ለማጠናከር የ405 ሚሊየን የን ድጋፍ ስምምነት ተፈራረሙ",
-    "summary": "አዲስ አበባ ታህሣሥ 16፣ 2019 (ኤፍ ኤም ሲ) የኢትዮጵያና የጃፓን መንግሥታት የፈንጂዎችንና ያልፈነዱ የጦር መሣሪያዎችን የመለየትና የማምከን አቅምን ለማጠናከር የ405 ሚሊየን የጃፓን የን የድጋፍ ስምምነት ተፈራርመዋል። ስምምነቱ በጃፓን የኢኮኖሚና ማኅበራዊ ልማት መርሐ ግብር ማዕቀፍ የተደረገ ሲሆን፤ የገንዘብ ሚኒስትሯ ፍጹም አሰፋ (ዶ/ር) ከጃፓን አምባሳደር ሺባታ ሂሮኖሪ ጋር የድጋፍ ስምምነቱን ፈርመዋ",
-    "source": "Fana Media",
-    "publishedAt": "Fri, 25 Dec 2026 13:18:03 +0000"
-  },
-  {
-    "title": "የገና አከባበር በተለያዩ የዓለም ሀገራት",
-    "summary": "አዲስ አበባ ታህሳስ 16፣ 2019 (ኤፍ ኤም ሲ) በተለያየ ባህል፣ ወግና ልማድ የሚከበር የስጦታ፣ የፍቅር፣ የመተሳሰብና የቤተሰብ አንድነት መገለጫ በዓል ገና። በአብዛኛው የዓለም ሀገራት ዲሴምበር 25 የሚከበረው ገና፣ በኢትዮጵያ እና በአንዳንድ የምሥራቅ ኦርቶዶክስ ሥርዓተ እምነትን በሚከተሉ ዘንድ ደግሞ ጃንዋሪ 6 እና 7 ይውላል። ይህም በሀገራት የቀን መቁጠሪያ ቀመር ልዩነት የሚከሰት ነው። በጀርመን ገና ",
-    "source": "Fana Media",
-    "publishedAt": "Fri, 25 Dec 2026 13:03:20 +0000"
-  },
-  {
-    "title": "ሕገ መንግሥታዊ ሥርዓት ለሀገራዊ ልዕልና",
-    "summary": "አዲስ አበባ፣ ታህሣሥ 16፣2019 (ኤፍ ኤም ሲ) ኢትዮጵያ የጀመረችውን ሁለንተናዊ የብልጽግና ጉዞ ይበልጥ ውጤታማና የሰመረ ለማድረግ ዘላቂ ሰላም፣ ጠንካራ ተቋማትና ፍትሐዊ የኢኮኖሚ ተጠቃሚነት ወሳኝ ናቸው። በዚህ ረገድ የሕገ መንግሥቱ መሻሻል ለሀገሪቱ ቀጣይ እድገትና መረጋጋት ትልቅ አቅም የሚፈጥር ታሪካዊ ምዕራፍ ነው። ሕገ መንግሥቱ የሁሉንም ዜጎችና ባለድርሻ አካላት ሀሳብ ባሳተፈ መልኩ ተሻሽሎ የጸደቀ እ",
-    "source": "Fana Media",
-    "publishedAt": "Fri, 25 Dec 2026 11:36:45 +0000"
   }
 ];
