@@ -3,6 +3,18 @@ export type NewsItem = { title: string; summary: string; source: string; publish
 
 export const latestNews: NewsItem[] = [
   {
+    "title": "Why Peace in Sudan Is a Strategic National Interest for Ethiopia",
+    "summary": "Addis Ababa, December 26, 2029(FMC) – Sudan’s prolonged conflict is no longer solely a domestic crisis. Its implications extend across borders, affecting regional security, diplomatic relations, economic cooperation and the broader stability of the Horn of Afr",
+    "source": "FBC English",
+    "publishedAt": "Sat, 26 Dec 2026 08:58:06 +0000"
+  },
+  {
+    "title": "የወንዝ ዳርቻ ልማት – ለትውልድ የሚሻገር እሴት",
+    "summary": "አዲስ አበባ፣ ታህሣሥ 16፣ 2019 (ኤፍ ኤም ሲ) ከተሞች የልማት፣ የኢኮኖሚ እድገት እና የማኅበራዊ ለውጥ ማዕከላት ናቸው፡፡ ይሁን እንጂ የከተሞች መስፋፋት ከተፈጥሮ ጥበቃ ጋር ካልተቆራኘ እና ሚዛኑ ሲዛባ የከተሞች ሕልውና አደጋ ውስጥ ይገባል፡፡ የሚያምሩ ሕንፃዎችና ዘመናዊ መሠረተ ልማቶች በከተሞች ሲገነቡ ለተፈጥሮ ሀብት ጥበቃ ትኩረት ካልተሰጠ ቀጣይ ትውልድ የሚወርሰው ጤናማ ያልሆነ ሥነ ምህዳርን ይሆናል",
+    "source": "Fana Media",
+    "publishedAt": "Fri, 25 Dec 2026 16:53:00 +0000"
+  },
+  {
     "title": "Harar Expands Adventure Tourism to Diversify Visitor Experiences",
     "summary": "Addis Ababa, December 25, 2026 (FMC) – Harari Regional State is expanding adventure tourism attractions, including mountain hiking, camping, wildlife experiences and cultural performances, to diversify its tourism offerings and encourage visitors to stay longe",
     "source": "FBC English",
@@ -33,45 +45,33 @@ export const latestNews: NewsItem[] = [
     "publishedAt": "Fri, 25 Dec 2026 14:33:27 +0000"
   },
   {
-    "title": "PM Abiy Extends Christmas Greetings to Ethiopian Diaspora, Global Community",
-    "summary": "Addis Ababa, December 25, 2026 (FMC) — Ethiopian Prime Minister Abiy Ahmed (PhD) has extended Christmas greetings to the Ethiopian Diaspora, international friends and partners, and communities celebrating the holiday around the world. In a message shared on hi",
-    "source": "FBC English",
-    "publishedAt": "Fri, 25 Dec 2026 05:11:06 +0000"
-  },
-  {
-    "title": "RSF Elements Along Ethiopia-Sudan Border Told to Stay Clear of Ethiopian Borders – PM Abiy Ahmed",
-    "summary": "Addis Ababa, December 24, 2026 (FMC) — Ethiopian Prime Minister Abiy Ahmed (PhD) has stated that elements of the paramilitary Rapid Support Forces (RSF), one of the principal parties to the armed conflict with the Sudanese Armed Forces (SAF), have been told to",
-    "source": "FBC English",
-    "publishedAt": "Thu, 24 Dec 2026 17:55:58 +0000"
-  },
-  {
-    "title": "የአፋር አሸዋ ቀይ ባሕርን ያውቀዋል!",
-    "summary": "አዲስ አበባ፣ ታህሣሥ 15፣ 2019 (ኤፍ ኤም ሲ) በኢትዮጵያ በምሥራቃዊው ቆላማ ምድር ለሚኖረው የአፋር ማኅበረሰብ ቀይ ባሕር የባህር ስያሜ ብቻ አይደለም። ይልቁንም ቀይ ባህር ቀደምት አባቶች የተላለፉበት ፣ የትውልድ ትውስታ እና የዕለት ተዕለት የሕይወት ዑደት የተከናወነበት ነው። አፋሮች በአሸዋውና በጨው መካከል የንግድ መንገዶችን እየጠበቁ፣ የባሕሩን ማዕበል ድምፅ በቅርበት እየሰሙ የኖሩ ናቸው። ይህንን ",
+    "title": "የመከላከያ ምርምርና ልማት ማዕከል ያፀደቃቸውን የምርምር ፕሮጀክቶች ይፋ አደረገ",
+    "summary": "አዲስ አበባ ታህሳስ 16፣ 2019 (ኤፍ ኤም ሲ) የመከላከያ ምርምርና ልማት ማዕከል በተለያዩ መመዘኛዎች ተመርጠው የፀደቁ የምርምር ፕሮጀክቶችን ይፋ በማድረግ የትግበራ ሥራቸውን አስጀምሯል። የኢፌዲሪ አየር ኃይል ዋና አዛዥና የመከላከያ ምርምርና ልማት ካውንስል ሰብሳቢ ሌተናል ጄኔራል ይልማ መርዳሳ፤ የምርምር ሥራዎች በጥናትና በሰነድ ደረጃ ብቻ ሳይቀሩ ወደ ተግባር በመግባት ተጨባጭ ውጤት ማስመዝገብ እንደሚገ",
     "source": "Fana Media",
-    "publishedAt": "Thu, 24 Dec 2026 17:04:20 +0000"
+    "publishedAt": "Fri, 25 Dec 2026 14:26:42 +0000"
   },
   {
-    "title": "🇪🇹🇸🇩 PM Abiy Renews Offer to Host Inclusive Sudan Peace Dialogue, Reiterates Ethiopia’s Neutrality and Support for Sudan’s Sovereignty",
-    "summary": "Addis Ababa, December 24, 2026 (FMC) — Ethiopian Prime Minister Abiy Ahmed (PhD) has renewed Ethiopia’s offer to host an inclusive Sudanese dialogue aimed at ending the war, while reiterating Addis Ababa’s neutrality in the conflict and its commitment to Sudan",
-    "source": "FBC English",
-    "publishedAt": "Thu, 24 Dec 2026 16:49:35 +0000"
-  },
-  {
-    "title": "የአፍሪካ አረንጓዴ ኢኮኖሚና የዲፕሎማሲ ድል",
-    "summary": "አዲስ አበባ፣ ታህሳስ 15፣ 2019 (ኤፍ ኤም ሲ) ዓለም አቀፉ ማኅበረሰብ የአየር ንብረት ለውጥን ለመከላከልና ዘላቂ ልማትን ለማረጋገጥ በሚያደርገው ርብርብ ውስጥ የአፍሪካ ሚና እየጎላ መጥቷል። የዚህ ታላቅ ለውጥ አካል የሆነው 5ኛው ዓለም አቀፍ የአረንጓዴ ዕድገትና የ2030 ዓለም አቀፍ ግቦች ትብብር (ፒ4ጂ) ጉባኤ በታሪክ ለመጀመሪያ ጊዜ በአፍሪካ ምድር፣ በኢትዮጵያ መዲና አዲስ አበባ እንዲካሄድ መወሰኑ ",
+    "title": "ብልጽግና ፓርቲ በትግራይ ቅርንጫፍ ጽ/ቤት ከፈተ",
+    "summary": "አዲስ አበባ ታህሳስ 16፣ 2019 (ኤፍ ኤም ሲ) ብልጽግና ፓርቲ በትግራይ ክልል ቅርንጫፍ ጽ/ቤት ከፈተ፡፡ የብልጽግና ፓርቲ የትግራይ ቅርንጫፍ ጽ/ቤት ኃላፊ ብርሃነ ገብረጻዲቅ በዚሁ ወቅት እንዳሉት፤ አባላትና አመራሮች የድርጅቱን ዓላማና ርእይ በግልጽ በመረዳት ፍትሐዊ፣ ፈጣንና ጥራት ያለው አገልግሎት ሊሰጡ ይገባል፡፡ የሐሳብ ልዩነቶችን ወደ ግጭት መውሰድ ሳይሆን እንደ አማራጭ ሐሳብ በማየት ጥቅም ላይ ማዋ",
     "source": "Fana Media",
-    "publishedAt": "Thu, 24 Dec 2026 16:32:27 +0000"
+    "publishedAt": "Fri, 25 Dec 2026 13:30:32 +0000"
   },
   {
-    "title": "ኢትዮ ቴሌኮም 5ኛውን የኤሌክትሪክ መኪና ባትሪ መሙያ ጣቢያ ስራ አስጀመረ",
-    "summary": "አዲስ አበባ ታህሳስ 15፣ 2019 (ኤፍ ኤም ሲ) ኢትዮ ቴሌኮም 5ኛውን የኤሌክትሪክ መኪና ባትሪ መሙያ ጣቢያ አገልግሎትን በአዲስ አበባ ፍልውሃ አካባቢ አስጀምሯል፡፡ በማጀመሪያ ሥነ ሥርዓቱ የኢትዮ ቴሌኮም ተጠባባቂ ዋና ሥራ አስፈጻሚ ታሪኩ ደምሴ እንዳሉት÷ ከዲጂታል ትራንስፎርሜሽን ስራዎች በተጨማሪ ኢትዮ ቴሌኮም በአረንጓዴ ኢኮኖሚ ዘርፍ እያደረገ ያለውን አስተዋጽኦ አጠናክሮ ቀጥሏል፡፡ አሁን ላይ ከ10 ሺህ",
+    "title": "ኢትዮጵያና ጃፓን የፈንጂ ማምከን አቅምን ለማጠናከር የ405 ሚሊየን የን ድጋፍ ስምምነት ተፈራረሙ",
+    "summary": "አዲስ አበባ ታህሣሥ 16፣ 2019 (ኤፍ ኤም ሲ) የኢትዮጵያና የጃፓን መንግሥታት የፈንጂዎችንና ያልፈነዱ የጦር መሣሪያዎችን የመለየትና የማምከን አቅምን ለማጠናከር የ405 ሚሊየን የጃፓን የን የድጋፍ ስምምነት ተፈራርመዋል። ስምምነቱ በጃፓን የኢኮኖሚና ማኅበራዊ ልማት መርሐ ግብር ማዕቀፍ የተደረገ ሲሆን፤ የገንዘብ ሚኒስትሯ ፍጹም አሰፋ (ዶ/ር) ከጃፓን አምባሳደር ሺባታ ሂሮኖሪ ጋር የድጋፍ ስምምነቱን ፈርመዋ",
     "source": "Fana Media",
-    "publishedAt": "Thu, 24 Dec 2026 14:48:02 +0000"
+    "publishedAt": "Fri, 25 Dec 2026 13:18:03 +0000"
   },
   {
-    "title": "የተሻሻለው ሕገ መንግሥት የዜጎችን እኩል ተሳታፊነት ያጠናክራል – የሠመራ-ሎጊያ ከተማ ነዋሪዎች",
-    "summary": "አዲስ አበባ ታህሳስ 15፣ 2019 (ኤፍ ኤም ሲ) የተሻሻለው ህገ መንግሥት የዜጎችን እኩል ተሳታፊነትና ኅብረ ብሔራዊ አንድነት ያጠናክራል አሉ የሠመራ-ሎጊያ ከተማ ነዋሪዎች። የሕዝብ ተወካዮች ምክር ቤትና የፌዴሬሽን ምክር ቤት ባካሄዱት ልዩ የጋራ ስብሰባ በሀገራዊ ምክክሩ የቀረቡ ምክረ ሐሳቦችን መነሻ በማድረግ የሕገ መንግሥት ማሻሻያውን ማጽደቃቸው ይታወሳል። የሠመራ-ሎጊያ ከተማ ነዋሪዎች የሕገ መንግሥት ማሻ",
+    "title": "የገና አከባበር በተለያዩ የዓለም ሀገራት",
+    "summary": "አዲስ አበባ ታህሳስ 16፣ 2019 (ኤፍ ኤም ሲ) በተለያየ ባህል፣ ወግና ልማድ የሚከበር የስጦታ፣ የፍቅር፣ የመተሳሰብና የቤተሰብ አንድነት መገለጫ በዓል ገና። በአብዛኛው የዓለም ሀገራት ዲሴምበር 25 የሚከበረው ገና፣ በኢትዮጵያ እና በአንዳንድ የምሥራቅ ኦርቶዶክስ ሥርዓተ እምነትን በሚከተሉ ዘንድ ደግሞ ጃንዋሪ 6 እና 7 ይውላል። ይህም በሀገራት የቀን መቁጠሪያ ቀመር ልዩነት የሚከሰት ነው። በጀርመን ገና ",
     "source": "Fana Media",
-    "publishedAt": "Thu, 24 Dec 2026 13:28:42 +0000"
+    "publishedAt": "Fri, 25 Dec 2026 13:03:20 +0000"
+  },
+  {
+    "title": "ሕገ መንግሥታዊ ሥርዓት ለሀገራዊ ልዕልና",
+    "summary": "አዲስ አበባ፣ ታህሣሥ 16፣2019 (ኤፍ ኤም ሲ) ኢትዮጵያ የጀመረችውን ሁለንተናዊ የብልጽግና ጉዞ ይበልጥ ውጤታማና የሰመረ ለማድረግ ዘላቂ ሰላም፣ ጠንካራ ተቋማትና ፍትሐዊ የኢኮኖሚ ተጠቃሚነት ወሳኝ ናቸው። በዚህ ረገድ የሕገ መንግሥቱ መሻሻል ለሀገሪቱ ቀጣይ እድገትና መረጋጋት ትልቅ አቅም የሚፈጥር ታሪካዊ ምዕራፍ ነው። ሕገ መንግሥቱ የሁሉንም ዜጎችና ባለድርሻ አካላት ሀሳብ ባሳተፈ መልኩ ተሻሽሎ የጸደቀ እ",
+    "source": "Fana Media",
+    "publishedAt": "Fri, 25 Dec 2026 11:36:45 +0000"
   }
 ];
