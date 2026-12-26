@@ -3,6 +3,12 @@ export type NewsItem = { title: string; summary: string; source: string; publish
 
 export const latestNews: NewsItem[] = [
   {
+    "title": "A Neighbour in Every Season: Ethiopia’s Enduring Commitment to Peace, Stability and Sovereignty in Sudan",
+    "summary": "Addis Ababa, December 26, 2026 (FMC) — As renewed fighting in eastern Sudan brings fresh pressure to communities along Ethiopia’s western frontier, the relationship between the two neighbouring countries is once again being tested by a conflict whose consequen",
+    "source": "FBC English",
+    "publishedAt": "Sat, 26 Dec 2026 17:00:30 +0000"
+  },
+  {
     "title": "Two Peoples, One Shared Destiny: Ethiopia’s Commitment to Sudan’s Sovereignty and Lasting Peace",
     "summary": "Addis Ababa, December 26, 2026 (FMC) — When Prime Minister Abiy Ahmed travelled to Port Sudan on July 9, 2024, Ethiopia sent a message that reached far beyond the meeting room: even as war divided Sudan and threatened the stability of the wider region, its nei",
     "source": "FBC English",
@@ -61,12 +67,6 @@ export const latestNews: NewsItem[] = [
     "summary": "Addis Ababa, December 25, 2026 (FMC) – The African Union Commission welcomed signs of de-escalation in relations between Ethiopia and Sudan, following recent statements from both governments reaffirming their commitment to good-neighborly relations. In a state",
     "source": "FBC English",
     "publishedAt": "Fri, 25 Dec 2026 14:38:19 +0000"
-  },
-  {
-    "title": "Japan Provides Ethiopia JPY 405 Million Grant for Mine Clearance",
-    "summary": "Addis Ababa, December 2026 (FMC) – Ethiopia and Japan have signed a JPY 405 million (approximately USD 2.5 million) grant agreement to strengthen Ethiopia’s capacity to detect and clear landmines and unexploded ordnance (UXO), supporting civilian protection an",
-    "source": "FBC English",
-    "publishedAt": "Fri, 25 Dec 2026 14:33:27 +0000"
   },
   {
     "title": "የመከላከያ ምርምርና ልማት ማዕከል ያፀደቃቸውን የምርምር ፕሮጀክቶች ይፋ አደረገ",
