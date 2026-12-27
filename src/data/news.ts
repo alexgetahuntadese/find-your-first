@@ -3,20 +3,68 @@ export type NewsItem = { title: string; summary: string; source: string; publish
 
 export const latestNews: NewsItem[] = [
   {
+    "title": "ዐቢይ ሰው!",
+    "summary": "አዲስ አበባ ታህሣሥ 18፣ 2019 (ኤፍ ኤም ሲ) በዓለም ፖለቲካ ውስጥ የአንድ መሪ ተጽዕኖ የሚያስነሷቸው ሀገራዊና አህጉራዊ አጀንዳዎች በሚመሯቸው የለውጥ ሂደቶችና በሚያጠናክሯቸው የትብብር እድሎች እንዲሁም በሌሎች በጎ አርዓያነቶች ይለካል። የጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር) ስም በኢትዮጵያ የፖለቲካ፣ የኢኮኖሚ፣ የዲፕሎማሲና የልማት አቅጣጫዎች ላይ በተፈጠሩ ለውጦች እና በአህጉራዊ ጉዳዮች ላይ በተደ",
+    "source": "Fana Media",
+    "publishedAt": "Sun, 27 Dec 2026 13:54:25 +0000"
+  },
+  {
+    "title": "የብልጽግና ፓርቲ የመቐለ ከተማ ቅርንጫፍ የመጀመሪያው የአመራርና አባላት መድረክ ተካሄደ",
+    "summary": "አዲስ አበባ ታህሣሥ 18፣ 2019 (ኤፍ ኤም ሲ) የብልጽግና ፓርቲ የመቐለ ከተማ ቅርንጫፍ ጽህፈት ቤት የመጀመሪያው የአመራርና አባላት መድረክ ዛሬ ተካሂዷል። በመድረኩ ላይ በትግራይ ክልልና በመቐለ ከተማ ወቅታዊ ሁኔታ ላይ ሰፊ ውይይት የተደረገ ሲሆን፤ ተሳታፊዎቹ በቀጣይ በሚከናወኑ የፓርቲ ሥራዎች ላይ በትኩረት ለመንቀሳቀስ መስማማታቸው ተገልጿል። ይህ መድረክ የተካሄደው የፓርቲው የትግራይ ቅርንጫፍ ከፍተኛ ",
+    "source": "Fana Media",
+    "publishedAt": "Sun, 27 Dec 2026 11:14:06 +0000"
+  },
+  {
+    "title": "በትግራይ ክልል የሚንቀሳቀሱ የፖለቲካ ፓርቲዎች ለምርጫ እየተዘጋጁ ነው",
+    "summary": "አዲስ አበባ ታህሣሥ 18፣ 2019 (ኤፍ ኤም ሲ) በትግራይ ክልል የሚንቀሳቀሱ የፖለቲካ ፓርቲዎች በክልሉ ለሚካሄደው ምርጫ አስፈላጊውን ዝግጅት እያደረጉ ነው አሉ የፖለቲካ ፓርቲዎች የጋራ ምክር ቤት የትግራይ ቅርንጫፍ ሰብሳቢ አቶ አምዶም ገብረሥላሴ። ሰብሳቢው እንደገለጹት፣ ፓርቲዎቹ ምርጫው ሰላማዊ፣ ፍትሐዊና ተዓማኒ እንዲሆን ከኢትዮጵያ ብሔራዊ ምርጫ ቦርድ እና ሌሎች ባለድርሻዎች ጋር በመተባበር በትጋት ሲሰ",
+    "source": "Fana Media",
+    "publishedAt": "Sun, 27 Dec 2026 11:12:41 +0000"
+  },
+  {
+    "title": "የጠቅላይ ሚኒስትሩ አማካሪ ያጋለጧት ግብፅ",
+    "summary": "‎አዲስ አበባ ታህሳስ 18፣ 2019 (ኤፍ ኤም ሲ) በአፍሪካ ቀንድ ፖለቲካ አንዳንድ እንቅስቃሴዎች በጸጥታ ይጀምራሉ፤ ቆይተው ግን በአንድ ቃለ መጠይቅ ብርሃን፣ በድንበር ውጥረትና በዲፕሎማሲያዊ ምላሽ ይጋለጣሉ። ‎ ‎የጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር) የምስራቅ አፍሪካ ጉዳዮች አማካሪ አቶ ጌታቸው ረዳ በሆርን ሪቪው ባደረጉት ቃለ መጠይቅ ሱዳን ከፈለገችው ሀገር ጋር ወዳጅነት መመሥረት መብቷ ቢሆንም የግ",
+    "source": "Fana Media",
+    "publishedAt": "Sun, 27 Dec 2026 10:26:35 +0000"
+  },
+  {
+    "title": "ጠቅላይ ሚኒስትር ዐቢይ (ዶ/ር) ከአፍሪካውያን ተጽዕኖ ፈጣሪ ሰዎች መካከል አንዱ ሆኑ",
+    "summary": "አዲስ አበባ ታህሣሥ 18፣ 2019 (ኤፍ ኤም ሲ) ጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር) ከአፍሪካውያን ተጽዕኖ ፈጣሪ ሰዎች መካከል አንዱ ሆነዋል፡፡ አፍሪካ ኒውስ ባወጣው ዘገባ ጠቅላይ ሚኒስትር ዐቢይ (ዶ/ር) በመላው አፍሪካ አህጉር እና በዓለም ዙሪያ ተጽዕኖ እያሳደሩ ከሚገኙ ሰዎች መካከል ተገኝተዋል። በዚህም አፍሪካ ኒውስ ከዘረዘራቸው 100 ተጽዕኖ ፈጣሪዎች አፍሪካውያን መካከል አንዱ መሆን ችለዋል፡፡ ",
+    "source": "Fana Media",
+    "publishedAt": "Sun, 27 Dec 2026 09:48:51 +0000"
+  },
+  {
+    "title": "ዩናይትድ በሊጉ 3ኛ ድሉን ለማሳካት",
+    "summary": "አዲስ አበባ ታህሳስ 18፣ 2019 (ኤፍ ኤም ሲ) በ17ኛ ሳምንት የእንግሊዝ ፕሪሚየር ሊግ መርሐ ግብር በዛሬው ዕለት 3 ጨዋታዎች ይደረጋሉ፡፡ ምሽት 1 ሰዓት 30 ላይ ማንቼስተር ዩናይትድ በሜዳው ኦልድትራፎርድ ኖቲንግሃም ፎረስትን ያስተናግዳል፡፡ አስቸጋሪ የውድድር ዓመት እያሳለፈ የሚገኘው ማንቼስተር ዩናይትድ በውድድር ዓመቱ በሊጉ 3ኛ ድሉን ለማሳካት ይፋለማል፡፡ ኖቲንግሃም ፎረስት በበኩሉ ተከታታይ 2ኛ ድ",
+    "source": "Fana Media",
+    "publishedAt": "Sun, 27 Dec 2026 09:37:45 +0000"
+  },
+  {
+    "title": "ለጎረቤት ሀገራት ቅድሚያ የሚሰጠው የኢትዮጵያ ዲፕሎማሲ",
+    "summary": "አዲስ አበባ ታህሣሥ 18፣ 2019 (ኤፍ ኤም ሲ) ፈጣን እና ተለዋዋጭ በሆነው የዓለም አቀፍ ፖለቲካ ውስጥ የአንድ ሀገር የውጭ ጉዳይ ፖሊሲ ስኬት የሚለካው ከሩቅ ወዳጆቿ ይልቅ ከቅርብ ጎረቤቶቿ ጋር ባላት ትስስር ነው። ኢትዮጵያ የምትከተለው ለጎረቤት ሀገራት ቅድሚያ የመስጠት የዲፕሎማሲ ስትራቴጂ ደግሞ የዚሁ ማሳያ ነው። በዚህም የኢትዮጵያ ቅድሚያ ለጎረቤት የዲፕሎማሲ አቅጣጫ ለቀጣናዊ የኢኮኖሚ ውኅደት መፋጠን",
+    "source": "Fana Media",
+    "publishedAt": "Sun, 27 Dec 2026 09:11:53 +0000"
+  },
+  {
+    "title": "የኢትዮጵያ የሰላም ጥረት በሱዳን",
+    "summary": "አዲስ አበባ ታህሳስ 18፣ 2019 (ኤፍ ኤም ሲ) በዓለም አቀፍ ግንኙነት መርህ መሠረት የአንድ ሀገር ውስጣዊ መረጋጋት ከጎረቤቱ ደህንነት ጋር በቀጥታ የተቆራኘ ነው። ኢትዮጵያም ይህንን የጂኦፖለቲካ እውነታ በመገንዘብ ባለፉት ዓመታት ውስጥ በሱዳን የእርስ በርስ ጦርነትን ለማስቆም፣ ዲሞክራሲያዊ ሽግግርን ለመደገፍ እና ቀጣናዊ ሰላምን ለማስከበር ያላሰለሰ የመሪነት ሚና ተጫውታለች። የኢትዮጵያ የሰላም አደራዳሪነ",
+    "source": "Fana Media",
+    "publishedAt": "Sun, 27 Dec 2026 09:09:00 +0000"
+  },
+  {
+    "title": "የኢትዮጵያን ሉዓላዊነት የሚጠብቅ ብርቱ ክንድ፤ የሀገር መከላከያ ሠራዊት",
+    "summary": "አዲስ አበባ ታህሣሥ 18፣ 2019 (ኤፍ ኤም ሲ) በኢትዮጵያ ታሪክ ውስጥ የሀገር መከላከያ ሠራዊት የሉዓላዊነት ዋስትና እና የሀገራዊ አንድነት ዋና ምሰሶ ነው፡፡ ሰላምና አንድነትን ለማስከበር የሚከፍለው መስዋዕትነት ሁልጊዜም በታሪክ መዝገብ ላይ በደመቀ ቀለም ተጽፎ ይኖራል። በዓለም አቀፍ ተልዕኮ ስርም ሲሰማራ ለሀገራት የሰላም ዘብ መሆን የቻለ ኩሩ ሠራዊት ነው። ከለውጡ ዓመታት ወዲህ በተደረገው መሠረታዊ የ",
+    "source": "Fana Media",
+    "publishedAt": "Sun, 27 Dec 2026 07:14:10 +0000"
+  },
+  {
     "title": "ከሂሳብ ዶሴ ዓለም የተሰኘው መፅሐፍ",
     "summary": "አዲስ አበባ ታህሣሥ 18፣ 2019 (ኤፍ ኤም ሲ) ከሂሳብ ዶሴ ዓለም የተሰኘው መፅሐፍ በትናንትናው ዕለት ተመርቆ ለንባብ በቅቷል፡፡ የፋና ሚዲያ ኮርፖሬሽን ምክትል ዋና ሥራ አስፈጻሚ አቶ ውብሸት ወልዱ እና ባለቤታቸው ወ/ሮ ከበቡሽ ቲንኩ በጋራ የፃፉት ይህ መፅሐፍ በአማርኛና በአፋን ኦሮሞ ቋንቋዎች ነው ለአንባቢያን የቀረበው፡፡ ይህ ከሂሳብ ዶሴ ዓለም የተሰኘው መጽሀፍ የአካውንቲንግ መሰረታዊ ጽንሰ ሃሳቦች፣ ",
     "source": "Fana Media",
     "publishedAt": "Sun, 27 Dec 2026 06:32:47 +0000"
   },
   {
-    "title": "የሱዳን ቀውስን ለማርገብ የጠቅላይ ሚኒስትር ዐቢይ (ዶ/ር) የዲፕሎማሲ ጥረት",
-    "summary": "አዲስ አበባ ታህሳስ 18፣ 2019 (ኤፍ ኤም ሲ) በአፍሪካ ቀንድ የሚነሳ የፖለቲካ ቀውስ በተፈጠረበት ሀገር ብቻ አይወሰንም፤ የጎረቤት ሀገራትን ሰላም፣ ደህንነትና የኢኮኖሚ ትስስርም ይፈትናል። ከዚህ አንጻር በሱዳን የተከሰተው ቀውስ ለኢትዮጵያ የጎረቤት ሀገር ጉዳይ ብቻ ሳይሆን የቀጣናዊ ሰላምና መረጋጋት ፈተና ነው። ይህንን ቀውስ ለማርገብ ኢትዮጵያ በተለያዩ ወቅቶች ያደረገቻቸው የዲፕሎማሲ ጥረቶች በሦስት ዋ",
-    "source": "Fana Media",
-    "publishedAt": "Sun, 27 Dec 2026 06:18:16 +0000"
-  },
-  {
     "title": "The Record, Not the Rumour: Understanding Ethiopia’s Role in Sudan’s Search for Peace",
-    "summary": "Addis Ababa, December 27, 2026 (FMC) — As Sudan’s devastating conflict continues to destabilize the Horn of Africa, the narratives surrounding Ethiopia’s role in the crisis have become increasingly consequential. Competing claims and political accusations risk",
+    "summary": "Addis Ababa, December 27, 2026 (FMC) — As Sudan’s devastating conflict continues to threaten stability in the Horn of Africa, the narratives surrounding Ethiopia’s role in the crisis have become increasingly consequential. Competing claims and political accusa",
     "source": "FBC English",
     "publishedAt": "Sun, 27 Dec 2026 05:09:18 +0000"
   },
@@ -25,53 +73,5 @@ export const latestNews: NewsItem[] = [
     "summary": "Addis Ababa, December 27, 2026 (FMC) — Sudanese political analyst Ehab Mohammed Madibo said Egypt was exacerbating Sudan’s ongoing conflict through its military presence in Blue Nile State, which borders Ethiopia. Madibo, Editor-in-Chief of Idrak newspaper, sa",
     "source": "FBC English",
     "publishedAt": "Sun, 27 Dec 2026 04:55:05 +0000"
-  },
-  {
-    "title": "A Neighbour in Every Season: Ethiopia’s Enduring Commitment to Peace, Stability and Sovereignty in Sudan",
-    "summary": "Addis Ababa, December 26, 2026 (FMC) — As renewed fighting in eastern Sudan brings fresh pressure to communities along Ethiopia’s western frontier, the relationship between the two neighbouring countries is once again being tested by a conflict whose consequen",
-    "source": "FBC English",
-    "publishedAt": "Sat, 26 Dec 2026 17:00:30 +0000"
-  },
-  {
-    "title": "የተቀናጀ የአደጋ ቅድመ ማስጠንቀቂያ ሥርዓት ለዘላቂና ለአደጋ የማይበገር እድገት ወሳኝ ነው – የኢትዮጵያ ሚቲዎሮሎጂ ኢንስቲትዩት",
-    "summary": "አዲስ አበባ ታህሳስ 17፣ 2019 (ኤፍ ኤም ሲ) የተሳለጠና የተቀናጀ የአደጋ ቅድመ ማስጠንቀቂያ ሥርዓት መገንባትና ተደራሽነቱን ማረጋገጥ ቀጣይነት ያለውና ለአደጋ የማይበገር እድገትን ዕውን ለማድረግ ወሳኝ ነው አሉ የኢትዮጵያ የሚቲዎሮሎጂ ኢንስቲትዩት ምክትል ዋና ዳይሬክተር አሳምነው ተሾመ (ዶ/ር):: የኢትዮጵያ የሚቲዎሮሎጂ ኢንስቲትዩት ዲጂታል የቅድመ ማስጠንቀቂያ ሥርዓት ለሁሉም በሚል መሪ ቃል በሀዋሳ ከ",
-    "source": "Fana Media",
-    "publishedAt": "Sat, 26 Dec 2026 16:09:41 +0000"
-  },
-  {
-    "title": "Two Peoples, One Shared Destiny: Ethiopia’s Commitment to Sudan’s Sovereignty and Lasting Peace",
-    "summary": "Addis Ababa, December 26, 2026 (FMC) — When Prime Minister Abiy Ahmed travelled to Port Sudan on July 9, 2024, Ethiopia sent a message that reached far beyond the meeting room: even as war divided Sudan and threatened the stability of the wider region, its nei",
-    "source": "FBC English",
-    "publishedAt": "Sat, 26 Dec 2026 14:26:25 +0000"
-  },
-  {
-    "title": "ኢትዮጵያ፦ የሱዳን ሰላም አጋር",
-    "summary": "አዲስ አበባ ታህሣሥ 17፣ 2019 (ኤፍ ኤም ሲ) ሰላም የአንድ ሀገር የውስጥ ጉዳይ ብቻ ሳይሆን የጎረቤት ሀገራትን ደህንነት፣ የሕዝቦችን ተስፋ እና የቀጣናውን የጋራ እድገት የሚወስን መሠረታዊ ጉዳይ ነው። በተለይም በታሪክ፣ በጂኦግራፊና በሕዝብ ለሕዝብ ግንኙነት ጥልቅ ትስስር ላላቸው ሀገራት የአንዱ መረጋጋት የሌላው ሰላም መሠረት ነው። ኢትዮጵያና ሱዳን ይህንን እውነታ በረጅም ዘመናት የተሻገረ ግንኙነታቸው ",
-    "source": "Fana Media",
-    "publishedAt": "Sat, 26 Dec 2026 14:16:05 +0000"
-  },
-  {
-    "title": "“No Peace Next Door Without Peace at Home”: Ethiopia’s Commitment to Sudan and the Horn of Africa",
-    "summary": "Addis Ababa, December 26, 2026 (FMC) — A conflict does not have to cross a national border to affect the country next door. Sometimes its consequences arrive through displaced families, disrupted livelihoods, insecurity in border communities, interrupted econo",
-    "source": "FBC English",
-    "publishedAt": "Sat, 26 Dec 2026 12:04:18 +0000"
-  },
-  {
-    "title": "When Sudan Hurts, Ethiopia Feels It: The Heart of Ethiopia’s Neighbour First Diplomacy",
-    "summary": "Addis Ababa, December 26, 2026 (FMC) — “Sudan’s peace is our peace.” The recent declaration by Ethiopian Prime Minister Abiy Ahmed (PhD) captures the conviction behind Ethiopia’s Neighbour First diplomatic approach: the belief that the security, stability and ",
-    "source": "FBC English",
-    "publishedAt": "Sat, 26 Dec 2026 11:54:36 +0000"
-  },
-  {
-    "title": "በትግራይ ክልል የህዝቡን የልማትና የኢኮኖሚ ተጠቃሚነት ለማረጋገጥ ውጤታማ ስራዎች ተሰርተዋል",
-    "summary": "አዲስ አበባ ታህሣሥ 17፣ 2019 (ኤፍ ኤም ሲ) በትግራይ ክልል ባለፉት ሦስት ወራት ሰላምን ከማጽናት በተጓዳኝ የህዝቡን የልማትና የኢኮኖሚ ተጠቃሚነት ለማረጋገጥ የተደረገው ጥረት ውጤታማ ነው አሉ የባለአደራ አስተዳደሩ የኮሙኒኬሽን ጉዳዮች ቢሮ ኃላፊ ዳሞራ ያሕያ። በክልሉ ባለፉት ሦስት ወራት በሰላም ማስፈን፣ በልማትና በማኅበራዊ አገልግሎት ዘርፎች አበረታች ውጤቶች መመዝገባቸውን ገልፀዋል። የባለአደራ አስተ",
-    "source": "Fana Media",
-    "publishedAt": "Sat, 26 Dec 2026 11:36:35 +0000"
-  },
-  {
-    "title": "ሉዓላዊነት መሠረት ፤ ገለልተኝነት መርህ! …የኢትዮጵያ አቋም",
-    "summary": "አዲስ አበባ ታህሳስ 17፣2019 (ኤፍ ኤም ሲ) በዓለም አቀፍ ግንኙነት ውስጥ የአንድ ሀገር ብሔራዊ ጥቅም ከጎረቤቶቹ እጣ ፈንታ ተነጥሎ ሊታይ አይችልም። በመሆኑም ዘላቂ የሆነን ሰላምና የጋራ ብልጽግና ዕጣ ፈንታን በጋራ ለመገንባት የመጀመሪያው መሠረት የሀገራት እርስ በርስ መከባበር ነው። ኢትዮጵያም በዲፕሎማሲያዊ ግንኙነቶቿ ውስጥ የምትከተለው መንገድ በግልጽ በሁለት የማይናወጡ ምሰሶዎች ላይ የቆመ ነው። በጸ",
-    "source": "Fana Media",
-    "publishedAt": "Sat, 26 Dec 2026 11:27:00 +0000"
   }
 ];
