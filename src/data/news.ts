@@ -3,16 +3,52 @@ export type NewsItem = { title: string; summary: string; source: string; publish
 
 export const latestNews: NewsItem[] = [
   {
+    "title": "ከሂሳብ ዶሴ ዓለም የተሰኘው መፅሐፍ",
+    "summary": "አዲስ አበባ ታህሣሥ 18፣ 2019 (ኤፍ ኤም ሲ) ከሂሳብ ዶሴ ዓለም የተሰኘው መፅሐፍ በትናንትናው ዕለት ተመርቆ ለንባብ በቅቷል፡፡ የፋና ሚዲያ ኮርፖሬሽን ምክትል ዋና ሥራ አስፈጻሚ አቶ ውብሸት ወልዱ እና ባለቤታቸው ወ/ሮ ከበቡሽ ቲንኩ በጋራ የፃፉት ይህ መፅሐፍ በአማርኛና በአፋን ኦሮሞ ቋንቋዎች ነው ለአንባቢያን የቀረበው፡፡ ይህ ከሂሳብ ዶሴ ዓለም የተሰኘው መጽሀፍ የአካውንቲንግ መሰረታዊ ጽንሰ ሃሳቦች፣ ",
+    "source": "Fana Media",
+    "publishedAt": "Sun, 27 Dec 2026 06:32:47 +0000"
+  },
+  {
+    "title": "የሱዳን ቀውስን ለማርገብ የጠቅላይ ሚኒስትር ዐቢይ (ዶ/ር) የዲፕሎማሲ ጥረት",
+    "summary": "አዲስ አበባ ታህሳስ 18፣ 2019 (ኤፍ ኤም ሲ) በአፍሪካ ቀንድ የሚነሳ የፖለቲካ ቀውስ በተፈጠረበት ሀገር ብቻ አይወሰንም፤ የጎረቤት ሀገራትን ሰላም፣ ደህንነትና የኢኮኖሚ ትስስርም ይፈትናል። ከዚህ አንጻር በሱዳን የተከሰተው ቀውስ ለኢትዮጵያ የጎረቤት ሀገር ጉዳይ ብቻ ሳይሆን የቀጣናዊ ሰላምና መረጋጋት ፈተና ነው። ይህንን ቀውስ ለማርገብ ኢትዮጵያ በተለያዩ ወቅቶች ያደረገቻቸው የዲፕሎማሲ ጥረቶች በሦስት ዋ",
+    "source": "Fana Media",
+    "publishedAt": "Sun, 27 Dec 2026 06:18:16 +0000"
+  },
+  {
+    "title": "The Record, Not the Rumour: Understanding Ethiopia’s Role in Sudan’s Search for Peace",
+    "summary": "Addis Ababa, December 27, 2026 (FMC) — As Sudan’s devastating conflict continues to destabilize the Horn of Africa, the narratives surrounding Ethiopia’s role in the crisis have become increasingly consequential. Competing claims and political accusations risk",
+    "source": "FBC English",
+    "publishedAt": "Sun, 27 Dec 2026 05:09:18 +0000"
+  },
+  {
+    "title": "Sudanese Analyst Accuses Egypt of Fueling Sudan Conflict with 5,000 Troops in Blue Nile State",
+    "summary": "Addis Ababa, December 27, 2026 (FMC) — Sudanese political analyst Ehab Mohammed Madibo said Egypt was exacerbating Sudan’s ongoing conflict through its military presence in Blue Nile State, which borders Ethiopia. Madibo, Editor-in-Chief of Idrak newspaper, sa",
+    "source": "FBC English",
+    "publishedAt": "Sun, 27 Dec 2026 04:55:05 +0000"
+  },
+  {
     "title": "A Neighbour in Every Season: Ethiopia’s Enduring Commitment to Peace, Stability and Sovereignty in Sudan",
     "summary": "Addis Ababa, December 26, 2026 (FMC) — As renewed fighting in eastern Sudan brings fresh pressure to communities along Ethiopia’s western frontier, the relationship between the two neighbouring countries is once again being tested by a conflict whose consequen",
     "source": "FBC English",
     "publishedAt": "Sat, 26 Dec 2026 17:00:30 +0000"
   },
   {
+    "title": "የተቀናጀ የአደጋ ቅድመ ማስጠንቀቂያ ሥርዓት ለዘላቂና ለአደጋ የማይበገር እድገት ወሳኝ ነው – የኢትዮጵያ ሚቲዎሮሎጂ ኢንስቲትዩት",
+    "summary": "አዲስ አበባ ታህሳስ 17፣ 2019 (ኤፍ ኤም ሲ) የተሳለጠና የተቀናጀ የአደጋ ቅድመ ማስጠንቀቂያ ሥርዓት መገንባትና ተደራሽነቱን ማረጋገጥ ቀጣይነት ያለውና ለአደጋ የማይበገር እድገትን ዕውን ለማድረግ ወሳኝ ነው አሉ የኢትዮጵያ የሚቲዎሮሎጂ ኢንስቲትዩት ምክትል ዋና ዳይሬክተር አሳምነው ተሾመ (ዶ/ር):: የኢትዮጵያ የሚቲዎሮሎጂ ኢንስቲትዩት ዲጂታል የቅድመ ማስጠንቀቂያ ሥርዓት ለሁሉም በሚል መሪ ቃል በሀዋሳ ከ",
+    "source": "Fana Media",
+    "publishedAt": "Sat, 26 Dec 2026 16:09:41 +0000"
+  },
+  {
     "title": "Two Peoples, One Shared Destiny: Ethiopia’s Commitment to Sudan’s Sovereignty and Lasting Peace",
     "summary": "Addis Ababa, December 26, 2026 (FMC) — When Prime Minister Abiy Ahmed travelled to Port Sudan on July 9, 2024, Ethiopia sent a message that reached far beyond the meeting room: even as war divided Sudan and threatened the stability of the wider region, its nei",
     "source": "FBC English",
     "publishedAt": "Sat, 26 Dec 2026 14:26:25 +0000"
+  },
+  {
+    "title": "ኢትዮጵያ፦ የሱዳን ሰላም አጋር",
+    "summary": "አዲስ አበባ ታህሣሥ 17፣ 2019 (ኤፍ ኤም ሲ) ሰላም የአንድ ሀገር የውስጥ ጉዳይ ብቻ ሳይሆን የጎረቤት ሀገራትን ደህንነት፣ የሕዝቦችን ተስፋ እና የቀጣናውን የጋራ እድገት የሚወስን መሠረታዊ ጉዳይ ነው። በተለይም በታሪክ፣ በጂኦግራፊና በሕዝብ ለሕዝብ ግንኙነት ጥልቅ ትስስር ላላቸው ሀገራት የአንዱ መረጋጋት የሌላው ሰላም መሠረት ነው። ኢትዮጵያና ሱዳን ይህንን እውነታ በረጅም ዘመናት የተሻገረ ግንኙነታቸው ",
+    "source": "Fana Media",
+    "publishedAt": "Sat, 26 Dec 2026 14:16:05 +0000"
   },
   {
     "title": "“No Peace Next Door Without Peace at Home”: Ethiopia’s Commitment to Sudan and the Horn of Africa",
@@ -27,51 +63,15 @@ export const latestNews: NewsItem[] = [
     "publishedAt": "Sat, 26 Dec 2026 11:54:36 +0000"
   },
   {
-    "title": "Ethiopia Calls for Immediate Ceasefire in Eastern Sudan",
-    "summary": "Addis Ababa, December 26, 2026 (FMC) — Ethiopia has called for an immediate ceasefire and a negotiated resolution to the escalating conflict between the Sudanese Armed Forces (SAF) and the Rapid Support Forces (RSF) in eastern Sudan, warning that the fighting ",
-    "source": "FBC English",
-    "publishedAt": "Sat, 26 Dec 2026 11:14:47 +0000"
-  },
-  {
-    "title": "Why Peace in Sudan Is a Strategic National Interest for Ethiopia",
-    "summary": "Addis Ababa, December 26, 2029(FMC) – Sudan’s prolonged conflict is no longer solely a domestic crisis. Its implications extend across borders, affecting regional security, diplomatic relations, economic cooperation and the broader stability of the Horn of Afr",
-    "source": "FBC English",
-    "publishedAt": "Sat, 26 Dec 2026 08:58:06 +0000"
-  },
-  {
-    "title": "የወንዝ ዳርቻ ልማት – ለትውልድ የሚሻገር እሴት",
-    "summary": "አዲስ አበባ፣ ታህሣሥ 16፣ 2019 (ኤፍ ኤም ሲ) ከተሞች የልማት፣ የኢኮኖሚ እድገት እና የማኅበራዊ ለውጥ ማዕከላት ናቸው፡፡ ይሁን እንጂ የከተሞች መስፋፋት ከተፈጥሮ ጥበቃ ጋር ካልተቆራኘ እና ሚዛኑ ሲዛባ የከተሞች ሕልውና አደጋ ውስጥ ይገባል፡፡ የሚያምሩ ሕንፃዎችና ዘመናዊ መሠረተ ልማቶች በከተሞች ሲገነቡ ለተፈጥሮ ሀብት ጥበቃ ትኩረት ካልተሰጠ ቀጣይ ትውልድ የሚወርሰው ጤናማ ያልሆነ ሥነ ምህዳርን ይሆናል",
+    "title": "በትግራይ ክልል የህዝቡን የልማትና የኢኮኖሚ ተጠቃሚነት ለማረጋገጥ ውጤታማ ስራዎች ተሰርተዋል",
+    "summary": "አዲስ አበባ ታህሣሥ 17፣ 2019 (ኤፍ ኤም ሲ) በትግራይ ክልል ባለፉት ሦስት ወራት ሰላምን ከማጽናት በተጓዳኝ የህዝቡን የልማትና የኢኮኖሚ ተጠቃሚነት ለማረጋገጥ የተደረገው ጥረት ውጤታማ ነው አሉ የባለአደራ አስተዳደሩ የኮሙኒኬሽን ጉዳዮች ቢሮ ኃላፊ ዳሞራ ያሕያ። በክልሉ ባለፉት ሦስት ወራት በሰላም ማስፈን፣ በልማትና በማኅበራዊ አገልግሎት ዘርፎች አበረታች ውጤቶች መመዝገባቸውን ገልፀዋል። የባለአደራ አስተ",
     "source": "Fana Media",
-    "publishedAt": "Fri, 25 Dec 2026 16:53:00 +0000"
+    "publishedAt": "Sat, 26 Dec 2026 11:36:35 +0000"
   },
   {
-    "title": "Harar Expands Adventure Tourism to Diversify Visitor Experiences",
-    "summary": "Addis Ababa, December 25, 2026 (FMC) – Harari Regional State is expanding adventure tourism attractions, including mountain hiking, camping, wildlife experiences and cultural performances, to diversify its tourism offerings and encourage visitors to stay longe",
-    "source": "FBC English",
-    "publishedAt": "Fri, 25 Dec 2026 14:43:51 +0000"
-  },
-  {
-    "title": "Lalibela Readies to Welcome Christmas Visitors, Highlights Wider Heritage Attractions",
-    "summary": "Addis Ababa, December 25, 2026 (FMC) – The historic Ethiopian town of Lalibela has completed preparations to welcome domestic and international visitors expected to attend the Ethiopian Christmas celebrations, the town administration said. Lalibela Mayor Fikre",
-    "source": "FBC English",
-    "publishedAt": "Fri, 25 Dec 2026 14:43:10 +0000"
-  },
-  {
-    "title": "IGAD Welcomes Ethiopia-Sudan Engagement, Urges Continued Efforts for Peace",
-    "summary": "Addis Ababa, December 25, 2026 (FMC) – The Intergovernmental Authority on Development (IGAD) welcomed Ethiopia’s statement on the situation in Sudan and the Sudanese authorities’ positive response, describing the developments as a constructive step toward stre",
-    "source": "FBC English",
-    "publishedAt": "Fri, 25 Dec 2026 14:39:46 +0000"
-  },
-  {
-    "title": "African Union Welcomes De-escalation between Ethiopia and Sudan",
-    "summary": "Addis Ababa, December 25, 2026 (FMC) – The African Union Commission welcomed signs of de-escalation in relations between Ethiopia and Sudan, following recent statements from both governments reaffirming their commitment to good-neighborly relations. In a state",
-    "source": "FBC English",
-    "publishedAt": "Fri, 25 Dec 2026 14:38:19 +0000"
-  },
-  {
-    "title": "የመከላከያ ምርምርና ልማት ማዕከል ያፀደቃቸውን የምርምር ፕሮጀክቶች ይፋ አደረገ",
-    "summary": "አዲስ አበባ ታህሳስ 16፣ 2019 (ኤፍ ኤም ሲ) የመከላከያ ምርምርና ልማት ማዕከል በተለያዩ መመዘኛዎች ተመርጠው የፀደቁ የምርምር ፕሮጀክቶችን ይፋ በማድረግ የትግበራ ሥራቸውን አስጀምሯል። የኢፌዲሪ አየር ኃይል ዋና አዛዥና የመከላከያ ምርምርና ልማት ካውንስል ሰብሳቢ ሌተናል ጄኔራል ይልማ መርዳሳ፤ የምርምር ሥራዎች በጥናትና በሰነድ ደረጃ ብቻ ሳይቀሩ ወደ ተግባር በመግባት ተጨባጭ ውጤት ማስመዝገብ እንደሚገ",
+    "title": "ሉዓላዊነት መሠረት ፤ ገለልተኝነት መርህ! …የኢትዮጵያ አቋም",
+    "summary": "አዲስ አበባ ታህሳስ 17፣2019 (ኤፍ ኤም ሲ) በዓለም አቀፍ ግንኙነት ውስጥ የአንድ ሀገር ብሔራዊ ጥቅም ከጎረቤቶቹ እጣ ፈንታ ተነጥሎ ሊታይ አይችልም። በመሆኑም ዘላቂ የሆነን ሰላምና የጋራ ብልጽግና ዕጣ ፈንታን በጋራ ለመገንባት የመጀመሪያው መሠረት የሀገራት እርስ በርስ መከባበር ነው። ኢትዮጵያም በዲፕሎማሲያዊ ግንኙነቶቿ ውስጥ የምትከተለው መንገድ በግልጽ በሁለት የማይናወጡ ምሰሶዎች ላይ የቆመ ነው። በጸ",
     "source": "Fana Media",
-    "publishedAt": "Fri, 25 Dec 2026 14:26:42 +0000"
+    "publishedAt": "Sat, 26 Dec 2026 11:27:00 +0000"
   }
 ];
