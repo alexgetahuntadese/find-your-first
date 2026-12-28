@@ -3,6 +3,12 @@ export type NewsItem = { title: string; summary: string; source: string; publish
 
 export const latestNews: NewsItem[] = [
   {
+    "title": "While Iago Manipulates, Ethiopia Stands for Sudan: The Contrast Between Exploitation and Solidarity",
+    "summary": "Addis Ababa, December 28, 2026 (FMC) – In Shakespeare’s Othello, Iago’s greatest achievement is not defeating an adversary through open confrontation, but manipulating the circumstances around him. He exploits existing divisions, disguises self-interest as loy",
+    "source": "FBC English",
+    "publishedAt": "Mon, 28 Dec 2026 12:43:43 +0000"
+  },
+  {
     "title": "While Others Calculated, Ethiopia Kept Working for Sudan’s Peace",
     "summary": "Addis Ababa, December 28, 2026 (FMC) — A neighbouring country’s commitment is most clearly tested when its neighbour is in distress. When Sudan descended into a devastating war, the question was no longer simply who expressed concern, but who remained engaged ",
     "source": "FBC English",
@@ -67,11 +73,5 @@ export const latestNews: NewsItem[] = [
     "summary": "አዲስ አበባ፣ ታህሣሥ 18፣ 2019 (ኤፍ ኤም ሲ) በ11ኛ ሳምንት የሲቢኢ ኢትዮጵያ ፕሪሚየር ሊግ መርሐ ግብር ኢትዮጵያ ንግድ ባንክ ወላይታ ድቻን 1 ለ 0 በሆነ ውጤት አሸንፏል፡፡ አዲስ አበባ ስታዲየም ቀን 9:30 ላይ በተደረገው ጨዋታ የኢትዮጵያ ንግድ ባንክን ብቸኛ የማሸነፊያ ግብ ሲሞን ፒተር ከመረብ አሳርፏል፡፡ ቀን 9:00 በሀዋሳ ዩኒቨርሲቲ ስታዲየም በተደረገ የሊጉ ጨዋታ ነገሌ አርሲ […] The p",
     "source": "Fana Media",
     "publishedAt": "Sun, 27 Dec 2026 15:46:48 +0000"
-  },
-  {
-    "title": "ዐቢይ ሰው!",
-    "summary": "አዲስ አበባ ታህሣሥ 18፣ 2019 (ኤፍ ኤም ሲ) በዓለም ፖለቲካ ውስጥ የአንድ መሪ ተጽዕኖ የሚያስነሷቸው ሀገራዊና አህጉራዊ አጀንዳዎች በሚመሯቸው የለውጥ ሂደቶችና በሚያጠናክሯቸው የትብብር እድሎች እንዲሁም በሌሎች በጎ አርዓያነቶች ይለካል። የጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር) ስም በኢትዮጵያ የፖለቲካ፣ የኢኮኖሚ፣ የዲፕሎማሲና የልማት አቅጣጫዎች ላይ በተፈጠሩ ለውጦች እና በአህጉራዊ ጉዳዮች ላይ በተደ",
-    "source": "Fana Media",
-    "publishedAt": "Sun, 27 Dec 2026 13:54:25 +0000"
   }
 ];
