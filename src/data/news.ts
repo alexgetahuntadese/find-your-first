@@ -3,6 +3,60 @@ export type NewsItem = { title: string; summary: string; source: string; publish
 
 export const latestNews: NewsItem[] = [
   {
+    "title": "While Others Calculated, Ethiopia Kept Working for Sudan’s Peace",
+    "summary": "Addis Ababa, December 28, 2026 (FMC) — A neighbouring country’s commitment is most clearly tested when its neighbour is in distress. When Sudan descended into a devastating war, the question was no longer simply who expressed concern, but who remained engaged ",
+    "source": "FBC English",
+    "publishedAt": "Mon, 28 Dec 2026 12:15:04 +0000"
+  },
+  {
+    "title": "Addis Ababa’s Urban Renewal Puts People, Quality of Life at the Centre",
+    "summary": "Addis Ababa, December 28, 2026 (FMC) – Addis Ababa’s ongoing urban renewal is transforming previously degraded and polluted areas into greener, more accessible and liveable spaces, reflecting a development approach that places people’s dignity and quality of l",
+    "source": "FBC English",
+    "publishedAt": "Mon, 28 Dec 2026 11:22:50 +0000"
+  },
+  {
+    "title": "Ethiopia Links Neighbouring Countries’ Peace to Shared Security and Regional Prosperity",
+    "summary": "Addis Ababa, December 28, 2026 (FMC) – Ethiopia has reaffirmed its commitment to strengthening regional peace, security and economic integration, describing stability in neighbouring countries as essential to its own national interests and the shared prosperit",
+    "source": "FBC English",
+    "publishedAt": "Mon, 28 Dec 2026 07:39:51 +0000"
+  },
+  {
+    "title": "Ethiopia Says Horn of Africa Peace Is Integral to Its National Security",
+    "summary": "Addis Ababa, December 28, 2026 (FMC) – Ethiopia has reaffirmed that peace, stability and respect for sovereignty across the Horn of Africa are essential to its national interests, pledging to continue prioritising dialogue and diplomatic engagement in addressi",
+    "source": "FBC English",
+    "publishedAt": "Mon, 28 Dec 2026 07:35:59 +0000"
+  },
+  {
+    "title": "From Humanitarian Solidarity to Peace Diplomacy: Ethiopia’s Engagement in Sudan",
+    "summary": "Addis Ababa, December 27, 2026 (FMC) – Ethiopia’s longstanding commitment to peace, stability and humanitarian support for Sudan, articulated by Prime Minister Abiy Ahmed at an international conference in Addis Ababa in February 2025, continues to underpin the",
+    "source": "FBC English",
+    "publishedAt": "Mon, 28 Dec 2026 06:00:27 +0000"
+  },
+  {
+    "title": "From Khartoum to Port Sudan: PM Abiy’s Diplomatic Efforts to Ease Sudan’s Crisis",
+    "summary": "Addis Ababa, December 27, 2026 (FMC) – Prime Minister Abiy Ahmed’s diplomatic engagement with Sudan at critical moments in the country’s political crisis reflects Ethiopia’s continued efforts to promote dialogue and a peaceful resolution to the conflict in its",
+    "source": "FBC English",
+    "publishedAt": "Mon, 28 Dec 2026 05:56:14 +0000"
+  },
+  {
+    "title": "PM Abiy Ahmed Named Among Africa’s 100 Most Influential People… See more",
+    "summary": "Addis Ababa, December 27, 2026 (FMC) – Ethiopian Prime Minister Abiy Ahmed(PhD.) has been named among Africa’s 100 most influential people, in a list published by Africanews. According to the report, Prime Minister Abiy is among prominent African figures whose",
+    "source": "FBC English",
+    "publishedAt": "Mon, 28 Dec 2026 05:52:15 +0000"
+  },
+  {
+    "title": "Getachew Reda Warns of External Interference in Sudan’s Conflict, Security Implications for Ethiopia",
+    "summary": "Addis Ababa, December 27, 2026 (FMC) – Ethiopia has expressed concern over external interference in Sudan’s conflict, warning that the prolonged instability is creating growing security challenges along its borders and undermining prospects for peace in the ne",
+    "source": "FBC English",
+    "publishedAt": "Mon, 28 Dec 2026 05:50:24 +0000"
+  },
+  {
+    "title": "የአፋር ክልል የቀድሞ ርዕሰ መስተዳድር ኢስማኢል አሊ ሲሮ ከዚህ ዓለም በሞት ተለዩ",
+    "summary": "አዲስ አበባ፣ ታህሣሥ 19፣ 2019 (ኤፍ ኤም ሲ) የአፋር ክልል የቀድሞ ርዕሰ መስተዳድር አቶ ኢስማኢል አሊ ሲሮ ከዚህ ዓለም በሞት ተለይተዋል።የአፋር ክልልን ለበርካታ ዓመታት በአመራርነት ያገለገሉት አቶ ኢስማኢል አሊ ሲሮ ባደረባቸው ሕመም በህክምና ሲረዱ ቆይተው ዛሬ ማለዳ ህይወታቸው ማለፉን የክልሉ ኮሙኒኬሽን መረጃ አመልክቷል።የአቶ ኢስማኢል አሊ ሲሮ የቀብር ሥነ ሥርዓት በነገው ዕለት በሰመራ ከተማ እን",
+    "source": "Fana Media",
+    "publishedAt": "Mon, 28 Dec 2026 05:49:00 +0000"
+  },
+  {
     "title": "ማንቼስተር ዩናይትድ ኖቲንግህሃም ፎረስትን በማሸነፍ ከወራጅ ቀጣና ወጣ",
     "summary": "አዲስ አበባ ታህሣሥ 18፣ 2019 (ኤፍ ኤም ሲ) በ17ኛ ሳምንት የእንግሊዝ ፕሪሚየር ሊግ መርሐ ግብር ማንቼስተር ዩናይትድ ኖቲንግህሃም ፎረስትን 2 ለ 0 በሆነ ውጤት በማሸነፍ ከወራጅ ቀጣና ወጣ። ምሽት 1 ሰዓት 30 ላይ በተካሄደው ጨዋታ በሊጉ 20ኛ ላይ ተቀምጦ የነበረው ማንቼስተር ዩናይትድ በሜዳው ኦልድትራፎርድ ኖቲንግሃም ፎረስትን በመርታት 17ኛ ደረጃ ላይ ተቀምጧል። የማንቼስተር ዩናይትድን የድል ግቦ",
     "source": "Fana Media",
@@ -19,59 +73,5 @@ export const latestNews: NewsItem[] = [
     "summary": "አዲስ አበባ ታህሣሥ 18፣ 2019 (ኤፍ ኤም ሲ) በዓለም ፖለቲካ ውስጥ የአንድ መሪ ተጽዕኖ የሚያስነሷቸው ሀገራዊና አህጉራዊ አጀንዳዎች በሚመሯቸው የለውጥ ሂደቶችና በሚያጠናክሯቸው የትብብር እድሎች እንዲሁም በሌሎች በጎ አርዓያነቶች ይለካል። የጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር) ስም በኢትዮጵያ የፖለቲካ፣ የኢኮኖሚ፣ የዲፕሎማሲና የልማት አቅጣጫዎች ላይ በተፈጠሩ ለውጦች እና በአህጉራዊ ጉዳዮች ላይ በተደ",
     "source": "Fana Media",
     "publishedAt": "Sun, 27 Dec 2026 13:54:25 +0000"
-  },
-  {
-    "title": "የብልጽግና ፓርቲ የመቐለ ከተማ ቅርንጫፍ የመጀመሪያው የአመራርና አባላት መድረክ ተካሄደ",
-    "summary": "አዲስ አበባ ታህሣሥ 18፣ 2019 (ኤፍ ኤም ሲ) የብልጽግና ፓርቲ የመቐለ ከተማ ቅርንጫፍ ጽህፈት ቤት የመጀመሪያው የአመራርና አባላት መድረክ ዛሬ ተካሂዷል። በመድረኩ ላይ በትግራይ ክልልና በመቐለ ከተማ ወቅታዊ ሁኔታ ላይ ሰፊ ውይይት የተደረገ ሲሆን፤ ተሳታፊዎቹ በቀጣይ በሚከናወኑ የፓርቲ ሥራዎች ላይ በትኩረት ለመንቀሳቀስ መስማማታቸው ተገልጿል። ይህ መድረክ የተካሄደው የፓርቲው የትግራይ ቅርንጫፍ ከፍተኛ ",
-    "source": "Fana Media",
-    "publishedAt": "Sun, 27 Dec 2026 11:14:06 +0000"
-  },
-  {
-    "title": "በትግራይ ክልል የሚንቀሳቀሱ የፖለቲካ ፓርቲዎች ለምርጫ እየተዘጋጁ ነው",
-    "summary": "አዲስ አበባ ታህሣሥ 18፣ 2019 (ኤፍ ኤም ሲ) በትግራይ ክልል የሚንቀሳቀሱ የፖለቲካ ፓርቲዎች በክልሉ ለሚካሄደው ምርጫ አስፈላጊውን ዝግጅት እያደረጉ ነው አሉ የፖለቲካ ፓርቲዎች የጋራ ምክር ቤት የትግራይ ቅርንጫፍ ሰብሳቢ አቶ አምዶም ገብረሥላሴ። ሰብሳቢው እንደገለጹት፣ ፓርቲዎቹ ምርጫው ሰላማዊ፣ ፍትሐዊና ተዓማኒ እንዲሆን ከኢትዮጵያ ብሔራዊ ምርጫ ቦርድ እና ሌሎች ባለድርሻዎች ጋር በመተባበር በትጋት ሲሰ",
-    "source": "Fana Media",
-    "publishedAt": "Sun, 27 Dec 2026 11:12:41 +0000"
-  },
-  {
-    "title": "የጠቅላይ ሚኒስትሩ አማካሪ ያጋለጧት ግብፅ",
-    "summary": "‎አዲስ አበባ ታህሳስ 18፣ 2019 (ኤፍ ኤም ሲ) በአፍሪካ ቀንድ ፖለቲካ አንዳንድ እንቅስቃሴዎች በጸጥታ ይጀምራሉ፤ ቆይተው ግን በአንድ ቃለ መጠይቅ ብርሃን፣ በድንበር ውጥረትና በዲፕሎማሲያዊ ምላሽ ይጋለጣሉ። ‎ ‎የጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር) የምስራቅ አፍሪካ ጉዳዮች አማካሪ አቶ ጌታቸው ረዳ በሆርን ሪቪው ባደረጉት ቃለ መጠይቅ ሱዳን ከፈለገችው ሀገር ጋር ወዳጅነት መመሥረት መብቷ ቢሆንም የግ",
-    "source": "Fana Media",
-    "publishedAt": "Sun, 27 Dec 2026 10:26:35 +0000"
-  },
-  {
-    "title": "ጠቅላይ ሚኒስትር ዐቢይ (ዶ/ር) ከአፍሪካውያን ተጽዕኖ ፈጣሪ ሰዎች መካከል አንዱ ሆኑ",
-    "summary": "አዲስ አበባ ታህሣሥ 18፣ 2019 (ኤፍ ኤም ሲ) ጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር) ከአፍሪካውያን ተጽዕኖ ፈጣሪ ሰዎች መካከል አንዱ ሆነዋል፡፡ አፍሪካ ኒውስ ባወጣው ዘገባ ጠቅላይ ሚኒስትር ዐቢይ (ዶ/ር) በመላው አፍሪካ አህጉር እና በዓለም ዙሪያ ተጽዕኖ እያሳደሩ ከሚገኙ ሰዎች መካከል ተገኝተዋል። በዚህም አፍሪካ ኒውስ ከዘረዘራቸው 100 ተጽዕኖ ፈጣሪዎች አፍሪካውያን መካከል አንዱ መሆን ችለዋል፡፡ ",
-    "source": "Fana Media",
-    "publishedAt": "Sun, 27 Dec 2026 09:48:51 +0000"
-  },
-  {
-    "title": "ዩናይትድ በሊጉ 3ኛ ድሉን ለማሳካት",
-    "summary": "አዲስ አበባ ታህሳስ 18፣ 2019 (ኤፍ ኤም ሲ) በ17ኛ ሳምንት የእንግሊዝ ፕሪሚየር ሊግ መርሐ ግብር በዛሬው ዕለት 3 ጨዋታዎች ይደረጋሉ፡፡ ምሽት 1 ሰዓት 30 ላይ ማንቼስተር ዩናይትድ በሜዳው ኦልድትራፎርድ ኖቲንግሃም ፎረስትን ያስተናግዳል፡፡ አስቸጋሪ የውድድር ዓመት እያሳለፈ የሚገኘው ማንቼስተር ዩናይትድ በውድድር ዓመቱ በሊጉ 3ኛ ድሉን ለማሳካት ይፋለማል፡፡ ኖቲንግሃም ፎረስት በበኩሉ ተከታታይ 2ኛ ድ",
-    "source": "Fana Media",
-    "publishedAt": "Sun, 27 Dec 2026 09:37:45 +0000"
-  },
-  {
-    "title": "ለጎረቤት ሀገራት ቅድሚያ የሚሰጠው የኢትዮጵያ ዲፕሎማሲ",
-    "summary": "አዲስ አበባ ታህሣሥ 18፣ 2019 (ኤፍ ኤም ሲ) ፈጣን እና ተለዋዋጭ በሆነው የዓለም አቀፍ ፖለቲካ ውስጥ የአንድ ሀገር የውጭ ጉዳይ ፖሊሲ ስኬት የሚለካው ከሩቅ ወዳጆቿ ይልቅ ከቅርብ ጎረቤቶቿ ጋር ባላት ትስስር ነው። ኢትዮጵያ የምትከተለው ለጎረቤት ሀገራት ቅድሚያ የመስጠት የዲፕሎማሲ ስትራቴጂ ደግሞ የዚሁ ማሳያ ነው። በዚህም የኢትዮጵያ ቅድሚያ ለጎረቤት የዲፕሎማሲ አቅጣጫ ለቀጣናዊ የኢኮኖሚ ውኅደት መፋጠን",
-    "source": "Fana Media",
-    "publishedAt": "Sun, 27 Dec 2026 09:11:53 +0000"
-  },
-  {
-    "title": "የኢትዮጵያ የሰላም ጥረት በሱዳን",
-    "summary": "አዲስ አበባ ታህሳስ 18፣ 2019 (ኤፍ ኤም ሲ) በዓለም አቀፍ ግንኙነት መርህ መሠረት የአንድ ሀገር ውስጣዊ መረጋጋት ከጎረቤቱ ደህንነት ጋር በቀጥታ የተቆራኘ ነው። ኢትዮጵያም ይህንን የጂኦፖለቲካ እውነታ በመገንዘብ ባለፉት ዓመታት ውስጥ በሱዳን የእርስ በርስ ጦርነትን ለማስቆም፣ ዲሞክራሲያዊ ሽግግርን ለመደገፍ እና ቀጣናዊ ሰላምን ለማስከበር ያላሰለሰ የመሪነት ሚና ተጫውታለች። የኢትዮጵያ የሰላም አደራዳሪነ",
-    "source": "Fana Media",
-    "publishedAt": "Sun, 27 Dec 2026 09:09:00 +0000"
-  },
-  {
-    "title": "The Record, Not the Rumour: Understanding Ethiopia’s Role in Sudan’s Search for Peace",
-    "summary": "Addis Ababa, December 27, 2026 (FMC) — As Sudan’s devastating conflict continues to threaten stability in the Horn of Africa, the narratives surrounding Ethiopia’s role in the crisis have become increasingly consequential. Competing claims and political accusa",
-    "source": "FBC English",
-    "publishedAt": "Sun, 27 Dec 2026 05:09:18 +0000"
-  },
-  {
-    "title": "Sudanese Analyst Accuses Egypt of Fueling Sudan Conflict with 5,000 Troops in Blue Nile State",
-    "summary": "Addis Ababa, December 27, 2026 (FMC) — Sudanese political analyst Ehab Mohammed Madibo said Egypt was exacerbating Sudan’s ongoing conflict through its military presence in Blue Nile State, which borders Ethiopia. Madibo, Editor-in-Chief of Idrak newspaper, sa",
-    "source": "FBC English",
-    "publishedAt": "Sun, 27 Dec 2026 04:55:05 +0000"
   }
 ];
