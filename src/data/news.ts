@@ -3,75 +3,75 @@ export type NewsItem = { title: string; summary: string; source: string; publish
 
 export const latestNews: NewsItem[] = [
   {
-    "title": "While Iago Manipulates, Ethiopia Stands for Sudan: The Contrast Between Exploitation and Solidarity",
-    "summary": "Addis Ababa, December 28, 2026 (FMC) – In Shakespeare’s Othello, Iago’s greatest achievement is not defeating an adversary through open confrontation, but manipulating the circumstances around him. He exploits existing divisions, disguises self-interest as loy",
+    "title": "Ethiopia Exercises Restraint for Regional Peace Despite Sudanese Military Support for Anti-Ethiopian Forces: Intelligence Chief",
+    "summary": "Addis Ababa, December 29, 2026 (FMC) — Ethiopia has continued to exercise restraint in the face of repeated security threats and alleged support by elements within the Sudanese Armed Forces (SAF) for armed groups targeting its territory, placing regional peace",
     "source": "FBC English",
-    "publishedAt": "Mon, 28 Dec 2026 12:43:43 +0000"
+    "publishedAt": "Tue, 29 Dec 2026 13:20:28 +0000"
   },
   {
-    "title": "While Others Calculated, Ethiopia Kept Working for Sudan’s Peace",
-    "summary": "Addis Ababa, December 28, 2026 (FMC) — A neighbouring country’s commitment is most clearly tested when its neighbour is in distress. When Sudan descended into a devastating war, the question was no longer simply who expressed concern, but who remained engaged ",
+    "title": "Egypt Is Subordinating Sudan’s Sovereignty to Its Regional Agenda: Ethiopian Intelligence Chief",
+    "summary": "Addis Ababa, December 29, 2026 (FMC) — Egypt’s growing influence over Sudan’s military establishment is increasingly subordinating the country’s sovereignty and strategic decisions to Cairo’s regional agenda, Director General of the National Intelligence and S",
     "source": "FBC English",
-    "publishedAt": "Mon, 28 Dec 2026 12:15:04 +0000"
+    "publishedAt": "Tue, 29 Dec 2026 13:16:06 +0000"
   },
   {
-    "title": "Addis Ababa’s Urban Renewal Puts People, Quality of Life at the Centre",
-    "summary": "Addis Ababa, December 28, 2026 (FMC) – Addis Ababa’s ongoing urban renewal is transforming previously degraded and polluted areas into greener, more accessible and liveable spaces, reflecting a development approach that places people’s dignity and quality of l",
+    "title": "Cairo’s Growing Shadow over Sudan: Sovereignty, Nile Politics and Ethiopia’s Regional Concerns",
+    "summary": "Addis Ababa, December 29, 2026 (FMC) — Sudan’s war is increasingly exposing a struggle that extends beyond the battlefield: who shapes the country’s political direction, whose strategic interests influence its decisions, and whether its future will be determin",
     "source": "FBC English",
-    "publishedAt": "Mon, 28 Dec 2026 11:22:50 +0000"
+    "publishedAt": "Tue, 29 Dec 2026 12:35:28 +0000"
   },
   {
-    "title": "Ethiopia Links Neighbouring Countries’ Peace to Shared Security and Regional Prosperity",
-    "summary": "Addis Ababa, December 28, 2026 (FMC) – Ethiopia has reaffirmed its commitment to strengthening regional peace, security and economic integration, describing stability in neighbouring countries as essential to its own national interests and the shared prosperit",
+    "title": "Ethiopia Restates Principled Position on Sudan, Calls on Warring Parties to Embrace PM Abiy’s Dialogue Initiative",
+    "summary": "Addis Ababa, December 29, 2026 (FMC) — Ethiopia has reaffirmed its principled position on the conflict in Sudan at the United Nations Security Council (UNSC), rejecting allegations against the country and urging the Sudanese parties to embrace Prime Minister A",
     "source": "FBC English",
-    "publishedAt": "Mon, 28 Dec 2026 07:39:51 +0000"
+    "publishedAt": "Tue, 29 Dec 2026 12:20:37 +0000"
   },
   {
-    "title": "Ethiopia Says Horn of Africa Peace Is Integral to Its National Security",
-    "summary": "Addis Ababa, December 28, 2026 (FMC) – Ethiopia has reaffirmed that peace, stability and respect for sovereignty across the Horn of Africa are essential to its national interests, pledging to continue prioritising dialogue and diplomatic engagement in addressi",
+    "title": "Egypt Has No Interest in Stable Civilian Government in Sudan -Sudanese Analyst",
+    "summary": "Addis Ababa, December 29, 2026 (FMC) – Sudanese political analyst Samir Ismail has said Egypt has no interest in the establishment of a stable civilian government in Sudan, accusing Cairo of exploiting the ongoing conflict to advance its economic and political",
     "source": "FBC English",
-    "publishedAt": "Mon, 28 Dec 2026 07:35:59 +0000"
+    "publishedAt": "Tue, 29 Dec 2026 10:08:57 +0000"
   },
   {
-    "title": "From Humanitarian Solidarity to Peace Diplomacy: Ethiopia’s Engagement in Sudan",
-    "summary": "Addis Ababa, December 27, 2026 (FMC) – Ethiopia’s longstanding commitment to peace, stability and humanitarian support for Sudan, articulated by Prime Minister Abiy Ahmed at an international conference in Addis Ababa in February 2025, continues to underpin the",
+    "title": "Ethiopia Chooses Diplomatic Restraint Over Retaliation Amid Repeated Sudanese Provocations – Ambassador Redwan",
+    "summary": "Addis Ababa, December 29, 2026 (FMC) – Ethiopia has opted for mature diplomatic restraint rather than retaliatory measures despite repeated provocations, drone attacks and military deployments along its western border with Sudan, Director General of the Nation",
     "source": "FBC English",
-    "publishedAt": "Mon, 28 Dec 2026 06:00:27 +0000"
+    "publishedAt": "Tue, 29 Dec 2026 07:49:41 +0000"
   },
   {
-    "title": "From Khartoum to Port Sudan: PM Abiy’s Diplomatic Efforts to Ease Sudan’s Crisis",
-    "summary": "Addis Ababa, December 27, 2026 (FMC) – Prime Minister Abiy Ahmed’s diplomatic engagement with Sudan at critical moments in the country’s political crisis reflects Ethiopia’s continued efforts to promote dialogue and a peaceful resolution to the conflict in its",
-    "source": "FBC English",
-    "publishedAt": "Mon, 28 Dec 2026 05:56:14 +0000"
-  },
-  {
-    "title": "PM Abiy Ahmed Named Among Africa’s 100 Most Influential People… See more",
-    "summary": "Addis Ababa, December 27, 2026 (FMC) – Ethiopian Prime Minister Abiy Ahmed(PhD.) has been named among Africa’s 100 most influential people, in a list published by Africanews. According to the report, Prime Minister Abiy is among prominent African figures whose",
-    "source": "FBC English",
-    "publishedAt": "Mon, 28 Dec 2026 05:52:15 +0000"
-  },
-  {
-    "title": "Getachew Reda Warns of External Interference in Sudan’s Conflict, Security Implications for Ethiopia",
-    "summary": "Addis Ababa, December 27, 2026 (FMC) – Ethiopia has expressed concern over external interference in Sudan’s conflict, warning that the prolonged instability is creating growing security challenges along its borders and undermining prospects for peace in the ne",
-    "source": "FBC English",
-    "publishedAt": "Mon, 28 Dec 2026 05:50:24 +0000"
-  },
-  {
-    "title": "የአፋር ክልል የቀድሞ ርዕሰ መስተዳድር ኢስማኢል አሊ ሲሮ ከዚህ ዓለም በሞት ተለዩ",
-    "summary": "አዲስ አበባ፣ ታህሣሥ 19፣ 2019 (ኤፍ ኤም ሲ) የአፋር ክልል የቀድሞ ርዕሰ መስተዳድር አቶ ኢስማኢል አሊ ሲሮ ከዚህ ዓለም በሞት ተለይተዋል።የአፋር ክልልን ለበርካታ ዓመታት በአመራርነት ያገለገሉት አቶ ኢስማኢል አሊ ሲሮ ባደረባቸው ሕመም በህክምና ሲረዱ ቆይተው ዛሬ ማለዳ ህይወታቸው ማለፉን የክልሉ ኮሙኒኬሽን መረጃ አመልክቷል።የአቶ ኢስማኢል አሊ ሲሮ የቀብር ሥነ ሥርዓት በነገው ዕለት በሰመራ ከተማ እን",
+    "title": "ሙዚቃ ቀማሚው -ጋሽ ሙላቱ አስታጥቄ",
+    "summary": "አዲስ አበባ ታህሣሥ 19፣ 2019 (ኤፍ ኤም ሲ) የኢትዮጵያን ባህላዊ የሙዚቃ ሀብት ከዓለም አቀፍ የጃዝ ሙዚቃ ጋር በማዋሃድ አዲስ የሙዚቃ ዘውግ የፈጠሩና ዓለምን ያስደመሙ ጠቢብ የጥበብ ሰው ናቸው -ጋሽ ሙላቱ አስታጥቄ በ1936 በጅማ የተወለዱት ሙላቱ አስታጥቄ በወጣትነታቸው ለምህንድስና ትምህርት ወደ ዌልስ ቢሄዱም፣ የሙዚቃ ፍላጎታቸው የሕይወታቸውን አቅጣጫ ቀይሮታል። በለንደን ትሪኒቲ ኮሌጅ የሙዚቃ ትምህር",
     "source": "Fana Media",
-    "publishedAt": "Mon, 28 Dec 2026 05:49:00 +0000"
+    "publishedAt": "Mon, 28 Dec 2026 18:32:33 +0000"
   },
   {
-    "title": "ማንቼስተር ዩናይትድ ኖቲንግህሃም ፎረስትን በማሸነፍ ከወራጅ ቀጣና ወጣ",
-    "summary": "አዲስ አበባ ታህሣሥ 18፣ 2019 (ኤፍ ኤም ሲ) በ17ኛ ሳምንት የእንግሊዝ ፕሪሚየር ሊግ መርሐ ግብር ማንቼስተር ዩናይትድ ኖቲንግህሃም ፎረስትን 2 ለ 0 በሆነ ውጤት በማሸነፍ ከወራጅ ቀጣና ወጣ። ምሽት 1 ሰዓት 30 ላይ በተካሄደው ጨዋታ በሊጉ 20ኛ ላይ ተቀምጦ የነበረው ማንቼስተር ዩናይትድ በሜዳው ኦልድትራፎርድ ኖቲንግሃም ፎረስትን በመርታት 17ኛ ደረጃ ላይ ተቀምጧል። የማንቼስተር ዩናይትድን የድል ግቦ",
+    "title": "ኢትዮጵያ በሱዳን መልካም ጉርብትናን ስታራምድ በተቃራኒው ግብጽ የሱዳንን ወርቅ እየወሰደች ነው -ሱዳናዊው የፖለቲካ ተንታኝ ሰሚር ኢስማኤል",
+    "summary": "አዲስ አበባ ታህሣሥ 19፣ 2019 (ኤፍ ኤም ሲ) ኢትዮጵያ በሱዳን ዘላቂ ሰላም እንዲሰፍን ግንባር ቀደም ሚና በመወጣት የመልካም ጉርብትና ተምሳሌት ስትሆን በተቃራኒው ግብጽ በሱዳን ያለውን ቀውስ በመጠቀም ወርቅን ጨምሮ የሱዳን የማዕድን ሃብቶችን ያለከልካይ እየወሰደች ነው አሉ ሱዳናዊው የፖለቲካ ተንታኝ ሰሚር ኢስማኤል። የፖለቲካ ተንታኙ ኢትዮጵያ በበኩሏ በሱዳን ዘላቂ ሰላም እንዲሰፍን ግንባር ቀደም ሚና በመ",
     "source": "Fana Media",
-    "publishedAt": "Sun, 27 Dec 2026 18:31:03 +0000"
+    "publishedAt": "Mon, 28 Dec 2026 17:50:06 +0000"
   },
   {
-    "title": "ኢትዮጵያ ንግድ ባንክ ወላይታ ድቻን አሸነፈ",
-    "summary": "አዲስ አበባ፣ ታህሣሥ 18፣ 2019 (ኤፍ ኤም ሲ) በ11ኛ ሳምንት የሲቢኢ ኢትዮጵያ ፕሪሚየር ሊግ መርሐ ግብር ኢትዮጵያ ንግድ ባንክ ወላይታ ድቻን 1 ለ 0 በሆነ ውጤት አሸንፏል፡፡ አዲስ አበባ ስታዲየም ቀን 9:30 ላይ በተደረገው ጨዋታ የኢትዮጵያ ንግድ ባንክን ብቸኛ የማሸነፊያ ግብ ሲሞን ፒተር ከመረብ አሳርፏል፡፡ ቀን 9:00 በሀዋሳ ዩኒቨርሲቲ ስታዲየም በተደረገ የሊጉ ጨዋታ ነገሌ አርሲ […] The p",
+    "title": "ከ”ሰይጣን ቤት” እስከ ዘመናዊ የሲኒማ ኮምፕሌክሶች – የኢትዮጵያ የፊልም ጥበብ ጉዞ",
+    "summary": "አዲስ አበባ፣ ታህሣሥ 19፣ 2019 (ኤፍ ኤም ሲ) በዛሬ ዕለት በዓለም የሲኒማ ቀን (የፊልም ጥበብ ቀን) ተብሎ ይከበራል፤ ኦገስት እና ሉዊ ሉሚየር የተባሉ የፈረንሳይ ወንድማማቾች በፈረንጆቹ ታህሣሥ 28 ቀን 1895 ለመጀመሪያ ጊዜ ህዝብ ትኬት ቆርጦ ሲኒማ እንዲገባ በማድረግ ተንቀሳቃሽ ምስል በስክሪን ማሳየታቸው ለዚህ ቀን መከበር መነሻ ሆኗል። ይህም ክንውን ለሲኒማ ኢንዱስትሪ የልደት ቀን ተደርጎ ይወሰዳል",
     "source": "Fana Media",
-    "publishedAt": "Sun, 27 Dec 2026 15:46:48 +0000"
+    "publishedAt": "Mon, 28 Dec 2026 17:03:56 +0000"
+  },
+  {
+    "title": "ሀረር፤ የታሪክና የባህል ማህደር",
+    "summary": "አዲስ አበባ ታህሣሥ 19፣ 2019 (ኤፍ ኤም ሲ) አንዳንድ ከተሞች በዘመናት የሚተላለፍ የታሪክ ሀብት ይኖራቸዋል፤ ሌሎች ደግሞ በዘመናዊ ልማት የሚያስደምም ገጽታ ይፈጥራሉ። ሀረር ግን ሁለቱንም በአንድነት የተላበሰች፣ የትናንት ታሪክን በህያው ቅርሶቿ እየዘከረች ዘመናዊነትን ተላብሳ የነገውን የብልጽግና መሰረት በመገንባት ላይ ያለች ልዩ ከተማ ነች። የጥንት ሥልጣኔ አሻራዎችን፣ ብዝኃ ባህልን፣ ድንቅ የአብሮነት",
+    "source": "Fana Media",
+    "publishedAt": "Mon, 28 Dec 2026 16:06:18 +0000"
+  },
+  {
+    "title": "የሕገ መንግሥት ማሻሻያው ሀገራዊ አንድነትና የዜጎች እኩልነት በተግባር የተረጋገጠበት ነው – አቶ አሻድሊ ሀሰን",
+    "summary": "አዲስ አበባ ታህሣሥ 19፣ 2019 (ኤፍ ኤም ሲ) የሕገ መንግሥት ማሻሻያው ሀገራዊ ህብረ ብሄራዊ አንድነትና የዜጎች እኩልነት በተግባር የተረጋገጠበት ነው አሉ የቤኒሻንጉል ጉሙዝ ክልል ርዕሰ መስተዳድር አሻድሊ ሀሰን ። ርዕሰ መስተዳድሩ የሕገ መንግሥት ማሻሻያውንና አጠቃላይ ሂደቱን አስመልክተው ከኢዜአ ጋር ባደረጉት ቆይታ ማሻሻያው በምክክር ሂደት የዜጎች ሁሉን አቀፍ ተሳትፎ የታየበትና የጋራ መግባባት የተፈጠ",
+    "source": "Fana Media",
+    "publishedAt": "Mon, 28 Dec 2026 14:56:36 +0000"
+  },
+  {
+    "title": "የማይደበዝዘው የለውጥ መቅረዝ",
+    "summary": "አዲስ አበባ፣ ታህሣሥ 19፣ 2019 (ኤፍ ኤም ሲ) ኢትዮጵያ በኢኮኖሚ፣ በፖለቲካ፣ በማኅበራዊ እና በዲፕሎማሲ ዘርፎች በልዩ የለውጥ ጎዳና ላይ ትገኛለች። ይህ ጉዞ በመደመር ፍልስፍና የተቃኘ እና የጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር) እሳቤና አመራር ውጤት ነው፡፡ ከትውልድ ቦታቸው በሻሻ የተነሳው ይህ የለውጥ መንፈስ፣ በመጻሕፍትና በተግባር በተንጸባረቀው የመደመር ራዕይ ተደግፎ ኢትዮጵያን ወደ አዲስ ምዕራ",
+    "source": "Fana Media",
+    "publishedAt": "Mon, 28 Dec 2026 14:02:36 +0000"
   }
 ];
