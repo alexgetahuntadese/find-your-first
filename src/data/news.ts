@@ -3,6 +3,12 @@ export type NewsItem = { title: string; summary: string; source: string; publish
 
 export const latestNews: NewsItem[] = [
   {
+    "title": "Ethiopia Seeks a Unified Sudan under Civilian Authority, Rejects Proxy Rivalries",
+    "summary": "Addis Ababa, December 29, 2026 (FMC) — Beyond the immediate question of ending Sudan’s war lies a more consequential challenge: whether the country can preserve its territorial unity, rebuild legitimate state institutions and reclaim the independence to determ",
+    "source": "FBC English",
+    "publishedAt": "Tue, 29 Dec 2026 14:00:28 +0000"
+  },
+  {
     "title": "Ethiopia Exercises Restraint for Regional Peace Despite Sudanese Military Support for Anti-Ethiopian Forces: Intelligence Chief",
     "summary": "Addis Ababa, December 29, 2026 (FMC) — Ethiopia has continued to exercise restraint in the face of repeated security threats and alleged support by elements within the Sudanese Armed Forces (SAF) for armed groups targeting its territory, placing regional peace",
     "source": "FBC English",
@@ -67,11 +73,5 @@ export const latestNews: NewsItem[] = [
     "summary": "አዲስ አበባ ታህሣሥ 19፣ 2019 (ኤፍ ኤም ሲ) የሕገ መንግሥት ማሻሻያው ሀገራዊ ህብረ ብሄራዊ አንድነትና የዜጎች እኩልነት በተግባር የተረጋገጠበት ነው አሉ የቤኒሻንጉል ጉሙዝ ክልል ርዕሰ መስተዳድር አሻድሊ ሀሰን ። ርዕሰ መስተዳድሩ የሕገ መንግሥት ማሻሻያውንና አጠቃላይ ሂደቱን አስመልክተው ከኢዜአ ጋር ባደረጉት ቆይታ ማሻሻያው በምክክር ሂደት የዜጎች ሁሉን አቀፍ ተሳትፎ የታየበትና የጋራ መግባባት የተፈጠ",
     "source": "Fana Media",
     "publishedAt": "Mon, 28 Dec 2026 14:56:36 +0000"
-  },
-  {
-    "title": "የማይደበዝዘው የለውጥ መቅረዝ",
-    "summary": "አዲስ አበባ፣ ታህሣሥ 19፣ 2019 (ኤፍ ኤም ሲ) ኢትዮጵያ በኢኮኖሚ፣ በፖለቲካ፣ በማኅበራዊ እና በዲፕሎማሲ ዘርፎች በልዩ የለውጥ ጎዳና ላይ ትገኛለች። ይህ ጉዞ በመደመር ፍልስፍና የተቃኘ እና የጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር) እሳቤና አመራር ውጤት ነው፡፡ ከትውልድ ቦታቸው በሻሻ የተነሳው ይህ የለውጥ መንፈስ፣ በመጻሕፍትና በተግባር በተንጸባረቀው የመደመር ራዕይ ተደግፎ ኢትዮጵያን ወደ አዲስ ምዕራ",
-    "source": "Fana Media",
-    "publishedAt": "Mon, 28 Dec 2026 14:02:36 +0000"
   }
 ];
