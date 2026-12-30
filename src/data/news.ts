@@ -3,6 +3,36 @@ export type NewsItem = { title: string; summary: string; source: string; publish
 
 export const latestNews: NewsItem[] = [
   {
+    "title": "Ethiopia Faults UK Statement on Sudan for Ignoring Civilian Deaths, Border Security Concerns",
+    "summary": "Addis Ababa, December 30, 2026 (FMC) – Ethiopia has expressed strong dissatisfaction with a statement by the United Kingdom’s Foreign Secretary over the Sudan conflict, accusing London of lacking objectivity and fairness by overlooking civilian casualties, dis",
+    "source": "FBC English",
+    "publishedAt": "Wed, 30 Dec 2026 17:21:51 +0000"
+  },
+  {
+    "title": "Ethiopia Questions Arab League’s Impartiality and Diplomatic Responsibility over Sudan",
+    "summary": "Addis Ababa, December 30, 2026 (FMC) – Ethiopia has questioned the impartiality and diplomatic responsibility of the Council of the League of Arab States over its December 29 resolution on Sudan, saying the body adopted a distorted narrative advanced by the Su",
+    "source": "FBC English",
+    "publishedAt": "Wed, 30 Dec 2026 13:41:14 +0000"
+  },
+  {
+    "title": "Ethiopia Says Egypt Seeks to Keep Sudan Weak, Divided and Dependent, Undermine Its Sovereignty",
+    "summary": "Addis Ababa, December 30, 2026 (FMC) – Ethiopia has accused Egypt of seeking to keep Sudan weak, divided and dependent while undermining the Sudanese people’s right to determine their country’s future, describing Cairo’s actions as part of a broader effort to ",
+    "source": "FBC English",
+    "publishedAt": "Wed, 30 Dec 2026 12:16:30 +0000"
+  },
+  {
+    "title": "Ethiopia Rejects Arab League Resolution Alleging Attacks Against Sudan",
+    "summary": "Addis Ababa, December 30, 2026 (FMC) – Ethiopia has categorically rejected a resolution adopted by the Council of the League of Arab States alleging Ethiopian attacks against Sudan, accusing the Council of adopting the position of the Sudanese Armed Forces (SA",
+    "source": "FBC English",
+    "publishedAt": "Wed, 30 Dec 2026 11:27:26 +0000"
+  },
+  {
+    "title": "Ethiopia’s Steadfast Commitment to Regional Peace Cannot Be Undermined by False Accusations: GCS",
+    "summary": "Addis Ababa, December 30, 2026 (FMC) — The Ethiopian Government has categorically rejected a resolution adopted by the Council of the League of Arab States on December 29, accusing Ethiopia of carrying out attacks against Sudan, describing the move as baseless",
+    "source": "FBC English",
+    "publishedAt": "Wed, 30 Dec 2026 11:25:14 +0000"
+  },
+  {
     "title": "Sudan Is Not Cairo’s Chessboard",
     "summary": "Addis Ababa, December 30, 2026(FMC) – In late December 2026, as fighting flared along Sudan’s eastern border in Al-Gadarif, Cairo wasted no time stepping into the spotlight. Summoning ambassadors from the UN Security Council, the European Union, and the Africa",
     "source": "FBC English",
@@ -43,35 +73,5 @@ export const latestNews: NewsItem[] = [
     "summary": "አዲስ አበባ፤ ታህሣሥ 20፣ 2019 (ኤፍ ኤም ሲ) የምንሰራው ስራ ውጤት መለኪያ በዜጎች ሕይወት ላይ የሚያመጣው ተጨባጭ ለውጥ ነው አሉ የአዲስ አበባ ከተማ አስተዳደር ከንቲባ አዳነች አቤቤ። በአዲስ አበባ ከተማ በ12 ክላስተሮች ተደራጅቶ እየተተገበረ የሚገኘው የ90 ቀናት ዕቅድ የመጀመሪያዎቹ 60 ቀናት የሰው ተኮር ተግባራት አፈጻጸም ግምገማ ተካሂዷል። በዚሁ ወቅት ከንቲባዋ ባስተላለፉት መልዕክት፣ በ9ኙ ክ",
     "source": "Fana Media",
     "publishedAt": "Tue, 29 Dec 2026 18:18:11 +0000"
-  },
-  {
-    "title": "ኢትዮጵያ በሱዳን ቀውስ የተፈናቀሉ ከ111 ሺህ በላይ ሱዳናውያን ስደተኞችን ተቀብላለች – የስደተኞችና ተመላሾች አገልግሎት",
-    "summary": "አዲስ አበባ ታህሣሥ 20፣ 2019 (ኤፍ ኤም ሲ) ኢትዮጵያ በሱዳን ያለውን ወቅታዊ ቀውስ ተከትሎ ወደ ኢትዮጵያ የገቡ 111 ሺህ 805 ሱዳናውያን ስደተኞችን ተቀብላ ድጋፍ እያደረገች ነው አለ የስደተኞችና ተመላሾች አገልግሎት ። በአዲስ አበባ፣ በቤኒሻንጉል ጉሙዝ እና በአማራ ክልል በሚገኙ መጠለያ ጣቢያዎች የገቡትን ስደተኞች በክብር እያስተናገደች ስለመሆኑም ተገልጿል። አገልግሎቱ ከሚመለከታቸው የመንግሥት ተቋ",
-    "source": "Fana Media",
-    "publishedAt": "Tue, 29 Dec 2026 18:16:39 +0000"
-  },
-  {
-    "title": "የሱዳን ጦር ከግጭት ይልቅ ውይይትን መምረጥ አለበት – ጌዲዮን ጢሞቲዎስ (ዶ/ር)",
-    "summary": "አዲስ አበባ ታህሣሥ 20፣ 2019 (ኤፍ ኤም ሲ) የሱዳን ጦር ከኢትዮጵያ ጋር ያለውን ልዩነት ከግጭት ይልቅ በውይይትና በዲፕሎማሲያዊ መንገድ መፍታት አለበት አሉ የውጭ ጉዳይ ሚኒስትር ጌዲዮን ጢሞቲዎስ (ዶ/ር)። ሚኒስትሩ አልጀዚራ ላይ በታተመ ጽሑፍ በሰጡት ማብራሪያ፣ የሱዳን ጦር በኢትዮጵያ የድንበር አካባቢዎች ጥቃት መፈጸም፣ ከህወሓት ታጣቂዎች ጋር መተባበርና በአል-ፋሽጋ አካባቢ ያለውን የድንበር ሁኔታ በ",
-    "source": "Fana Media",
-    "publishedAt": "Tue, 29 Dec 2026 18:14:40 +0000"
-  },
-  {
-    "title": "ኢትዮጵያ የሱዳን ውስጣዊ ግጭት ተዋናይ የመሆን ፍላጎት የላትም – አምባሳደር ሬድዋን ሁሴን",
-    "summary": "አዲስ አበባ ታህሣሥ 20፣ 2019 (ኤፍ ኤም ሲ) ኢትዮጵያ የሱዳን ውስጣዊ ግጭት ተዋናይ የመሆን ፍላጎት የላትም አሉ የብሔራዊ መረጃና ደኅንነት አገልግሎት ዳይሬክተር ጄኔራል አምባሳደር ሬድዋን ሁሴን፡፡ አምባሳደሩ እየተባባሰ የመጣውን የሱዳን ጦርነት እና ከጦርነቱ ጋር በተያያዘ በኢትዮጵያ የሚሰነዘሩ ትችቶችን አስመልክተው ከሆርን ሪቪው ጋር ቆይታ አድርገዋል፡፡ በቆይታቸውም ኢትዮጵያ ለፈጥኖ ደራሽ ኃይሎች (R",
-    "source": "Fana Media",
-    "publishedAt": "Tue, 29 Dec 2026 15:25:23 +0000"
-  },
-  {
-    "title": "የኢትዮጵያ የባሕር በር ጥያቄ ከቀጣናዊ ትብብርና የጋራ ልማት ጋር የተያያዘ ነው – አረጋዊ በርሄ (ዶ/ር)",
-    "summary": "አዲስ አበባ ታህሣሥ 20፣ 2019 (ኤፍ ኤም ሲ)የኢትዮጵያ የባሕር በር ባለቤትነት ጥያቄ ከቀጣናው ሀገራት ጋር በጋራ ከመልማት ጋር የተያያዘ ነው አሉ የትግራይ ዴሞክራሲያዊ ፓርቲ (ትዴፓ) ሊቀመንበር አረጋዊ በርሄ (ዶ/ር)። እንደ አረጋዊ በርሄ (ዶ/ር) ገለጻ፣ ኢትዮጵያ ከቀይ ባሕር ጋር ያላት ግንኙነት ጥንታዊ ታሪክ ያለው ሲሆን፣ በአክሱም ሥልጣኔ ዘመን በአዱሊስ ወደብ በኩል ከሮማውያን፣ ከሕንድና ከሌሎች ",
-    "source": "Fana Media",
-    "publishedAt": "Tue, 29 Dec 2026 14:16:49 +0000"
-  },
-  {
-    "title": "Ethiopia Seeks a Unified Sudan under Civilian Authority, Rejects Proxy Rivalries",
-    "summary": "Addis Ababa, December 29, 2026 (FMC) — Beyond the immediate question of ending Sudan’s war lies a more consequential challenge: whether the country can preserve its territorial unity, rebuild legitimate state institutions and reclaim the independence to determ",
-    "source": "FBC English",
-    "publishedAt": "Tue, 29 Dec 2026 14:00:28 +0000"
   }
 ];
