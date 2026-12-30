@@ -3,75 +3,75 @@ export type NewsItem = { title: string; summary: string; source: string; publish
 
 export const latestNews: NewsItem[] = [
   {
+    "title": "Sudan Is Not Cairo’s Chessboard",
+    "summary": "Addis Ababa, December 30, 2026(FMC) – In late December 2026, as fighting flared along Sudan’s eastern border in Al-Gadarif, Cairo wasted no time stepping into the spotlight. Summoning ambassadors from the UN Security Council, the European Union, and the Africa",
+    "source": "FBC English",
+    "publishedAt": "Wed, 30 Dec 2026 08:24:01 +0000"
+  },
+  {
+    "title": "Sudanese Analyst Accuses Egypt of Pushing Sudan Toward Confrontation with Ethiopia",
+    "summary": "Addis Ababa, December 30, 2026 (FMC) – Sudanese writer and political analyst Al-Basha Tabiq has accused Egypt of seeking to draw Sudan into confrontation with Ethiopia, describing allegations that Addis Ababa supports the Rapid Support Forces (RSF) or allows i",
+    "source": "FBC English",
+    "publishedAt": "Wed, 30 Dec 2026 07:43:58 +0000"
+  },
+  {
+    "title": "Sudanese Army Creating Security Threat to Ethiopia Through Ties with TPLF, Other Armed Groups – FM Gedion",
+    "summary": "Addis Ababa, December 30, 2026 (FMC) – Sudan’s Armed Forces (SAF) are creating security threats to Ethiopia through cooperation with the Tigray People’s Liberation Front (TPLF) and other anti-Ethiopian armed groups, Ethiopia’s Foreign Minister Gedion Timothewo",
+    "source": "FBC English",
+    "publishedAt": "Wed, 30 Dec 2026 07:41:17 +0000"
+  },
+  {
+    "title": "‘ያ ሱዳን ፈናኒ…’",
+    "summary": "አዲስ አበባ፣ ታህሣሥ 21፣ 2019 (ኤፍ ኤም ሲ) በ1988 ዓ.ም በድምፃዊ አበበ ተካ ልዩ ጉሮሮ ሲንቆረቆር፣ ይህ ዜማ በኢትዮጵያውያንም ሆነ በሱዳናውያን ልብ ውስጥ የማይደበዝዝ አሻራ አሳርፏል። የገጣሚው ሙሉጌታ ተስፋዬ ጥልቅ ሀሳቦች፣ ከዜማ ደራሲው (አበበ ተካ/አበበ ብርሃኔ) እና ከአቀናባሪው ሙሉጌታ አባተ ኪነ-ጥበባዊ ብቃት ጋር ተዋህደው፣ ድንበር የማይገድበው የወንድማማችነት ዜማ ሆነው ቀርበዋል። «ፈና",
+    "source": "Fana Media",
+    "publishedAt": "Wed, 30 Dec 2026 06:13:26 +0000"
+  },
+  {
+    "title": "Ethiopia Hosting More Than 111,000 Sudanese Refugees Fleeing Conflict: RRS",
+    "summary": "Addis Ababa, December 30, 2026 (FMC) — Ethiopia is hosting and providing assistance to 111,805 Sudanese refugees who have fled the ongoing crisis in Sudan, the country’s Refugees and Returnees Service (RRS) has disclosed. The refugees are being accommodated at",
+    "source": "FBC English",
+    "publishedAt": "Wed, 30 Dec 2026 04:29:54 +0000"
+  },
+  {
+    "title": "Ethiopia Urges Sudan’s Army to Choose Dialogue over Confrontation",
+    "summary": "Addis Ababa, December 29, 2026 (FMC) – Ethiopia has urged Sudan’s Armed Forces (SAF) to choose dialogue over confrontation in addressing tensions between the two countries, warning that its hostile posture risks turning Sudan’s prolonged internal conflict into",
+    "source": "FBC English",
+    "publishedAt": "Wed, 30 Dec 2026 04:23:42 +0000"
+  },
+  {
+    "title": "የምንሰራው ስራ ውጤት የሚለካው በዜጎች ሕይወት ላይ በሚያመጣው ተጨባጭ ለውጥ ነው – ከንቲባ አዳነች አቤቤ",
+    "summary": "አዲስ አበባ፤ ታህሣሥ 20፣ 2019 (ኤፍ ኤም ሲ) የምንሰራው ስራ ውጤት መለኪያ በዜጎች ሕይወት ላይ የሚያመጣው ተጨባጭ ለውጥ ነው አሉ የአዲስ አበባ ከተማ አስተዳደር ከንቲባ አዳነች አቤቤ። በአዲስ አበባ ከተማ በ12 ክላስተሮች ተደራጅቶ እየተተገበረ የሚገኘው የ90 ቀናት ዕቅድ የመጀመሪያዎቹ 60 ቀናት የሰው ተኮር ተግባራት አፈጻጸም ግምገማ ተካሂዷል። በዚሁ ወቅት ከንቲባዋ ባስተላለፉት መልዕክት፣ በ9ኙ ክ",
+    "source": "Fana Media",
+    "publishedAt": "Tue, 29 Dec 2026 18:18:11 +0000"
+  },
+  {
+    "title": "ኢትዮጵያ በሱዳን ቀውስ የተፈናቀሉ ከ111 ሺህ በላይ ሱዳናውያን ስደተኞችን ተቀብላለች – የስደተኞችና ተመላሾች አገልግሎት",
+    "summary": "አዲስ አበባ ታህሣሥ 20፣ 2019 (ኤፍ ኤም ሲ) ኢትዮጵያ በሱዳን ያለውን ወቅታዊ ቀውስ ተከትሎ ወደ ኢትዮጵያ የገቡ 111 ሺህ 805 ሱዳናውያን ስደተኞችን ተቀብላ ድጋፍ እያደረገች ነው አለ የስደተኞችና ተመላሾች አገልግሎት ። በአዲስ አበባ፣ በቤኒሻንጉል ጉሙዝ እና በአማራ ክልል በሚገኙ መጠለያ ጣቢያዎች የገቡትን ስደተኞች በክብር እያስተናገደች ስለመሆኑም ተገልጿል። አገልግሎቱ ከሚመለከታቸው የመንግሥት ተቋ",
+    "source": "Fana Media",
+    "publishedAt": "Tue, 29 Dec 2026 18:16:39 +0000"
+  },
+  {
+    "title": "የሱዳን ጦር ከግጭት ይልቅ ውይይትን መምረጥ አለበት – ጌዲዮን ጢሞቲዎስ (ዶ/ር)",
+    "summary": "አዲስ አበባ ታህሣሥ 20፣ 2019 (ኤፍ ኤም ሲ) የሱዳን ጦር ከኢትዮጵያ ጋር ያለውን ልዩነት ከግጭት ይልቅ በውይይትና በዲፕሎማሲያዊ መንገድ መፍታት አለበት አሉ የውጭ ጉዳይ ሚኒስትር ጌዲዮን ጢሞቲዎስ (ዶ/ር)። ሚኒስትሩ አልጀዚራ ላይ በታተመ ጽሑፍ በሰጡት ማብራሪያ፣ የሱዳን ጦር በኢትዮጵያ የድንበር አካባቢዎች ጥቃት መፈጸም፣ ከህወሓት ታጣቂዎች ጋር መተባበርና በአል-ፋሽጋ አካባቢ ያለውን የድንበር ሁኔታ በ",
+    "source": "Fana Media",
+    "publishedAt": "Tue, 29 Dec 2026 18:14:40 +0000"
+  },
+  {
+    "title": "ኢትዮጵያ የሱዳን ውስጣዊ ግጭት ተዋናይ የመሆን ፍላጎት የላትም – አምባሳደር ሬድዋን ሁሴን",
+    "summary": "አዲስ አበባ ታህሣሥ 20፣ 2019 (ኤፍ ኤም ሲ) ኢትዮጵያ የሱዳን ውስጣዊ ግጭት ተዋናይ የመሆን ፍላጎት የላትም አሉ የብሔራዊ መረጃና ደኅንነት አገልግሎት ዳይሬክተር ጄኔራል አምባሳደር ሬድዋን ሁሴን፡፡ አምባሳደሩ እየተባባሰ የመጣውን የሱዳን ጦርነት እና ከጦርነቱ ጋር በተያያዘ በኢትዮጵያ የሚሰነዘሩ ትችቶችን አስመልክተው ከሆርን ሪቪው ጋር ቆይታ አድርገዋል፡፡ በቆይታቸውም ኢትዮጵያ ለፈጥኖ ደራሽ ኃይሎች (R",
+    "source": "Fana Media",
+    "publishedAt": "Tue, 29 Dec 2026 15:25:23 +0000"
+  },
+  {
+    "title": "የኢትዮጵያ የባሕር በር ጥያቄ ከቀጣናዊ ትብብርና የጋራ ልማት ጋር የተያያዘ ነው – አረጋዊ በርሄ (ዶ/ር)",
+    "summary": "አዲስ አበባ ታህሣሥ 20፣ 2019 (ኤፍ ኤም ሲ)የኢትዮጵያ የባሕር በር ባለቤትነት ጥያቄ ከቀጣናው ሀገራት ጋር በጋራ ከመልማት ጋር የተያያዘ ነው አሉ የትግራይ ዴሞክራሲያዊ ፓርቲ (ትዴፓ) ሊቀመንበር አረጋዊ በርሄ (ዶ/ር)። እንደ አረጋዊ በርሄ (ዶ/ር) ገለጻ፣ ኢትዮጵያ ከቀይ ባሕር ጋር ያላት ግንኙነት ጥንታዊ ታሪክ ያለው ሲሆን፣ በአክሱም ሥልጣኔ ዘመን በአዱሊስ ወደብ በኩል ከሮማውያን፣ ከሕንድና ከሌሎች ",
+    "source": "Fana Media",
+    "publishedAt": "Tue, 29 Dec 2026 14:16:49 +0000"
+  },
+  {
     "title": "Ethiopia Seeks a Unified Sudan under Civilian Authority, Rejects Proxy Rivalries",
     "summary": "Addis Ababa, December 29, 2026 (FMC) — Beyond the immediate question of ending Sudan’s war lies a more consequential challenge: whether the country can preserve its territorial unity, rebuild legitimate state institutions and reclaim the independence to determ",
     "source": "FBC English",
     "publishedAt": "Tue, 29 Dec 2026 14:00:28 +0000"
-  },
-  {
-    "title": "Ethiopia Exercises Restraint for Regional Peace Despite Sudanese Military Support for Anti-Ethiopian Forces: Intelligence Chief",
-    "summary": "Addis Ababa, December 29, 2026 (FMC) — Ethiopia has continued to exercise restraint in the face of repeated security threats and alleged support by elements within the Sudanese Armed Forces (SAF) for armed groups targeting its territory, placing regional peace",
-    "source": "FBC English",
-    "publishedAt": "Tue, 29 Dec 2026 13:20:28 +0000"
-  },
-  {
-    "title": "Egypt Is Subordinating Sudan’s Sovereignty to Its Regional Agenda: Ethiopian Intelligence Chief",
-    "summary": "Addis Ababa, December 29, 2026 (FMC) — Egypt’s growing influence over Sudan’s military establishment is increasingly subordinating the country’s sovereignty and strategic decisions to Cairo’s regional agenda, Director General of the National Intelligence and S",
-    "source": "FBC English",
-    "publishedAt": "Tue, 29 Dec 2026 13:16:06 +0000"
-  },
-  {
-    "title": "Cairo’s Growing Shadow over Sudan: Sovereignty, Nile Politics and Ethiopia’s Regional Concerns",
-    "summary": "Addis Ababa, December 29, 2026 (FMC) — Sudan’s war is increasingly exposing a struggle that extends beyond the battlefield: who shapes the country’s political direction, whose strategic interests influence its decisions, and whether its future will be determin",
-    "source": "FBC English",
-    "publishedAt": "Tue, 29 Dec 2026 12:35:28 +0000"
-  },
-  {
-    "title": "Ethiopia Restates Principled Position on Sudan, Calls on Warring Parties to Embrace PM Abiy’s Dialogue Initiative",
-    "summary": "Addis Ababa, December 29, 2026 (FMC) — Ethiopia has reaffirmed its principled position on the conflict in Sudan at the United Nations Security Council (UNSC), rejecting allegations against the country and urging the Sudanese parties to embrace Prime Minister A",
-    "source": "FBC English",
-    "publishedAt": "Tue, 29 Dec 2026 12:20:37 +0000"
-  },
-  {
-    "title": "Egypt Has No Interest in Stable Civilian Government in Sudan -Sudanese Analyst",
-    "summary": "Addis Ababa, December 29, 2026 (FMC) – Sudanese political analyst Samir Ismail has said Egypt has no interest in the establishment of a stable civilian government in Sudan, accusing Cairo of exploiting the ongoing conflict to advance its economic and political",
-    "source": "FBC English",
-    "publishedAt": "Tue, 29 Dec 2026 10:08:57 +0000"
-  },
-  {
-    "title": "Ethiopia Chooses Diplomatic Restraint Over Retaliation Amid Repeated Sudanese Provocations – Ambassador Redwan",
-    "summary": "Addis Ababa, December 29, 2026 (FMC) – Ethiopia has opted for mature diplomatic restraint rather than retaliatory measures despite repeated provocations, drone attacks and military deployments along its western border with Sudan, Director General of the Nation",
-    "source": "FBC English",
-    "publishedAt": "Tue, 29 Dec 2026 07:49:41 +0000"
-  },
-  {
-    "title": "ሙዚቃ ቀማሚው -ጋሽ ሙላቱ አስታጥቄ",
-    "summary": "አዲስ አበባ ታህሣሥ 19፣ 2019 (ኤፍ ኤም ሲ) የኢትዮጵያን ባህላዊ የሙዚቃ ሀብት ከዓለም አቀፍ የጃዝ ሙዚቃ ጋር በማዋሃድ አዲስ የሙዚቃ ዘውግ የፈጠሩና ዓለምን ያስደመሙ ጠቢብ የጥበብ ሰው ናቸው -ጋሽ ሙላቱ አስታጥቄ በ1936 በጅማ የተወለዱት ሙላቱ አስታጥቄ በወጣትነታቸው ለምህንድስና ትምህርት ወደ ዌልስ ቢሄዱም፣ የሙዚቃ ፍላጎታቸው የሕይወታቸውን አቅጣጫ ቀይሮታል። በለንደን ትሪኒቲ ኮሌጅ የሙዚቃ ትምህር",
-    "source": "Fana Media",
-    "publishedAt": "Mon, 28 Dec 2026 18:32:33 +0000"
-  },
-  {
-    "title": "ኢትዮጵያ በሱዳን መልካም ጉርብትናን ስታራምድ በተቃራኒው ግብጽ የሱዳንን ወርቅ እየወሰደች ነው -ሱዳናዊው የፖለቲካ ተንታኝ ሰሚር ኢስማኤል",
-    "summary": "አዲስ አበባ ታህሣሥ 19፣ 2019 (ኤፍ ኤም ሲ) ኢትዮጵያ በሱዳን ዘላቂ ሰላም እንዲሰፍን ግንባር ቀደም ሚና በመወጣት የመልካም ጉርብትና ተምሳሌት ስትሆን በተቃራኒው ግብጽ በሱዳን ያለውን ቀውስ በመጠቀም ወርቅን ጨምሮ የሱዳን የማዕድን ሃብቶችን ያለከልካይ እየወሰደች ነው አሉ ሱዳናዊው የፖለቲካ ተንታኝ ሰሚር ኢስማኤል። የፖለቲካ ተንታኙ ኢትዮጵያ በበኩሏ በሱዳን ዘላቂ ሰላም እንዲሰፍን ግንባር ቀደም ሚና በመ",
-    "source": "Fana Media",
-    "publishedAt": "Mon, 28 Dec 2026 17:50:06 +0000"
-  },
-  {
-    "title": "ከ”ሰይጣን ቤት” እስከ ዘመናዊ የሲኒማ ኮምፕሌክሶች – የኢትዮጵያ የፊልም ጥበብ ጉዞ",
-    "summary": "አዲስ አበባ፣ ታህሣሥ 19፣ 2019 (ኤፍ ኤም ሲ) በዛሬ ዕለት በዓለም የሲኒማ ቀን (የፊልም ጥበብ ቀን) ተብሎ ይከበራል፤ ኦገስት እና ሉዊ ሉሚየር የተባሉ የፈረንሳይ ወንድማማቾች በፈረንጆቹ ታህሣሥ 28 ቀን 1895 ለመጀመሪያ ጊዜ ህዝብ ትኬት ቆርጦ ሲኒማ እንዲገባ በማድረግ ተንቀሳቃሽ ምስል በስክሪን ማሳየታቸው ለዚህ ቀን መከበር መነሻ ሆኗል። ይህም ክንውን ለሲኒማ ኢንዱስትሪ የልደት ቀን ተደርጎ ይወሰዳል",
-    "source": "Fana Media",
-    "publishedAt": "Mon, 28 Dec 2026 17:03:56 +0000"
-  },
-  {
-    "title": "ሀረር፤ የታሪክና የባህል ማህደር",
-    "summary": "አዲስ አበባ ታህሣሥ 19፣ 2019 (ኤፍ ኤም ሲ) አንዳንድ ከተሞች በዘመናት የሚተላለፍ የታሪክ ሀብት ይኖራቸዋል፤ ሌሎች ደግሞ በዘመናዊ ልማት የሚያስደምም ገጽታ ይፈጥራሉ። ሀረር ግን ሁለቱንም በአንድነት የተላበሰች፣ የትናንት ታሪክን በህያው ቅርሶቿ እየዘከረች ዘመናዊነትን ተላብሳ የነገውን የብልጽግና መሰረት በመገንባት ላይ ያለች ልዩ ከተማ ነች። የጥንት ሥልጣኔ አሻራዎችን፣ ብዝኃ ባህልን፣ ድንቅ የአብሮነት",
-    "source": "Fana Media",
-    "publishedAt": "Mon, 28 Dec 2026 16:06:18 +0000"
-  },
-  {
-    "title": "የሕገ መንግሥት ማሻሻያው ሀገራዊ አንድነትና የዜጎች እኩልነት በተግባር የተረጋገጠበት ነው – አቶ አሻድሊ ሀሰን",
-    "summary": "አዲስ አበባ ታህሣሥ 19፣ 2019 (ኤፍ ኤም ሲ) የሕገ መንግሥት ማሻሻያው ሀገራዊ ህብረ ብሄራዊ አንድነትና የዜጎች እኩልነት በተግባር የተረጋገጠበት ነው አሉ የቤኒሻንጉል ጉሙዝ ክልል ርዕሰ መስተዳድር አሻድሊ ሀሰን ። ርዕሰ መስተዳድሩ የሕገ መንግሥት ማሻሻያውንና አጠቃላይ ሂደቱን አስመልክተው ከኢዜአ ጋር ባደረጉት ቆይታ ማሻሻያው በምክክር ሂደት የዜጎች ሁሉን አቀፍ ተሳትፎ የታየበትና የጋራ መግባባት የተፈጠ",
-    "source": "Fana Media",
-    "publishedAt": "Mon, 28 Dec 2026 14:56:36 +0000"
   }
 ];
