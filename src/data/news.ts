@@ -3,6 +3,48 @@ export type NewsItem = { title: string; summary: string; source: string; publish
 
 export const latestNews: NewsItem[] = [
   {
+    "title": "Ethiopia Says SAF Backs Rebel Groups, Rejects Allegations of Involvement in Sudan War",
+    "summary": "Addis Ababa, December,31 2026 (FMC) – Ethiopia’s Foreign Minister Gedion Timothewos has rejected accusations that Ethiopian territory is being used in Sudan’s ongoing conflict, accusing the Sudanese Armed Forces (SAF) of supporting armed groups operating again",
+    "source": "FBC English",
+    "publishedAt": "Thu, 31 Dec 2026 14:34:39 +0000"
+  },
+  {
+    "title": "Ethiopia Sets 2050 Civilizational Vision Through Medemer Strategy",
+    "summary": "Addis Ababa, December 31, 2026(FMC) – Prime Minister Abiy Ahmed has reaffirmed Ethiopia’s ambition to realize its national civilizational vision by 2050, outlining a phased strategy that places the establishment of a strong foundation by 2030 and structural tr",
+    "source": "FBC English",
+    "publishedAt": "Thu, 31 Dec 2026 12:57:11 +0000"
+  },
+  {
+    "title": "Profiting from Sudan’s Turmoil: Egypt’s Regional Policy",
+    "summary": "Addis Ababa, December 31, 2026 (FMC) – Egypt’s approach to Sudan’s ongoing crisis reflects a policy of exploiting instability to advance its regional ambitions, weaken Ethiopia’s standing and undermine good-neighbourly relations in the Horn of Africa. Ethiopia",
+    "source": "FBC English",
+    "publishedAt": "Thu, 31 Dec 2026 12:54:55 +0000"
+  },
+  {
+    "title": "Ethiopia, DPRK Discuss Ways to Expand Bilateral Cooperation",
+    "summary": "Addis Ababa, December 31, 2026 (FMC) – Ethiopia and the Democratic People’s Republic of Korea (DPRK) have discussed ways to strengthen bilateral relations and expand cooperation in areas of mutual interest. State Minister for Foreign Affairs Ambassador Hadera ",
+    "source": "FBC English",
+    "publishedAt": "Thu, 31 Dec 2026 12:52:44 +0000"
+  },
+  {
+    "title": "PM Abiy Says Military Values Can Strengthen National Unity and Youth Discipline",
+    "summary": "Addis Ababa, December 31, 2026(FMC) – Prime Minister Abiy Ahmed has underscored the role of military values in strengthening national unity, discipline and the development of a capable younger generation, saying lessons drawn from military training can contrib",
+    "source": "FBC English",
+    "publishedAt": "Thu, 31 Dec 2026 08:26:13 +0000"
+  },
+  {
+    "title": "Ethiopia Completes Second Round of Military Training for Senior Leaders – PM Abiy",
+    "summary": "Addis Ababa, December 31, 2026(FMC) – Prime Minister Abiy Ahmed has announced the completion of the second round of military training for senior government leaders, describing the programme as an important initiative to strengthen leadership capacity and prepa",
+    "source": "FBC English",
+    "publishedAt": "Thu, 31 Dec 2026 08:10:26 +0000"
+  },
+  {
+    "title": "Egypt Using Sudan Crisis to Advance Its Regional Agenda – Analyst",
+    "summary": "Addis Ababa, December 31, 2026 (FMC) – Egypt is working to prolong Sudan’s crisis and undermine regional stability to prevent countries in the region from focusing on shared development, Solomon Tefera, Executive Director of the Nile and Red Sea Strategic Foru",
+    "source": "FBC English",
+    "publishedAt": "Thu, 31 Dec 2026 07:48:07 +0000"
+  },
+  {
     "title": "Ethiopia Faults UK Statement on Sudan for Ignoring Civilian Deaths, Border Security Concerns",
     "summary": "Addis Ababa, December 30, 2026 (FMC) – Ethiopia has expressed strong dissatisfaction with a statement by the United Kingdom’s Foreign Secretary over the Sudan conflict, accusing London of lacking objectivity and fairness by overlooking civilian casualties, dis",
     "source": "FBC English",
@@ -31,47 +73,5 @@ export const latestNews: NewsItem[] = [
     "summary": "አዲስ አበባ፣ ታህሣሥ 21፣ 2019 (ኤፍ ኤም ሲ) የኢትዮጵያና ሱዳን ሕዝቦችን ታሪካዊ ትስስር በፕሮፓጋንዳ መሸርሸር አይቻልም አለ የመንግሥት ኮሙኒኬሽን አገልግሎት፡፡ አገልግሎቱ በሰጠው መግለጫ የኢትዮጵያና የሱዳን ሕዝቦችን ለዘመናት ያስተሳሰሩ ታሪካዊ፣ ማኅበራዊና ባህላዊ ግንኙነቶች በፖለቲካዊ ፕሮፓጋንዳና በመሠረተ ቢስ ውንጀላዎች ሊዳከሙ እንደማይችሉ አሳውቋል፡፡ ኢትዮጵያ በሱዳን ላይ ጥቃት ፈጽማለች በሚል",
     "source": "Fana Media",
     "publishedAt": "Wed, 30 Dec 2026 14:17:13 +0000"
-  },
-  {
-    "title": "Ethiopia Questions Arab League’s Impartiality and Diplomatic Responsibility over Sudan",
-    "summary": "Addis Ababa, December 30, 2026 (FMC) – Ethiopia has questioned the impartiality and diplomatic responsibility of the Council of the League of Arab States over its December 29 resolution on Sudan, saying the body adopted a distorted narrative advanced by the Su",
-    "source": "FBC English",
-    "publishedAt": "Wed, 30 Dec 2026 13:41:14 +0000"
-  },
-  {
-    "title": "የግብፅ ጥላ በሱዳን",
-    "summary": "አዲስ አበባ፣ ታህሣሥ 21፣ 2019 (ኤፍ ኤም ሲ) የሱዳን ጦርነት በሀገሪቱ ውስጥ የሥልጣን ትግል ብቻ አይደለም። ‎ ከሱዳን ድንበር ባሻገር የተለያዩ ኃይሎች የፖለቲካ፣ የደኅንነትና የኢኮኖሚ ጥቅሞች የሚፋለሙበት የቀጣናዊ ፉክክር መድረክም ሆኗል። በዚህ ውስጥ የግብፅ ሚናና በካርቱም ላይ እያሳደረች ያለችው ተፅዕኖ የደኅንነትና የዲፕሎማሲ ስጋቶች መካከል ተጠቃሽ ነው። ‎ የጠቅላይ ሚኒስትሩ የምስራቅ አፍሪካ ጉ",
-    "source": "Fana Media",
-    "publishedAt": "Wed, 30 Dec 2026 13:17:26 +0000"
-  },
-  {
-    "title": "ኢትዮጵያ ለቀጣናው ሰላም ያላት ፅኑ አቋም በሀሰት ክስ አይቀለበስም – የመንግሥት ኮሙኒኬሽን አገልግሎት",
-    "summary": "አዲስ አበባ፣ ታህሳስ 21፣ 2019 (ኤፍ ኤም ሲ) ለአፍሪካ ቀንድ ዘላቂ ሰላም፣ መረጋጋትና የጋራ ብልጽግና በጽናት የምትሰራው ኢትዮጵያ ለቀጣናው ሰላም ያላት ፅኑ አቋም በሀሰት ክስ አይቀለበስም አለ የመንግሥት ኮሙኒኬሽን አገልግሎት፡፡ አገልግሎቱ ባወጣው መግለጫ ኢትዮጵያ በሱዳን የውስጥ ጦርነት ተሳታፊ እንዳልሆነች ጠቅሶ ወደ ሱዳን የላከችው አንድም ድሮንም ሆነ የፈጸመችው ጥቃት እንደሌለ አስታውቋል። በሱዳን",
-    "source": "Fana Media",
-    "publishedAt": "Wed, 30 Dec 2026 12:44:49 +0000"
-  },
-  {
-    "title": "ኢትዮጵያ ሉዓላዊነቷን ለማስከበር ሙሉ ብቃትና አቅም አላት-የመንግሥት ኮሙኒኬሽን አገልግሎት",
-    "summary": "አዲስ አበባ፣ ታህሣሥ 21፣ 2019 (ኤፍ ኤም ሲ) ኢትዮጵያ ወደ አላስፈላጊ ግጭት የመግባት ፍላጎት ባይኖራትም ነገር ግን በኢትዮጵያ ላይ ማንኛውም ዓይነት ጥቃት የሚሰነዘር ከሆነ ሉዓላዊነቷንና ብሔራዊ ደኅንነቷን ለማስከበር እንዲሁም ራሷን ለመከላከል ሙሉ ብቃትና አቅም አላት አለ የኢፌዴሪ የመንግሥት ኮሙኒኬሽን አገልግሎት። የኢፌዴሪ የመንግሥት ኮሙኒኬሽን አገልግሎት ባወጣው መግለጫ ኢትዮጵያ በአፍሪካ ቀንድ ዘ",
-    "source": "Fana Media",
-    "publishedAt": "Wed, 30 Dec 2026 12:24:09 +0000"
-  },
-  {
-    "title": "Ethiopia Says Egypt Seeks to Keep Sudan Weak, Divided and Dependent, Undermine Its Sovereignty",
-    "summary": "Addis Ababa, December 30, 2026 (FMC) – Ethiopia has accused Egypt of seeking to keep Sudan weak, divided and dependent while undermining the Sudanese people’s right to determine their country’s future, describing Cairo’s actions as part of a broader effort to ",
-    "source": "FBC English",
-    "publishedAt": "Wed, 30 Dec 2026 12:16:30 +0000"
-  },
-  {
-    "title": "Ethiopia Rejects Arab League Resolution Alleging Attacks Against Sudan",
-    "summary": "Addis Ababa, December 30, 2026 (FMC) – Ethiopia has categorically rejected a resolution adopted by the Council of the League of Arab States alleging Ethiopian attacks against Sudan, accusing the Council of adopting the position of the Sudanese Armed Forces (SA",
-    "source": "FBC English",
-    "publishedAt": "Wed, 30 Dec 2026 11:27:26 +0000"
-  },
-  {
-    "title": "Ethiopia’s Steadfast Commitment to Regional Peace Cannot Be Undermined by False Accusations: GCS",
-    "summary": "Addis Ababa, December 30, 2026 (FMC) — The Ethiopian Government has categorically rejected a resolution adopted by the Council of the League of Arab States on December 29, accusing Ethiopia of carrying out attacks against Sudan, describing the move as baseless",
-    "source": "FBC English",
-    "publishedAt": "Wed, 30 Dec 2026 11:25:14 +0000"
   }
 ];
