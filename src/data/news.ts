@@ -9,10 +9,52 @@ export const latestNews: NewsItem[] = [
     "publishedAt": "Wed, 30 Dec 2026 17:21:51 +0000"
   },
   {
+    "title": "ዘመናዊ የሀገር መከላከያ ሠራዊት አቅም ለሀገራዊ ደኅንነት",
+    "summary": "አዲስ አበባ ታህሣሥ 21፣ 2019 (ኤፍ ኤም ሲ) በዘመናዊው ዓለም የአንድ ሀገር ደኅንነትና ሉዓላዊነት የሚለካው የጦር ኃይሏ በሚኖረው ዘመኑን የዋጀ ቴክኖሎጂ፤ ስጋቶችን አስቀድሞ የመለየት፣ የመከላከልና የማክሸፍ አቅም ጭምር ነው። ጠንካራ የመከላከያ አቅም መገንባት ሰላምን ለማስጠበቅና ከውጫዊ ጫና ነፃ የሆነ ሀገራዊ ቁመና ለመፍጠር የሚያስችል መሠረት ነው። ኢትዮጵያም በጸጥታና ደኅንነት ተቋማቷ ላይ በማካሄድ",
+    "source": "Fana Media",
+    "publishedAt": "Wed, 30 Dec 2026 16:57:41 +0000"
+  },
+  {
+    "title": "ኢትዮጵያ በሱዳን የውስጥ ጦርነት ተሳታፊ አይደለችም – የመንግሥት ኮሙኒኬሽን አገልግሎት",
+    "summary": "አዲስ አበባ፣ ታህሣሥ 21፣ 2019 (ኤፍ ኤም ሲ) ኢትዮጵያ በሱዳን የውስጥ ጦርነት ተሳታፊ አይደለችም፤ ወደ ሱዳን የላከችው አንድም ድሮንም ሆነ የፈጸመችው ጥቃት የለም አለ የመንግስት ኮሙኒኬሽን አገልግሎት። የመንግሥት ኮሙኒኬሽን አገልግሎት በወቅታዊ ጉዳዮች ዙሪያ መግለጫ አውጥቷል። በመግለጫውም ኢትዮጵያ በሱዳን ላይ ጥቃት ፈጽማለች በሚል የዓረብ ሊግ ምክር ቤት በትናንትናው ዕለት ያሳለፈውን መሠረተ ቢስና ",
+    "source": "Fana Media",
+    "publishedAt": "Wed, 30 Dec 2026 16:18:19 +0000"
+  },
+  {
+    "title": "የዓባይ ዜማ ፤ ከ”ጤና ይስጥልኝ እንደምን ናችሁ” እስከ “ሰበርታ”",
+    "summary": "አዲስ አበባ፣ ታህሣሥ 21፣ 2019 (ኤፍ ኤም ሲ) ኪነጥበብ ቋንቋ ነው፤ ሙዚቃ ደግሞ የዓለም መግባቢያ። የዓባይ ንፋስ ከሁለቱም ጎን ይነፍሳል፤ በትዝታና በናፍቆት መካከል የቆየው የኢትዮጵያና የሱዳን ቅርርብም በዚሁ መንፈስ ይቀጥላል። እንደሚታወቀው በሀገራት መካከል ያሉ ግንኙነቶች አብዛኛውን ጊዜ በዲፕሎማሲያዊ መግለጫዎች፣ በሚኒስትሮች ስብሰባና በወረቀት ላይ በሚሰፍሩ ስምምነቶች ይለካል። ይሁን እንጂ ከሰነዶ",
+    "source": "Fana Media",
+    "publishedAt": "Wed, 30 Dec 2026 15:23:45 +0000"
+  },
+  {
+    "title": "በፕሮፓጋንዳ የሁለቱን ወንድማማች ሕዝቦች ታሪካዊ ትስስር መሸርሸር አይቻልም- የመንግሥት ኮሙኒኬሽን አገልግሎት",
+    "summary": "አዲስ አበባ፣ ታህሣሥ 21፣ 2019 (ኤፍ ኤም ሲ) የኢትዮጵያና ሱዳን ሕዝቦችን ታሪካዊ ትስስር በፕሮፓጋንዳ መሸርሸር አይቻልም አለ የመንግሥት ኮሙኒኬሽን አገልግሎት፡፡ አገልግሎቱ በሰጠው መግለጫ የኢትዮጵያና የሱዳን ሕዝቦችን ለዘመናት ያስተሳሰሩ ታሪካዊ፣ ማኅበራዊና ባህላዊ ግንኙነቶች በፖለቲካዊ ፕሮፓጋንዳና በመሠረተ ቢስ ውንጀላዎች ሊዳከሙ እንደማይችሉ አሳውቋል፡፡ ኢትዮጵያ በሱዳን ላይ ጥቃት ፈጽማለች በሚል",
+    "source": "Fana Media",
+    "publishedAt": "Wed, 30 Dec 2026 14:17:13 +0000"
+  },
+  {
     "title": "Ethiopia Questions Arab League’s Impartiality and Diplomatic Responsibility over Sudan",
     "summary": "Addis Ababa, December 30, 2026 (FMC) – Ethiopia has questioned the impartiality and diplomatic responsibility of the Council of the League of Arab States over its December 29 resolution on Sudan, saying the body adopted a distorted narrative advanced by the Su",
     "source": "FBC English",
     "publishedAt": "Wed, 30 Dec 2026 13:41:14 +0000"
+  },
+  {
+    "title": "የግብፅ ጥላ በሱዳን",
+    "summary": "አዲስ አበባ፣ ታህሣሥ 21፣ 2019 (ኤፍ ኤም ሲ) የሱዳን ጦርነት በሀገሪቱ ውስጥ የሥልጣን ትግል ብቻ አይደለም። ‎ ከሱዳን ድንበር ባሻገር የተለያዩ ኃይሎች የፖለቲካ፣ የደኅንነትና የኢኮኖሚ ጥቅሞች የሚፋለሙበት የቀጣናዊ ፉክክር መድረክም ሆኗል። በዚህ ውስጥ የግብፅ ሚናና በካርቱም ላይ እያሳደረች ያለችው ተፅዕኖ የደኅንነትና የዲፕሎማሲ ስጋቶች መካከል ተጠቃሽ ነው። ‎ የጠቅላይ ሚኒስትሩ የምስራቅ አፍሪካ ጉ",
+    "source": "Fana Media",
+    "publishedAt": "Wed, 30 Dec 2026 13:17:26 +0000"
+  },
+  {
+    "title": "ኢትዮጵያ ለቀጣናው ሰላም ያላት ፅኑ አቋም በሀሰት ክስ አይቀለበስም – የመንግሥት ኮሙኒኬሽን አገልግሎት",
+    "summary": "አዲስ አበባ፣ ታህሳስ 21፣ 2019 (ኤፍ ኤም ሲ) ለአፍሪካ ቀንድ ዘላቂ ሰላም፣ መረጋጋትና የጋራ ብልጽግና በጽናት የምትሰራው ኢትዮጵያ ለቀጣናው ሰላም ያላት ፅኑ አቋም በሀሰት ክስ አይቀለበስም አለ የመንግሥት ኮሙኒኬሽን አገልግሎት፡፡ አገልግሎቱ ባወጣው መግለጫ ኢትዮጵያ በሱዳን የውስጥ ጦርነት ተሳታፊ እንዳልሆነች ጠቅሶ ወደ ሱዳን የላከችው አንድም ድሮንም ሆነ የፈጸመችው ጥቃት እንደሌለ አስታውቋል። በሱዳን",
+    "source": "Fana Media",
+    "publishedAt": "Wed, 30 Dec 2026 12:44:49 +0000"
+  },
+  {
+    "title": "ኢትዮጵያ ሉዓላዊነቷን ለማስከበር ሙሉ ብቃትና አቅም አላት-የመንግሥት ኮሙኒኬሽን አገልግሎት",
+    "summary": "አዲስ አበባ፣ ታህሣሥ 21፣ 2019 (ኤፍ ኤም ሲ) ኢትዮጵያ ወደ አላስፈላጊ ግጭት የመግባት ፍላጎት ባይኖራትም ነገር ግን በኢትዮጵያ ላይ ማንኛውም ዓይነት ጥቃት የሚሰነዘር ከሆነ ሉዓላዊነቷንና ብሔራዊ ደኅንነቷን ለማስከበር እንዲሁም ራሷን ለመከላከል ሙሉ ብቃትና አቅም አላት አለ የኢፌዴሪ የመንግሥት ኮሙኒኬሽን አገልግሎት። የኢፌዴሪ የመንግሥት ኮሙኒኬሽን አገልግሎት ባወጣው መግለጫ ኢትዮጵያ በአፍሪካ ቀንድ ዘ",
+    "source": "Fana Media",
+    "publishedAt": "Wed, 30 Dec 2026 12:24:09 +0000"
   },
   {
     "title": "Ethiopia Says Egypt Seeks to Keep Sudan Weak, Divided and Dependent, Undermine Its Sovereignty",
@@ -31,47 +73,5 @@ export const latestNews: NewsItem[] = [
     "summary": "Addis Ababa, December 30, 2026 (FMC) — The Ethiopian Government has categorically rejected a resolution adopted by the Council of the League of Arab States on December 29, accusing Ethiopia of carrying out attacks against Sudan, describing the move as baseless",
     "source": "FBC English",
     "publishedAt": "Wed, 30 Dec 2026 11:25:14 +0000"
-  },
-  {
-    "title": "Sudan Is Not Cairo’s Chessboard",
-    "summary": "Addis Ababa, December 30, 2026(FMC) – In late December 2026, as fighting flared along Sudan’s eastern border in Al-Gadarif, Cairo wasted no time stepping into the spotlight. Summoning ambassadors from the UN Security Council, the European Union, and the Africa",
-    "source": "FBC English",
-    "publishedAt": "Wed, 30 Dec 2026 08:24:01 +0000"
-  },
-  {
-    "title": "Sudanese Analyst Accuses Egypt of Pushing Sudan Toward Confrontation with Ethiopia",
-    "summary": "Addis Ababa, December 30, 2026 (FMC) – Sudanese writer and political analyst Al-Basha Tabiq has accused Egypt of seeking to draw Sudan into confrontation with Ethiopia, describing allegations that Addis Ababa supports the Rapid Support Forces (RSF) or allows i",
-    "source": "FBC English",
-    "publishedAt": "Wed, 30 Dec 2026 07:43:58 +0000"
-  },
-  {
-    "title": "Sudanese Army Creating Security Threat to Ethiopia Through Ties with TPLF, Other Armed Groups – FM Gedion",
-    "summary": "Addis Ababa, December 30, 2026 (FMC) – Sudan’s Armed Forces (SAF) are creating security threats to Ethiopia through cooperation with the Tigray People’s Liberation Front (TPLF) and other anti-Ethiopian armed groups, Ethiopia’s Foreign Minister Gedion Timothewo",
-    "source": "FBC English",
-    "publishedAt": "Wed, 30 Dec 2026 07:41:17 +0000"
-  },
-  {
-    "title": "‘ያ ሱዳን ፈናኒ…’",
-    "summary": "አዲስ አበባ፣ ታህሣሥ 21፣ 2019 (ኤፍ ኤም ሲ) በ1988 ዓ.ም በድምፃዊ አበበ ተካ ልዩ ጉሮሮ ሲንቆረቆር፣ ይህ ዜማ በኢትዮጵያውያንም ሆነ በሱዳናውያን ልብ ውስጥ የማይደበዝዝ አሻራ አሳርፏል። የገጣሚው ሙሉጌታ ተስፋዬ ጥልቅ ሀሳቦች፣ ከዜማ ደራሲው (አበበ ተካ/አበበ ብርሃኔ) እና ከአቀናባሪው ሙሉጌታ አባተ ኪነ-ጥበባዊ ብቃት ጋር ተዋህደው፣ ድንበር የማይገድበው የወንድማማችነት ዜማ ሆነው ቀርበዋል። «ፈና",
-    "source": "Fana Media",
-    "publishedAt": "Wed, 30 Dec 2026 06:13:26 +0000"
-  },
-  {
-    "title": "Ethiopia Hosting More Than 111,000 Sudanese Refugees Fleeing Conflict: RRS",
-    "summary": "Addis Ababa, December 30, 2026 (FMC) — Ethiopia is hosting and providing assistance to 111,805 Sudanese refugees who have fled the ongoing crisis in Sudan, the country’s Refugees and Returnees Service (RRS) has disclosed. The refugees are being accommodated at",
-    "source": "FBC English",
-    "publishedAt": "Wed, 30 Dec 2026 04:29:54 +0000"
-  },
-  {
-    "title": "Ethiopia Urges Sudan’s Army to Choose Dialogue over Confrontation",
-    "summary": "Addis Ababa, December 29, 2026 (FMC) – Ethiopia has urged Sudan’s Armed Forces (SAF) to choose dialogue over confrontation in addressing tensions between the two countries, warning that its hostile posture risks turning Sudan’s prolonged internal conflict into",
-    "source": "FBC English",
-    "publishedAt": "Wed, 30 Dec 2026 04:23:42 +0000"
-  },
-  {
-    "title": "የምንሰራው ስራ ውጤት የሚለካው በዜጎች ሕይወት ላይ በሚያመጣው ተጨባጭ ለውጥ ነው – ከንቲባ አዳነች አቤቤ",
-    "summary": "አዲስ አበባ፤ ታህሣሥ 20፣ 2019 (ኤፍ ኤም ሲ) የምንሰራው ስራ ውጤት መለኪያ በዜጎች ሕይወት ላይ የሚያመጣው ተጨባጭ ለውጥ ነው አሉ የአዲስ አበባ ከተማ አስተዳደር ከንቲባ አዳነች አቤቤ። በአዲስ አበባ ከተማ በ12 ክላስተሮች ተደራጅቶ እየተተገበረ የሚገኘው የ90 ቀናት ዕቅድ የመጀመሪያዎቹ 60 ቀናት የሰው ተኮር ተግባራት አፈጻጸም ግምገማ ተካሂዷል። በዚሁ ወቅት ከንቲባዋ ባስተላለፉት መልዕክት፣ በ9ኙ ክ",
-    "source": "Fana Media",
-    "publishedAt": "Tue, 29 Dec 2026 18:18:11 +0000"
   }
 ];
