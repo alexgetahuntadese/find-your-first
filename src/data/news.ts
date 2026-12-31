@@ -3,6 +3,18 @@ export type NewsItem = { title: string; summary: string; source: string; publish
 
 export const latestNews: NewsItem[] = [
   {
+    "title": "PM Abiy Extends New Year Wishes, Invites World to COP32 in Addis Ababa",
+    "summary": "Addis Ababa, January 1, 2027 (FMC) – Ethiopian Prime Minister Abiy Ahmed (PhD) has extended New Year wishes to Ethiopia’s friends and partners across the world, expressing hope for a year marked by peace, prosperity, and renewed optimism. In his New Year messa",
+    "source": "FBC English",
+    "publishedAt": "Thu, 31 Dec 2026 21:23:53 +0000"
+  },
+  {
+    "title": "Sudan’s Civilian Political Leadership Seeks Coordinated African Action to Contain War",
+    "summary": "Addis Ababa, December 31, 2026 (FMC) – Sudan’s civilian political leadership has appealed to the African Union (AU) and the Intergovernmental Authority on Development (IGAD) to mobilize coordinated African action to end the country’s devastating war and preven",
+    "source": "FBC English",
+    "publishedAt": "Thu, 31 Dec 2026 15:25:43 +0000"
+  },
+  {
     "title": "Ethiopia Says SAF Backs Rebel Groups, Rejects Allegations of Involvement in Sudan War",
     "summary": "Addis Ababa, December,31 2026 (FMC) – Ethiopia’s Foreign Minister Gedion Timothewos has rejected accusations that Ethiopian territory is being used in Sudan’s ongoing conflict, accusing the Sudanese Armed Forces (SAF) of supporting armed groups operating again",
     "source": "FBC English",
@@ -61,17 +73,5 @@ export const latestNews: NewsItem[] = [
     "summary": "አዲስ አበባ፣ ታህሣሥ 21፣ 2019 (ኤፍ ኤም ሲ) ኢትዮጵያ በሱዳን የውስጥ ጦርነት ተሳታፊ አይደለችም፤ ወደ ሱዳን የላከችው አንድም ድሮንም ሆነ የፈጸመችው ጥቃት የለም አለ የመንግስት ኮሙኒኬሽን አገልግሎት። የመንግሥት ኮሙኒኬሽን አገልግሎት በወቅታዊ ጉዳዮች ዙሪያ መግለጫ አውጥቷል። በመግለጫውም ኢትዮጵያ በሱዳን ላይ ጥቃት ፈጽማለች በሚል የዓረብ ሊግ ምክር ቤት በትናንትናው ዕለት ያሳለፈውን መሠረተ ቢስና ",
     "source": "Fana Media",
     "publishedAt": "Wed, 30 Dec 2026 16:18:19 +0000"
-  },
-  {
-    "title": "የዓባይ ዜማ ፤ ከ”ጤና ይስጥልኝ እንደምን ናችሁ” እስከ “ሰበርታ”",
-    "summary": "አዲስ አበባ፣ ታህሣሥ 21፣ 2019 (ኤፍ ኤም ሲ) ኪነጥበብ ቋንቋ ነው፤ ሙዚቃ ደግሞ የዓለም መግባቢያ። የዓባይ ንፋስ ከሁለቱም ጎን ይነፍሳል፤ በትዝታና በናፍቆት መካከል የቆየው የኢትዮጵያና የሱዳን ቅርርብም በዚሁ መንፈስ ይቀጥላል። እንደሚታወቀው በሀገራት መካከል ያሉ ግንኙነቶች አብዛኛውን ጊዜ በዲፕሎማሲያዊ መግለጫዎች፣ በሚኒስትሮች ስብሰባና በወረቀት ላይ በሚሰፍሩ ስምምነቶች ይለካል። ይሁን እንጂ ከሰነዶ",
-    "source": "Fana Media",
-    "publishedAt": "Wed, 30 Dec 2026 15:23:45 +0000"
-  },
-  {
-    "title": "በፕሮፓጋንዳ የሁለቱን ወንድማማች ሕዝቦች ታሪካዊ ትስስር መሸርሸር አይቻልም- የመንግሥት ኮሙኒኬሽን አገልግሎት",
-    "summary": "አዲስ አበባ፣ ታህሣሥ 21፣ 2019 (ኤፍ ኤም ሲ) የኢትዮጵያና ሱዳን ሕዝቦችን ታሪካዊ ትስስር በፕሮፓጋንዳ መሸርሸር አይቻልም አለ የመንግሥት ኮሙኒኬሽን አገልግሎት፡፡ አገልግሎቱ በሰጠው መግለጫ የኢትዮጵያና የሱዳን ሕዝቦችን ለዘመናት ያስተሳሰሩ ታሪካዊ፣ ማኅበራዊና ባህላዊ ግንኙነቶች በፖለቲካዊ ፕሮፓጋንዳና በመሠረተ ቢስ ውንጀላዎች ሊዳከሙ እንደማይችሉ አሳውቋል፡፡ ኢትዮጵያ በሱዳን ላይ ጥቃት ፈጽማለች በሚል",
-    "source": "Fana Media",
-    "publishedAt": "Wed, 30 Dec 2026 14:17:13 +0000"
   }
 ];
