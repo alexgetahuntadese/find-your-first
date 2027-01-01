@@ -3,10 +3,40 @@ export type NewsItem = { title: string; summary: string; source: string; publish
 
 export const latestNews: NewsItem[] = [
   {
+    "title": "COP32 Ethiopia’s Opportunity to Advance Africa’s Climate Ambitions",
+    "summary": "Addis Ababa, January 1, 2027(FMC) – When world leaders, climate negotiators, investors and environmental experts gather in Addis Ababa in November 2027 for the 32nd United Nations Climate Change Conference (COP32), Ethiopia will have an opportunity to advance ",
+    "source": "FBC English",
+    "publishedAt": "Fri, 01 Jan 2027 10:03:20 +0000"
+  },
+  {
+    "title": "International Community Urged to Support Regional Peace Through Balanced Engagement",
+    "summary": "Addis Ababa, January 1, 2027 (FMC) – The international community is expected to play a constructive role in easing tensions along the Ethiopia–Sudan border by pursuing fair and balanced approaches grounded in facts on the ground and supporting peaceful solutio",
+    "source": "FBC English",
+    "publishedAt": "Fri, 01 Jan 2027 07:11:35 +0000"
+  },
+  {
+    "title": "Addis Ababa Mayor Adanech Abiebie Extends New Year Wishes for 2027",
+    "summary": "Addis Ababa, January 1, 2027 (FMC) – Addis Ababa City Mayor Adanech Abiebie has extended New Year greetings to friends and partners on the occasion of the 2027 New Year. In her message, the Mayor wished all friends and partners a happy and peaceful New Year. S",
+    "source": "FBC English",
+    "publishedAt": "Fri, 01 Jan 2027 07:09:09 +0000"
+  },
+  {
     "title": "PM Abiy Extends New Year Wishes, Invites World to COP32 in Addis Ababa",
     "summary": "Addis Ababa, January 1, 2027 (FMC) – Ethiopian Prime Minister Abiy Ahmed (PhD) has extended New Year wishes to Ethiopia’s friends and partners across the world, expressing hope for a year marked by peace, prosperity, and renewed optimism. In his New Year messa",
     "source": "FBC English",
     "publishedAt": "Thu, 31 Dec 2026 21:23:53 +0000"
+  },
+  {
+    "title": "ሩሲያ እና ዩክሬን የአዲስ ዓመት በዓልን ተከትሎ የተኩስ አቁም ለማድረግ ተስማሙ",
+    "summary": "አዲስ አበባ፣ ታህሳስ 22፣ 2019 (ኤፍ ኤም ሲ) ሩሲያና ዩክሬን የአዲስ ዓመት በዓልን ምክንያት በማድረግ የ48 ሰዓት የተኩስ አቁም ስምምነት ለማድረግ ተስማምተዋል፡፡ እንደ ቢቢሲ ዘገባ ስምምነቱ የሩሲያው ፕሬዚዳንት ቭላድሚር ፑቲን እና የአሜሪካው አቻቸው ዶናልድ ትራምፕ ትላንት ምሽት ላይ በስልክ ንግግር ካደረጉ በሁዋላ የተደረሰ ነው፡፡ የሩሲያ መከላከያ ሚኒስቴር እንዳስታወቀው፣ስምምነቱን ተከትሎ በተለያዩ",
+    "source": "Fana Media",
+    "publishedAt": "Thu, 31 Dec 2026 17:51:20 +0000"
+  },
+  {
+    "title": "የሱዳን ጦር ኃይል አመራር ከሕዝብ ጥቅም ይልቅ ቀጣናውን የግጭት ማዕከል የሚያደርጉ አካላትን አጀንዳ እያስፈጸመ ነው – አምባሳደር ነብያት ጌታቸው",
+    "summary": "አዲስ አበባ፣ ታህሳስ 22፣ 2019 (ኤፍ ኤም ሲ) የሱዳን ጦር ኃይል አመራር ከሱዳን ሕዝብ ጥቅም ይልቅ ቀጣናውን የግጭት ማዕከል ለማድረግ የተነሱ አካላትን አጀንዳ እያስፈጸመ ነው አሉ የውጭ ጉዳይ ሚኒስቴር ቃል አቀባይ አምባሳደር ነብያት ጌታቸው። አቶ ነብያት በንግግራቸው ፥ የኢትዮጵያና የሱዳን ሕዝቦች በቋንቋና በባህል የተሳሰሩ ታሪካዊ ሕዝቦች መሆናቸውን በማንሳት ኢትዮጵያ የሱዳን ሕዝብ ሰላም ሰላሟ፣ ችግ",
+    "source": "Fana Media",
+    "publishedAt": "Thu, 31 Dec 2026 16:53:22 +0000"
   },
   {
     "title": "Sudan’s Civilian Political Leadership Seeks Coordinated African Action to Contain War",
@@ -15,10 +45,22 @@ export const latestNews: NewsItem[] = [
     "publishedAt": "Thu, 31 Dec 2026 15:25:43 +0000"
   },
   {
+    "title": "ሱዳን ከኢትዮጵያ ጋር ቀጥታ ግጭት ውስጥ እንድትገባ ጫና የሚያደርጉ ኃይሎች አሉ – ጌዲዮን ጢሞቲዎስ (ዶ/ር)",
+    "summary": "አዲስ አበባ፣ ታህሣሥ 22፣ 2019 (ኤፍ ኤም ሲ) ሱዳን ከኢትዮጵያ ጋር ቀጥታ ግጭት ውስጥ እንድትገባ አንዳንድ ኃይሎች ጫና እያደረጉ ነው አሉ የውጭ ጉዳይ ሚኒስትር ጌዲዮን ጢሞቲዎስ (ዶ/ር)፡፡ ሚኒስትሩ ከቢቢሲ ጋር ባደረጉት ቆይታ÷ የሱዳን ፈጥኖ ደራሽ ሀይልም ሆነ ሌላ ታጣቂ ሀይል በኢትዮጵያ ግዛት ላይ እንዳይንቀሳቀስ በመንግሥት በኩል ትዕዛዝ መሰጠቱን አስታውሰዋል፡፡ ኢትዮጵያ በሱዳን ሰላም እንዲሰፍን ",
+    "source": "Fana Media",
+    "publishedAt": "Thu, 31 Dec 2026 15:21:06 +0000"
+  },
+  {
     "title": "Ethiopia Says SAF Backs Rebel Groups, Rejects Allegations of Involvement in Sudan War",
     "summary": "Addis Ababa, December,31 2026 (FMC) – Ethiopia’s Foreign Minister Gedion Timothewos has rejected accusations that Ethiopian territory is being used in Sudan’s ongoing conflict, accusing the Sudanese Armed Forces (SAF) of supporting armed groups operating again",
     "source": "FBC English",
     "publishedAt": "Thu, 31 Dec 2026 14:34:39 +0000"
+  },
+  {
+    "title": "ብሔራዊ የተሃድሶ ኮሚሽን በጎንደር ማዕከል የቀድሞ ታጣቂዎችን ሥልጠና አስጀመረ",
+    "summary": "አዲስ አበባ፣ ታህሳስ 22፣ 2019 (ኤፍ ኤም ሲ) ብሔራዊ የተሃድሶ ኮሚሽን በጎንደር ማዕከል የቀድሞ ታጣቂዎችን የተሃድሶ ሥልጠና አስጀምሯል፡፡ የቀድሞ ታጣቂዎችን ወደ ሰላማዊ ሕይወት በመመለስ ከማኅበረሰቡ ጋር እንዲቀላቀሉ እና በኢኮኖሚያዊ እንቅስቃሴዎች ንቁ ተሳታፊ እንዲሆኑ የሚያስችለው ብሔራዊ የተሃድሶ መርሐ ግብር በጎንደር ከተማ በሚገኘው የቀድሞ ታጣቂዎች መልሶ ማቋቋሚያ ማዕከል ተጀምሯል። የመርሐ ግብሩ",
+    "source": "Fana Media",
+    "publishedAt": "Thu, 31 Dec 2026 13:32:40 +0000"
   },
   {
     "title": "Ethiopia Sets 2050 Civilizational Vision Through Medemer Strategy",
@@ -31,47 +73,5 @@ export const latestNews: NewsItem[] = [
     "summary": "Addis Ababa, December 31, 2026 (FMC) – Egypt’s approach to Sudan’s ongoing crisis reflects a policy of exploiting instability to advance its regional ambitions, weaken Ethiopia’s standing and undermine good-neighbourly relations in the Horn of Africa. Ethiopia",
     "source": "FBC English",
     "publishedAt": "Thu, 31 Dec 2026 12:54:55 +0000"
-  },
-  {
-    "title": "Ethiopia, DPRK Discuss Ways to Expand Bilateral Cooperation",
-    "summary": "Addis Ababa, December 31, 2026 (FMC) – Ethiopia and the Democratic People’s Republic of Korea (DPRK) have discussed ways to strengthen bilateral relations and expand cooperation in areas of mutual interest. State Minister for Foreign Affairs Ambassador Hadera ",
-    "source": "FBC English",
-    "publishedAt": "Thu, 31 Dec 2026 12:52:44 +0000"
-  },
-  {
-    "title": "PM Abiy Says Military Values Can Strengthen National Unity and Youth Discipline",
-    "summary": "Addis Ababa, December 31, 2026(FMC) – Prime Minister Abiy Ahmed has underscored the role of military values in strengthening national unity, discipline and the development of a capable younger generation, saying lessons drawn from military training can contrib",
-    "source": "FBC English",
-    "publishedAt": "Thu, 31 Dec 2026 08:26:13 +0000"
-  },
-  {
-    "title": "Ethiopia Completes Second Round of Military Training for Senior Leaders – PM Abiy",
-    "summary": "Addis Ababa, December 31, 2026(FMC) – Prime Minister Abiy Ahmed has announced the completion of the second round of military training for senior government leaders, describing the programme as an important initiative to strengthen leadership capacity and prepa",
-    "source": "FBC English",
-    "publishedAt": "Thu, 31 Dec 2026 08:10:26 +0000"
-  },
-  {
-    "title": "Egypt Using Sudan Crisis to Advance Its Regional Agenda – Analyst",
-    "summary": "Addis Ababa, December 31, 2026 (FMC) – Egypt is working to prolong Sudan’s crisis and undermine regional stability to prevent countries in the region from focusing on shared development, Solomon Tefera, Executive Director of the Nile and Red Sea Strategic Foru",
-    "source": "FBC English",
-    "publishedAt": "Thu, 31 Dec 2026 07:48:07 +0000"
-  },
-  {
-    "title": "Ethiopia Faults UK Statement on Sudan for Ignoring Civilian Deaths, Border Security Concerns",
-    "summary": "Addis Ababa, December 30, 2026 (FMC) – Ethiopia has expressed strong dissatisfaction with a statement by the United Kingdom’s Foreign Secretary over the Sudan conflict, accusing London of lacking objectivity and fairness by overlooking civilian casualties, dis",
-    "source": "FBC English",
-    "publishedAt": "Wed, 30 Dec 2026 17:21:51 +0000"
-  },
-  {
-    "title": "ዘመናዊ የሀገር መከላከያ ሠራዊት አቅም ለሀገራዊ ደኅንነት",
-    "summary": "አዲስ አበባ ታህሣሥ 21፣ 2019 (ኤፍ ኤም ሲ) በዘመናዊው ዓለም የአንድ ሀገር ደኅንነትና ሉዓላዊነት የሚለካው የጦር ኃይሏ በሚኖረው ዘመኑን የዋጀ ቴክኖሎጂ፤ ስጋቶችን አስቀድሞ የመለየት፣ የመከላከልና የማክሸፍ አቅም ጭምር ነው። ጠንካራ የመከላከያ አቅም መገንባት ሰላምን ለማስጠበቅና ከውጫዊ ጫና ነፃ የሆነ ሀገራዊ ቁመና ለመፍጠር የሚያስችል መሠረት ነው። ኢትዮጵያም በጸጥታና ደኅንነት ተቋማቷ ላይ በማካሄድ",
-    "source": "Fana Media",
-    "publishedAt": "Wed, 30 Dec 2026 16:57:41 +0000"
-  },
-  {
-    "title": "ኢትዮጵያ በሱዳን የውስጥ ጦርነት ተሳታፊ አይደለችም – የመንግሥት ኮሙኒኬሽን አገልግሎት",
-    "summary": "አዲስ አበባ፣ ታህሣሥ 21፣ 2019 (ኤፍ ኤም ሲ) ኢትዮጵያ በሱዳን የውስጥ ጦርነት ተሳታፊ አይደለችም፤ ወደ ሱዳን የላከችው አንድም ድሮንም ሆነ የፈጸመችው ጥቃት የለም አለ የመንግስት ኮሙኒኬሽን አገልግሎት። የመንግሥት ኮሙኒኬሽን አገልግሎት በወቅታዊ ጉዳዮች ዙሪያ መግለጫ አውጥቷል። በመግለጫውም ኢትዮጵያ በሱዳን ላይ ጥቃት ፈጽማለች በሚል የዓረብ ሊግ ምክር ቤት በትናንትናው ዕለት ያሳለፈውን መሠረተ ቢስና ",
-    "source": "Fana Media",
-    "publishedAt": "Wed, 30 Dec 2026 16:18:19 +0000"
   }
 ];
