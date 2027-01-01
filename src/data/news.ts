@@ -3,6 +3,24 @@ export type NewsItem = { title: string; summary: string; source: string; publish
 
 export const latestNews: NewsItem[] = [
   {
+    "title": "Egypt’s Web of Intrigue in Sudan’s War",
+    "summary": "Addis Ababa, January 1, 2027 (FMC) – Egypt has long pursued its strategic interests in the Horn of Africa by leveraging regional tensions and conflicts, raising concerns about its role in undermining regional cooperation and stability. A central element of Cai",
+    "source": "FBC English",
+    "publishedAt": "Fri, 01 Jan 2027 13:28:26 +0000"
+  },
+  {
+    "title": "Adwa Victory Memorial Museum Joins International Council of Museums",
+    "summary": "Addis Ababa, January 1, 2027 (FMC) – The Adwa Victory Memorial Museum has joined the International Council of Museums (ICOM), marking a significant milestone in Ethiopia’s efforts to strengthen its museum sector and expand its international cultural engagement",
+    "source": "FBC English",
+    "publishedAt": "Fri, 01 Jan 2027 13:24:09 +0000"
+  },
+  {
+    "title": "Sudan’s Army Leadership Serving Agenda of Forces Seeking to Turn Region into Conflict Zone – Ambassador Nebiat Getachew",
+    "summary": "Addis Ababa, January 1, 2027 (FMC) – The leadership of the Sudanese Armed Forces (SAF) is serving the agenda of external actors seeking to turn the region into a center of conflict, rather than advancing the interests of the Sudanese people, Ethiopian Foreign ",
+    "source": "FBC English",
+    "publishedAt": "Fri, 01 Jan 2027 13:03:46 +0000"
+  },
+  {
     "title": "COP32 Ethiopia’s Opportunity to Advance Africa’s Climate Ambitions",
     "summary": "Addis Ababa, January 1, 2027(FMC) – When world leaders, climate negotiators, investors and environmental experts gather in Addis Ababa in November 2027 for the 32nd United Nations Climate Change Conference (COP32), Ethiopia will have an opportunity to advance ",
     "source": "FBC English",
@@ -55,23 +73,5 @@ export const latestNews: NewsItem[] = [
     "summary": "Addis Ababa, December,31 2026 (FMC) – Ethiopia’s Foreign Minister Gedion Timothewos has rejected accusations that Ethiopian territory is being used in Sudan’s ongoing conflict, accusing the Sudanese Armed Forces (SAF) of supporting armed groups operating again",
     "source": "FBC English",
     "publishedAt": "Thu, 31 Dec 2026 14:34:39 +0000"
-  },
-  {
-    "title": "ብሔራዊ የተሃድሶ ኮሚሽን በጎንደር ማዕከል የቀድሞ ታጣቂዎችን ሥልጠና አስጀመረ",
-    "summary": "አዲስ አበባ፣ ታህሳስ 22፣ 2019 (ኤፍ ኤም ሲ) ብሔራዊ የተሃድሶ ኮሚሽን በጎንደር ማዕከል የቀድሞ ታጣቂዎችን የተሃድሶ ሥልጠና አስጀምሯል፡፡ የቀድሞ ታጣቂዎችን ወደ ሰላማዊ ሕይወት በመመለስ ከማኅበረሰቡ ጋር እንዲቀላቀሉ እና በኢኮኖሚያዊ እንቅስቃሴዎች ንቁ ተሳታፊ እንዲሆኑ የሚያስችለው ብሔራዊ የተሃድሶ መርሐ ግብር በጎንደር ከተማ በሚገኘው የቀድሞ ታጣቂዎች መልሶ ማቋቋሚያ ማዕከል ተጀምሯል። የመርሐ ግብሩ",
-    "source": "Fana Media",
-    "publishedAt": "Thu, 31 Dec 2026 13:32:40 +0000"
-  },
-  {
-    "title": "Ethiopia Sets 2050 Civilizational Vision Through Medemer Strategy",
-    "summary": "Addis Ababa, December 31, 2026(FMC) – Prime Minister Abiy Ahmed has reaffirmed Ethiopia’s ambition to realize its national civilizational vision by 2050, outlining a phased strategy that places the establishment of a strong foundation by 2030 and structural tr",
-    "source": "FBC English",
-    "publishedAt": "Thu, 31 Dec 2026 12:57:11 +0000"
-  },
-  {
-    "title": "Profiting from Sudan’s Turmoil: Egypt’s Regional Policy",
-    "summary": "Addis Ababa, December 31, 2026 (FMC) – Egypt’s approach to Sudan’s ongoing crisis reflects a policy of exploiting instability to advance its regional ambitions, weaken Ethiopia’s standing and undermine good-neighbourly relations in the Horn of Africa. Ethiopia",
-    "source": "FBC English",
-    "publishedAt": "Thu, 31 Dec 2026 12:54:55 +0000"
   }
 ];
