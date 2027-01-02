@@ -3,6 +3,30 @@ export type NewsItem = { title: string; summary: string; source: string; publish
 
 export const latestNews: NewsItem[] = [
   {
+    "title": ": Nile River and Red Sea Inseparable from Ethiopia’s Sovereignty and Economic Transformation: State Minister",
+    "summary": "Addis Ababa, January 2, 2027 (FMC) – The Nile River and the Red Sea should not be viewed separately from Ethiopia’s sovereignty and economic transformation, State Minister of Education Tola Beriso (PhD) has said, highlighting their strategic significance to th",
+    "source": "FBC English",
+    "publishedAt": "Sat, 02 Jan 2027 13:44:36 +0000"
+  },
+  {
+    "title": "Ethiopia’s National Transformation and Global Engagement Mark December’s Major Developments",
+    "summary": "Addis Ababa, January 2, 2027 (FMC) – Ethiopia’s December 2026 agenda featured major development initiatives, infrastructure inaugurations, economic transformation efforts and high-level diplomatic engagements, alongside developments in national institutional a",
+    "source": "FBC English",
+    "publishedAt": "Sat, 02 Jan 2027 13:36:21 +0000"
+  },
+  {
+    "title": "PM Abiy Calls on Cairo to Abandon Colonial-Era Mindset, Rejects Nile Domination",
+    "summary": "Addis Ababa, January 2, 2027 (FMC) – Ethiopian Prime Minister Abiy Ahmed (PhD) has urged Egypt’s leadership to move beyond colonial-era mindsets and exclusionary policies, asserting that Ethiopia will never accept being deprived of development to satisfy regio",
+    "source": "FBC English",
+    "publishedAt": "Sat, 02 Jan 2027 08:56:21 +0000"
+  },
+  {
+    "title": "Ethiopia-Sudan Ties Outweigh Political Differences",
+    "summary": "Addis Ababa, January 2, 2027 (FMC) –Prime Minister Abiy Ahmed has emphasized the deep historical and fraternal ties between Ethiopia and Sudan, saying the shared interests of the two peoples are far greater than temporary political differences and external age",
+    "source": "FBC English",
+    "publishedAt": "Sat, 02 Jan 2027 08:53:12 +0000"
+  },
+  {
     "title": "በብሔራዊ ጥቅም ላይ የማይደራደር ሠራዊት አለን – ፊልድ ማርሻል ብርሃኑ ጁላ",
     "summary": "አዲስ አበባ፣ ታህሣሥ 23፣ 2019 (ኤፍ ኤም ሲ) የሕግ የበላይነትን የሚያስከብር እና በብሔራዊ ጥቅም ላይ የማይደራደር ሠራዊት አለን አሉ የጦር ኃይሎች ጠቅላይ ኢታማዦር ሹም ፊልድ ማርሻል ብርሃኑ ጁላ። የሁርሶ እጩ መኮንን ማሠልጠኛ ትምህርት ቤት ከፍተኛ አመራሮችን አሰልጥኖ አስመርቋል። ፊልድ ማርሻል ብርሃኑ ጁላ ማሠልጠኛ ትምህርት ቤቱ ለመደመር ኮርስ ሰልጣኞች ሲሰጥ የቆየውን ሥልጠና አጠናቅቆ ለሁለተኛ ዙ",
     "source": "Fana Media",
@@ -49,29 +73,5 @@ export const latestNews: NewsItem[] = [
     "summary": "አዲስ አበባ፣ ታህሣሥ 23፣ 2019 (ኤፍ ኤም ሲ) ግብፅ የራሷን ስትራቴጂካዊ ፍላጎት ለማስጠበቅ ቀጣናዊ ውጥረቶች እና ግጭቶች ላይ ቤንዚን ስታርከፍከፍ ኖራለች፡፡ በተለይም የናይል ወንዝን ፍትሐዊ ባልሆነ መነግድ የመጠቀም ተሞክሮዋን ለማስቀጠል እና የኢትዮጵያን የፍትሐዊ ተጠቃሚነት ጥያቄ ለመድፈቅ የቀጣናው ሀገራትን ፖለቲከኞችን የሴራዋ ማስፈጸሚያ በማድረግ ኢትዮጵያን ለመክበብ የሚመስል እንቅስቃሴ ስታደርግ ቆ",
     "source": "Fana Media",
     "publishedAt": "Fri, 01 Jan 2027 11:15:39 +0000"
-  },
-  {
-    "title": "COP32 Ethiopia’s Opportunity to Advance Africa’s Climate Ambitions",
-    "summary": "Addis Ababa, January 1, 2027(FMC) – When world leaders, climate negotiators, investors and environmental experts gather in Addis Ababa in November 2027 for the 32nd United Nations Climate Change Conference (COP32), Ethiopia will have an opportunity to advance ",
-    "source": "FBC English",
-    "publishedAt": "Fri, 01 Jan 2027 10:03:20 +0000"
-  },
-  {
-    "title": "የታላቋ ሀገር ታላቅ ጉዞ መለያ – ኮፕ32",
-    "summary": "አዲስ አበባ፣ ታህሳስ 23፣ 2019 (ኤፍ ኤም ሲ) ኢትዮጵያ የኮፕ 32 አስተናጋጅ ሀገር እንደመሆኗ ጉባዔውን የሚመጥን የቅድመ ዝግጅት ተግባራትን በማከናወን ላይ ትገኛለች፡፡ የኮፕ 32 ዓርማ ይፋ መደረጉም ሀገሪቱ በፈረንጆቹ 2027 ዓ.ም. ለምታስተናግደው ዓለም አቀፍ የአየር ንብረት ጉባኤ ዝግጅት ወደ ተግባራዊ ምዕራፍ መሸጋገሩን ከማመልከቱም በላይ በዓለም አቀፍ የአካባቢ ጥበቃና ዘላቂ ልማት አጀንዳዎች ውስ",
-    "source": "Fana Media",
-    "publishedAt": "Fri, 01 Jan 2027 09:30:39 +0000"
-  },
-  {
-    "title": "በመቐለ እስከ 500 ሚሊየን ብር ለማሰባሰብ እንቅስቃሴ ተጀመረ",
-    "summary": "አዲስ አበባ፣ ታህሳስ 23 ፣ 2019 (ኤፍ ኤም ሲ) በመቐለ ከተማ ያለውን ሰብዓዊ ችግር ለመቋቋም እንዲያስችል እስከ 500 ሚሊየን ብር ለማሰባሰብ እንቅስቃሴ ተጀምሯል። የመቐለ ከተማ የርዳታ ሀብት አሰባሳቢ ኮሚቴ ሰብሳቢ በሪሁ ሀፍቱ እንደገለጹት ፥ ኮሚቴው ድጋፉን በገንዘብና በዓይነት ለማሰባሰብ ዕቅድ ይዞ ወደ ተግባር ገብቷል። በዚህም ከማዕከል እስከ ታችኛው እርከን የተዋቀሩ ኮሚቴዎችና መዋቅሮች ውጤት ማሳ",
-    "source": "Fana Media",
-    "publishedAt": "Fri, 01 Jan 2027 08:25:34 +0000"
-  },
-  {
-    "title": "ነገን ብሩህ ለማድረግ ዛሬ የሚጣል መሠረት – ለልጅ የተከፈለ ዕድሜ!",
-    "summary": "አዲስ አበባ፣ ታህሳስ 23፣ 2019 (ኤፍ ኤም ሲ) ለልጅ የሚሰጥ ፍቅር ከቃላት ባለፈ በየዕለቱ በሚከፈል ዋጋና እንክብካቤ ይገለጻል። የ4 ልጆች አባት የሆኑት ባለታሪካችን ልጆቻቸውን ለማስተማር ብዙ ደክመዋል። 3ኛ ልጃቸው ትምህርት ከጀመረችበት መስከረም ወር ጀምሮ ከሚኖሩበት ጥቁር ውሀ 12 ኪሎ ሜትር ወደሚርቀው ትምህርት ቤት በየቀኑ በሳይክል ያመላልሷታል። በጥበቃ ስራ ቤተሠባቸውን የሚያስተዳድሩት አባት የት",
-    "source": "Fana Media",
-    "publishedAt": "Fri, 01 Jan 2027 08:16:52 +0000"
   }
 ];
