@@ -3,6 +3,24 @@ export type NewsItem = { title: string; summary: string; source: string; publish
 
 export const latestNews: NewsItem[] = [
   {
+    "title": "በብሔራዊ ጥቅም ላይ የማይደራደር ሠራዊት አለን – ፊልድ ማርሻል ብርሃኑ ጁላ",
+    "summary": "አዲስ አበባ፣ ታህሣሥ 23፣ 2019 (ኤፍ ኤም ሲ) የሕግ የበላይነትን የሚያስከብር እና በብሔራዊ ጥቅም ላይ የማይደራደር ሠራዊት አለን አሉ የጦር ኃይሎች ጠቅላይ ኢታማዦር ሹም ፊልድ ማርሻል ብርሃኑ ጁላ። የሁርሶ እጩ መኮንን ማሠልጠኛ ትምህርት ቤት ከፍተኛ አመራሮችን አሰልጥኖ አስመርቋል። ፊልድ ማርሻል ብርሃኑ ጁላ ማሠልጠኛ ትምህርት ቤቱ ለመደመር ኮርስ ሰልጣኞች ሲሰጥ የቆየውን ሥልጠና አጠናቅቆ ለሁለተኛ ዙ",
+    "source": "Fana Media",
+    "publishedAt": "Fri, 01 Jan 2027 17:02:03 +0000"
+  },
+  {
+    "title": "የግብፅ ጂኦፖለቲካዊ ፍላጎቶች የቀጣናውን ሀገራት ህጋዊ ጥቅሞች በመጉዳት ሊረጋገጥ አይችልም – ጠቅላይ ሚኒስትር ዐቢይ (ዶ/ር)",
+    "summary": "አዲስ አበባ፣ ታህሣሥ 23፣ 2019 (ኤፍ ኤም ሲ) የግብፅ ጂኦፖለቲካዊ ፍላጎቶች የቀጣናውን ሀገራት ህጋዊ ጥቅሞች በመጉዳት ሊረጋገጥ አይችልም አሉ ጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር)፡፡ ጠቅላይ ሚኒስትሩ ኢትዮጵያ ከዓረብ ዓለም ጋር ያላትን ግንኙነት አስመልክቶ ባወጡት ይፋዊ መግለጫ፤ በኢትዮጵያና በግብፅ መካከል ያለው አለመግባባት የሁለቱ ህዝቦች ሳይሆን ቀጣናዊ የበላይነትን በሚሹ የካይሮ አመራሮች የመጣ",
+    "source": "Fana Media",
+    "publishedAt": "Fri, 01 Jan 2027 16:21:43 +0000"
+  },
+  {
+    "title": "ኢትዮጵያ ከዓረቡ ዓለም ጋር ያላትን ታሪካዊ ስትራቴጂካዊ አጋርነት ለማጠናከር ዝግጁ ናት – ጠቅላይ ሚኒስትር ዐቢይ (ዶ/ር)",
+    "summary": "አዲስ አበባ፣ ታህሣሥ 23፣ 2019 (ኤፍ ኤም ሲ) ኢትዮጵያ ከዓረቡ ዓለም ጋር ያላትን ታሪካዊ ስትራቴጂካዊ አጋርነት ለማጠናከር ዝግጁ ናት አሉ ጠቅላይ ሚኒስትር ዐቢይ አሕመድ (ዶ/ር)። ጠቅላይ ሚኒስትሩ ኢትዮጵያ ከዓረብ ዓለም ጋር ያላትን ግንኙነት አስመልክቶ ባወጡት ይፋዊ መግለጫ፤ በኢትዮጵያ እና በዓረቡ ዓለም መካከል ያለው ትስስር ከመልክዓ ምድራዊ ቅርበት የተሻገረ መሆኑን አንስተዋል። በሁለቱ መካከል በ",
+    "source": "Fana Media",
+    "publishedAt": "Fri, 01 Jan 2027 16:13:44 +0000"
+  },
+  {
     "title": "Egypt’s Web of Intrigue in Sudan’s War",
     "summary": "Addis Ababa, January 1, 2027 (FMC) – Egypt has long pursued its strategic interests in the Horn of Africa by leveraging regional tensions and conflicts, raising concerns about its role in undermining regional cooperation and stability. A central element of Cai",
     "source": "FBC English",
@@ -21,57 +39,39 @@ export const latestNews: NewsItem[] = [
     "publishedAt": "Fri, 01 Jan 2027 13:03:46 +0000"
   },
   {
+    "title": "በክልሉ የህዝብን ተጠቃሚነት በተጨባጭ የሚያሳድጉ ስራዎች እየተከናወኑ ነው – አቶ ኦርዲን በድሪ",
+    "summary": "አዲስ አበባ፣ ታህሣሥ 23፣ 2019 (ኤፍ ኤም ሲ) በሀረሪ ክልል የህዝብን ተጠቃሚነት በተጨባጭ የሚያሳድጉ ስራዎች እየተከናወኑ ነው አሉ የክልሉ ርዕሰ መስተዳድር ኦርዲን በድሪ፡፡ ርዕሰ መስተዳድሩ በክልሉ እየተከናወኑ የሚገኙ ሁሉን አቀፍ የልማት ስራዎችን ይበልጥ ማጠናከር በሚያስችሉ ጉዳዮች ላይ ከክልሉ መስተዳድር ምክር ቤት አባላት ጋር ተወያይተዋል፡፡ አቶ ኦርዲን በድሪ በዚሁ ወቅት እንደገለጹት በክልሉ በየ",
+    "source": "Fana Media",
+    "publishedAt": "Fri, 01 Jan 2027 12:44:04 +0000"
+  },
+  {
+    "title": "የግብፅ የሴራ ድር በሱዳን ጦርነት",
+    "summary": "አዲስ አበባ፣ ታህሣሥ 23፣ 2019 (ኤፍ ኤም ሲ) ግብፅ የራሷን ስትራቴጂካዊ ፍላጎት ለማስጠበቅ ቀጣናዊ ውጥረቶች እና ግጭቶች ላይ ቤንዚን ስታርከፍከፍ ኖራለች፡፡ በተለይም የናይል ወንዝን ፍትሐዊ ባልሆነ መነግድ የመጠቀም ተሞክሮዋን ለማስቀጠል እና የኢትዮጵያን የፍትሐዊ ተጠቃሚነት ጥያቄ ለመድፈቅ የቀጣናው ሀገራትን ፖለቲከኞችን የሴራዋ ማስፈጸሚያ በማድረግ ኢትዮጵያን ለመክበብ የሚመስል እንቅስቃሴ ስታደርግ ቆ",
+    "source": "Fana Media",
+    "publishedAt": "Fri, 01 Jan 2027 11:15:39 +0000"
+  },
+  {
     "title": "COP32 Ethiopia’s Opportunity to Advance Africa’s Climate Ambitions",
     "summary": "Addis Ababa, January 1, 2027(FMC) – When world leaders, climate negotiators, investors and environmental experts gather in Addis Ababa in November 2027 for the 32nd United Nations Climate Change Conference (COP32), Ethiopia will have an opportunity to advance ",
     "source": "FBC English",
     "publishedAt": "Fri, 01 Jan 2027 10:03:20 +0000"
   },
   {
-    "title": "International Community Urged to Support Regional Peace Through Balanced Engagement",
-    "summary": "Addis Ababa, January 1, 2027 (FMC) – The international community is expected to play a constructive role in easing tensions along the Ethiopia–Sudan border by pursuing fair and balanced approaches grounded in facts on the ground and supporting peaceful solutio",
-    "source": "FBC English",
-    "publishedAt": "Fri, 01 Jan 2027 07:11:35 +0000"
-  },
-  {
-    "title": "Addis Ababa Mayor Adanech Abiebie Extends New Year Wishes for 2027",
-    "summary": "Addis Ababa, January 1, 2027 (FMC) – Addis Ababa City Mayor Adanech Abiebie has extended New Year greetings to friends and partners on the occasion of the 2027 New Year. In her message, the Mayor wished all friends and partners a happy and peaceful New Year. S",
-    "source": "FBC English",
-    "publishedAt": "Fri, 01 Jan 2027 07:09:09 +0000"
-  },
-  {
-    "title": "PM Abiy Extends New Year Wishes, Invites World to COP32 in Addis Ababa",
-    "summary": "Addis Ababa, January 1, 2027 (FMC) – Ethiopian Prime Minister Abiy Ahmed (PhD) has extended New Year wishes to Ethiopia’s friends and partners across the world, expressing hope for a year marked by peace, prosperity, and renewed optimism. In his New Year messa",
-    "source": "FBC English",
-    "publishedAt": "Thu, 31 Dec 2026 21:23:53 +0000"
-  },
-  {
-    "title": "ሩሲያ እና ዩክሬን የአዲስ ዓመት በዓልን ተከትሎ የተኩስ አቁም ለማድረግ ተስማሙ",
-    "summary": "አዲስ አበባ፣ ታህሳስ 22፣ 2019 (ኤፍ ኤም ሲ) ሩሲያና ዩክሬን የአዲስ ዓመት በዓልን ምክንያት በማድረግ የ48 ሰዓት የተኩስ አቁም ስምምነት ለማድረግ ተስማምተዋል፡፡ እንደ ቢቢሲ ዘገባ ስምምነቱ የሩሲያው ፕሬዚዳንት ቭላድሚር ፑቲን እና የአሜሪካው አቻቸው ዶናልድ ትራምፕ ትላንት ምሽት ላይ በስልክ ንግግር ካደረጉ በሁዋላ የተደረሰ ነው፡፡ የሩሲያ መከላከያ ሚኒስቴር እንዳስታወቀው፣ስምምነቱን ተከትሎ በተለያዩ",
+    "title": "የታላቋ ሀገር ታላቅ ጉዞ መለያ – ኮፕ32",
+    "summary": "አዲስ አበባ፣ ታህሳስ 23፣ 2019 (ኤፍ ኤም ሲ) ኢትዮጵያ የኮፕ 32 አስተናጋጅ ሀገር እንደመሆኗ ጉባዔውን የሚመጥን የቅድመ ዝግጅት ተግባራትን በማከናወን ላይ ትገኛለች፡፡ የኮፕ 32 ዓርማ ይፋ መደረጉም ሀገሪቱ በፈረንጆቹ 2027 ዓ.ም. ለምታስተናግደው ዓለም አቀፍ የአየር ንብረት ጉባኤ ዝግጅት ወደ ተግባራዊ ምዕራፍ መሸጋገሩን ከማመልከቱም በላይ በዓለም አቀፍ የአካባቢ ጥበቃና ዘላቂ ልማት አጀንዳዎች ውስ",
     "source": "Fana Media",
-    "publishedAt": "Thu, 31 Dec 2026 17:51:20 +0000"
+    "publishedAt": "Fri, 01 Jan 2027 09:30:39 +0000"
   },
   {
-    "title": "የሱዳን ጦር ኃይል አመራር ከሕዝብ ጥቅም ይልቅ ቀጣናውን የግጭት ማዕከል የሚያደርጉ አካላትን አጀንዳ እያስፈጸመ ነው – አምባሳደር ነብያት ጌታቸው",
-    "summary": "አዲስ አበባ፣ ታህሳስ 22፣ 2019 (ኤፍ ኤም ሲ) የሱዳን ጦር ኃይል አመራር ከሱዳን ሕዝብ ጥቅም ይልቅ ቀጣናውን የግጭት ማዕከል ለማድረግ የተነሱ አካላትን አጀንዳ እያስፈጸመ ነው አሉ የውጭ ጉዳይ ሚኒስቴር ቃል አቀባይ አምባሳደር ነብያት ጌታቸው። አቶ ነብያት በንግግራቸው ፥ የኢትዮጵያና የሱዳን ሕዝቦች በቋንቋና በባህል የተሳሰሩ ታሪካዊ ሕዝቦች መሆናቸውን በማንሳት ኢትዮጵያ የሱዳን ሕዝብ ሰላም ሰላሟ፣ ችግ",
+    "title": "በመቐለ እስከ 500 ሚሊየን ብር ለማሰባሰብ እንቅስቃሴ ተጀመረ",
+    "summary": "አዲስ አበባ፣ ታህሳስ 23 ፣ 2019 (ኤፍ ኤም ሲ) በመቐለ ከተማ ያለውን ሰብዓዊ ችግር ለመቋቋም እንዲያስችል እስከ 500 ሚሊየን ብር ለማሰባሰብ እንቅስቃሴ ተጀምሯል። የመቐለ ከተማ የርዳታ ሀብት አሰባሳቢ ኮሚቴ ሰብሳቢ በሪሁ ሀፍቱ እንደገለጹት ፥ ኮሚቴው ድጋፉን በገንዘብና በዓይነት ለማሰባሰብ ዕቅድ ይዞ ወደ ተግባር ገብቷል። በዚህም ከማዕከል እስከ ታችኛው እርከን የተዋቀሩ ኮሚቴዎችና መዋቅሮች ውጤት ማሳ",
     "source": "Fana Media",
-    "publishedAt": "Thu, 31 Dec 2026 16:53:22 +0000"
+    "publishedAt": "Fri, 01 Jan 2027 08:25:34 +0000"
   },
   {
-    "title": "Sudan’s Civilian Political Leadership Seeks Coordinated African Action to Contain War",
-    "summary": "Addis Ababa, December 31, 2026 (FMC) – Sudan’s civilian political leadership has appealed to the African Union (AU) and the Intergovernmental Authority on Development (IGAD) to mobilize coordinated African action to end the country’s devastating war and preven",
-    "source": "FBC English",
-    "publishedAt": "Thu, 31 Dec 2026 15:25:43 +0000"
-  },
-  {
-    "title": "ሱዳን ከኢትዮጵያ ጋር ቀጥታ ግጭት ውስጥ እንድትገባ ጫና የሚያደርጉ ኃይሎች አሉ – ጌዲዮን ጢሞቲዎስ (ዶ/ር)",
-    "summary": "አዲስ አበባ፣ ታህሣሥ 22፣ 2019 (ኤፍ ኤም ሲ) ሱዳን ከኢትዮጵያ ጋር ቀጥታ ግጭት ውስጥ እንድትገባ አንዳንድ ኃይሎች ጫና እያደረጉ ነው አሉ የውጭ ጉዳይ ሚኒስትር ጌዲዮን ጢሞቲዎስ (ዶ/ር)፡፡ ሚኒስትሩ ከቢቢሲ ጋር ባደረጉት ቆይታ÷ የሱዳን ፈጥኖ ደራሽ ሀይልም ሆነ ሌላ ታጣቂ ሀይል በኢትዮጵያ ግዛት ላይ እንዳይንቀሳቀስ በመንግሥት በኩል ትዕዛዝ መሰጠቱን አስታውሰዋል፡፡ ኢትዮጵያ በሱዳን ሰላም እንዲሰፍን ",
+    "title": "ነገን ብሩህ ለማድረግ ዛሬ የሚጣል መሠረት – ለልጅ የተከፈለ ዕድሜ!",
+    "summary": "አዲስ አበባ፣ ታህሳስ 23፣ 2019 (ኤፍ ኤም ሲ) ለልጅ የሚሰጥ ፍቅር ከቃላት ባለፈ በየዕለቱ በሚከፈል ዋጋና እንክብካቤ ይገለጻል። የ4 ልጆች አባት የሆኑት ባለታሪካችን ልጆቻቸውን ለማስተማር ብዙ ደክመዋል። 3ኛ ልጃቸው ትምህርት ከጀመረችበት መስከረም ወር ጀምሮ ከሚኖሩበት ጥቁር ውሀ 12 ኪሎ ሜትር ወደሚርቀው ትምህርት ቤት በየቀኑ በሳይክል ያመላልሷታል። በጥበቃ ስራ ቤተሠባቸውን የሚያስተዳድሩት አባት የት",
     "source": "Fana Media",
-    "publishedAt": "Thu, 31 Dec 2026 15:21:06 +0000"
-  },
-  {
-    "title": "Ethiopia Says SAF Backs Rebel Groups, Rejects Allegations of Involvement in Sudan War",
-    "summary": "Addis Ababa, December,31 2026 (FMC) – Ethiopia’s Foreign Minister Gedion Timothewos has rejected accusations that Ethiopian territory is being used in Sudan’s ongoing conflict, accusing the Sudanese Armed Forces (SAF) of supporting armed groups operating again",
-    "source": "FBC English",
-    "publishedAt": "Thu, 31 Dec 2026 14:34:39 +0000"
+    "publishedAt": "Fri, 01 Jan 2027 08:16:52 +0000"
   }
 ];
